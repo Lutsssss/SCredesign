@@ -1,0 +1,83 @@
+# /redesign
+
+**FR** · [EN](#english)
+
+Une seule commande pour Claude Code qui refait tout ton site : système de design, chaque page, accessibilité, SEO, conversion, plus une vérification sécurité et légale (France/UE). Avec ou sans thème.
+
+## Installation
+
+Dans Claude Code :
+
+```
+/plugin marketplace add Lutsssss/SCredesign
+/plugin install redesign@scredesign
+```
+
+Sans le système de plugins : copie le dossier `skills/redesign` dans `~/.claude/skills/`.
+
+## Utilisation
+
+Ouvre Claude Code dans le dossier de ton site, puis :
+
+| Commande | Effet |
+|---|---|
+| `/redesign` | Garde ton identité (couleurs, logo, polices) et améliore tout le reste |
+| `/redesign minimal` | Épuré, beaucoup d'espace, une seule couleur d'accent |
+| `/redesign luxe` | Premium : serif élégante, tons sombres ou crème, animations lentes |
+| `/redesign brutal` | Néo-brutaliste : bordures épaisses, ombres dures, couleurs franches |
+| `/redesign glass` | Futuriste : effet verre, dégradés, mode sombre |
+| `/redesign "boulangerie chaleureuse"` | Thème sur mesure à partir de ta description |
+| `/redesign luxe /tarifs` | Thème appliqué à une seule page |
+
+## Ce que fait la commande
+
+1. Crée une branche git `redesign/...`. Ton site actuel n'est jamais modifié en place.
+2. Fait des captures d'écran avant, puis audite le site.
+3. Met en place les tokens de design, puis les composants partagés, puis chaque page.
+4. Vérifie l'accessibilité (WCAG 2.2 AA), le SEO (sans casser tes URL) et la conversion.
+5. Vérifie la sécurité et le légal FR/UE : corrige ce qui est simple, liste le reste.
+6. Build, captures après, puis un rapport avec chaque règle marquée ✅ / 🔧 / 📝.
+
+Elle ne supprime aucune page, ne change aucune URL sans redirection, n'invente ni avis ni chiffres, et n'ajoute pas de dépendance sans le dire.
+
+Si le skill [Impeccable](https://impeccable.style) est installé chez toi, `/redesign` l'utilise en plus pour une passe de finition. Il n'est pas obligatoire.
+
+## Ajouter un thème
+
+Copie `skills/redesign/themes/_template.md` en `themes/<nom>.md`, remplis-le, et `/redesign <nom>` fonctionne.
+
+---
+
+## English
+
+One Claude Code command that redesigns your whole site: design system, every page, accessibility, SEO, conversion, plus a security and French/EU legal check. With or without a theme.
+
+### Install
+
+```
+/plugin marketplace add Lutsssss/SCredesign
+/plugin install redesign@scredesign
+```
+
+Or copy `skills/redesign` into `~/.claude/skills/`.
+
+### Use
+
+Open Claude Code in your site's folder:
+
+- `/redesign`: keep your brand, raise everything else
+- `/redesign minimal` · `/redesign luxe` · `/redesign brutal` · `/redesign glass`
+- `/redesign "warm bakery"`: custom theme from your description
+- `/redesign luxe /pricing`: one page only
+
+It works on a new git branch, takes before/after screenshots, keeps every URL, never invents content, and ends with a rules report (✅ done · 🔧 fixed · 📝 TODO). If the Impeccable skill is installed, it adds a polish pass with it. Impeccable is optional.
+
+### Add a theme
+
+Copy `skills/redesign/themes/_template.md` to `themes/<name>.md` and fill it in.
+
+## Credits
+
+Guidance condensed from open-source skills by Anthropic (frontend-design, Apache-2.0), Affaan Mustafa (ecc, MIT) and Next Level Builder (ui-ux-pro-max, MIT). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+MIT License.

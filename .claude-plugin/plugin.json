@@ -1,0 +1,13 @@
+{
+  "name": "redesign",
+  "version": "0.1.0",
+  "description": "One command to redesign a whole website: design system, every page, accessibility, SEO, conversion, plus security and French/EU legal checks. Themes: minimal, luxe, brutal, glass, or any style you describe.",
+  "author": {
+    "name": "Lutsssss",
+    "url": "https://github.com/Lutsssss"
+  },
+  "homepage": "https://github.com/Lutsssss/SCredesign",
+  "repository": "https://github.com/Lutsssss/SCredesign",
+  "license": "MIT",
+  "keywords": ["design", "redesign", "website", "ui", "accessibility", "seo", "themes"]
+}
