@@ -25,7 +25,7 @@ Ouvre Claude Code dans le dossier de ton site, puis :
 | `/redesign minimal` | Épuré, beaucoup d'espace, une seule couleur d'accent |
 | `/redesign luxe` | Premium : serif élégante, tons sombres ou crème, animations lentes |
 | `/redesign brutal` | Néo-brutaliste : bordures épaisses, ombres dures, couleurs franches |
-| `/redesign glass` | Futuriste : effet verre, dégradés, mode sombre |
+| `/redesign glass` | Liquid Glass façon Apple : verre qui réfracte, reflets, capsules |
 | `/redesign "boulangerie chaleureuse"` | Thème sur mesure à partir de ta description |
 | `/redesign luxe /tarifs` | Thème appliqué à une seule page |
 
