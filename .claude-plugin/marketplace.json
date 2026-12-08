@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "redesign",
-      "description": "Redesign a whole website in one command, with themes (minimal, luxe, brutal, glass, or your own).",
+      "description": "Redesign a whole website in one command, with themes (minimal, luxe, brutal, glass, editorial, or your own).",
       "source": "./",
       "category": "design"
     }

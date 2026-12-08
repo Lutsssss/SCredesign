@@ -26,6 +26,7 @@ Ouvre Claude Code dans le dossier de ton site, puis :
 | `/redesign luxe` | Premium : serif élégante, tons sombres ou crème, animations lentes |
 | `/redesign brutal` | Néo-brutaliste : bordures épaisses, ombres dures, couleurs franches |
 | `/redesign glass` | Liquid Glass façon Apple : verre qui réfracte, reflets, capsules |
+| `/redesign editorial` | Studio éditorial : blanc cassé, logo géant, animations fluides au scroll |
 | `/redesign "boulangerie chaleureuse"` | Thème sur mesure à partir de ta description |
 | `/redesign luxe /tarifs` | Thème appliqué à une seule page |
 
@@ -66,7 +67,7 @@ Or copy `skills/redesign` into `~/.claude/skills/`.
 Open Claude Code in your site's folder:
 
 - `/redesign`: keep your brand, raise everything else
-- `/redesign minimal` · `/redesign luxe` · `/redesign brutal` · `/redesign glass`
+- `/redesign minimal` · `/redesign luxe` · `/redesign brutal` · `/redesign glass` · `/redesign editorial`
 - `/redesign "warm bakery"`: custom theme from your description
 - `/redesign luxe /pricing`: one page only
 

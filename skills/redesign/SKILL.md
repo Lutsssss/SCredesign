@@ -1,7 +1,7 @@
 ---
 name: redesign
-description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, or any style you describe). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Not for a single small UI tweak.
-argument-hint: "[minimal|luxe|brutal|glass|<any style>] [page or route]"
+description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, editorial, or any style you describe). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Not for a single small UI tweak.
+argument-hint: "[minimal|luxe|brutal|glass|editorial|<any style>] [page or route]"
 ---
 
 # /redesign
