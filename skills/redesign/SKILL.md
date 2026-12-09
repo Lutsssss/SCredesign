@@ -1,7 +1,7 @@
 ---
 name: redesign
 description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, editorial, or any style you describe). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Not for a single small UI tweak.
-argument-hint: "[minimal|luxe|brutal|glass|editorial|<any style>] [page or route]"
+argument-hint: "[minimal|luxe|brutal|glass|editorial|<any style>] [page or route] [--no-unslop]"
 ---
 
 # /redesign
@@ -12,6 +12,7 @@ Rebuild the look and quality of the whole site the user is working in, safely, o
 
 ## 0. Parse the arguments
 
+- `--no-unslop` anywhere turns off the unslop pass (step 8). Remove it before reading the rest.
 - First word = **theme**. If `themes/<word>.md` exists in this skill folder, use it.
 - No theme → **polish mode**: keep the site's brand (colors, logo, fonts, tone) and raise everything else to the rules.
 - Unknown word or quoted phrase (e.g. `/redesign cyberpunk`, `/redesign "warm bakery"`) → **custom theme**: write one in your head following `themes/_template.md` (tokens with AA contrast, Google Fonts pairing, components, motion), show the token block to the user in a few lines, then continue.
@@ -45,6 +46,7 @@ Other cases:
 - **Nav CTA**: the nav may repeat the page's primary action in a compact style; it is the same action, not a second primary. Landing pages keep 0–3 nav links (C4); other sites follow the theme.
 - **Dark mode**: apply the theme's dark tokens through `@media (prefers-color-scheme: dark)` unless the site already has a toggle. Never add a toggle unasked.
 - **Theme content that does not fit** (e.g. "product screenshot hero" for a plumber): keep the theme's look, use the content the site really has, never fake it.
+- **Unslop vs theme**: unslop's style bans (glass, bento grids, italics, uppercase tracked labels, its own palette and font picks) give way to a chosen theme, so a glass theme keeps its glass. In polish mode they apply in full. Unslop never undoes the SEO work from step 6 (keyword H1, titles, alt text).
 - **Site language**: write every new UI string (skip link, labels, errors, CTAs) in the site's language.
 - **Missing pieces** (legal pages, live domain, phone number, broken images, a form that posts nowhere): never fake them and never add dead links. Look for the domain in config, `package.json`, `CNAME` or README; if absent, leave absolute-URL tags (canonical, `og:url`) out. Report each as a TODO, marked **High** when it is broken or legally required.
 
@@ -81,9 +83,15 @@ Large sites: shared templates first, then home → main landing/service pages �
 - `references/security.md`: fix front-end items, report the rest (S1–S10) as TODOs with priority.
 - `references/legal-fr.md` only when the site targets France or the EU: fix footer links, consent-banner balance and font hosting; report the rest.
 
-## 8. Optional extra pass
+## 8. Unslop pass (default) and optional extra
 
-If a skill named `impeccable` (or `impeccable:impeccable`) is available and runs without downloading anything, run its critique on the home page only as a second opinion and apply what fits the chosen theme. Otherwise skip it silently. Never require it.
+1. **Unslop**, unless `--no-unslop` was given. If a skill named `unslop` (or `unslop:unslop`) is available, read its SKILL.md and run it on the redesigned site: home page first, then each shared template.
+   - Audit with its `references/signs.md` and list every AI-look sign still there after steps 4–7.
+   - Fix each sign with its passes, in its order. Run it in its **polish mode**: keep the tokens from step 4, no new direction, palette or fonts.
+   - Do not stop to ask for a direction: the plan from step 3 already covers it. Still ask before generating images or running its scripts, and skip its story video unless the user asks for it.
+   - Commit it as its own step (`unslop pass`).
+   - Not installed: skip it and say so in one line of the report.
+2. **Impeccable**, optional. If a skill named `impeccable` (or `impeccable:impeccable`) is available and runs without downloading anything, run its critique on the home page only as a second opinion and apply what fits the chosen theme. Otherwise skip it silently. Never require it.
 
 ## 9. Verify
 
@@ -99,5 +107,6 @@ End with:
 2. Before/after screenshots (or their paths).
 3. A rules table: ID · rule · status (✅ done · 🔧 fixed now · 📝 TODO). One row per C, S, L rule that applies, plus each failed item from the per-page checklists. Group the rules that do not apply in a single line (e.g. "S1–S9: no login or storage, not applicable").
 4. Every copy change (old → new).
-5. TODOs that need the owner: content, photos, back-end security, legal pages.
-6. How to undo: `git switch -` back, or delete the branch.
+5. Unslop: each sign found and how it was fixed, one line each, or why the pass was skipped.
+6. TODOs that need the owner: content, photos, back-end security, legal pages.
+7. How to undo: `git switch -` back, or delete the branch.

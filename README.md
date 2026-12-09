@@ -41,6 +41,8 @@ Ouvre Claude Code dans le dossier de ton site, puis :
 
 Elle ne supprime aucune page, ne change aucune URL sans redirection, n'invente ni avis ni chiffres, et n'ajoute pas de dépendance sans le dire.
 
+Si le skill [unslop](https://heydamir.design/unslop) est installé chez toi, `/redesign` l'utilise par défaut pour une dernière passe qui enlève le look « fait par IA » (dégradés, lueurs, emojis, espacements au hasard). `/redesign --no-unslop` la désactive. Sans unslop, cette passe est sautée.
+
 Si le skill [Impeccable](https://impeccable.style) est installé chez toi, `/redesign` l'utilise en plus pour une passe de finition. Il n'est pas obligatoire.
 
 ## Ajouter un thème
@@ -71,7 +73,7 @@ Open Claude Code in your site's folder:
 - `/redesign "warm bakery"`: custom theme from your description
 - `/redesign luxe /pricing`: one page only
 
-It works on a new git branch, takes before/after screenshots, keeps every URL, never invents content, and ends with a rules report (✅ done · 🔧 fixed · 📝 TODO). If the Impeccable skill is installed, it adds a polish pass with it. Impeccable is optional.
+It works on a new git branch, takes before/after screenshots, keeps every URL, never invents content, and ends with a rules report (✅ done · 🔧 fixed · 📝 TODO). If the [unslop](https://heydamir.design/unslop) skill is installed, it runs an unslop pass by default to remove the AI look; `--no-unslop` turns it off. If the Impeccable skill is installed, it adds a polish pass with it. Both are optional.
 
 ### Add a theme
 
