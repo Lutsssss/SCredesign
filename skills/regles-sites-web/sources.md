@@ -599,6 +599,28 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 35. Dos & Don'ts UI Design (diaporama)
+
+- Source : @ux_snacks, diaporama de 6 images signées @yosribayoudh (UI UX Designer), https://vm.tiktok.com/ZGd4QroQR/ (438 likes, 358 favoris, 44 partages, 1 commentaire). Légende : « Quick UI Design Tips… became a great UX Designer Now! », pub pour un ebook UX/UI.
+- Chaque slide oppose une carte « Do » (vert) et une carte « Don't » (rouge), avec la règle en une phrase dessous.
+
+| Slide | Règle (en anglais sur la slide) | Démo Do → Don't | Dans le skill |
+|---|---|---|---|
+| 2 | Montrer la progression dans un formulaire en plusieurs étapes, pour qu'on sache combien il en reste | Paiement avec les étapes 1-2-3 en haut → même formulaire sans repère | D2 (déjà là, source 28) |
+| 3 | Des points courts avec icône se lisent mieux qu'un paragraphe | « Key Features » : 3 lignes icône + titre + une phrase → un bloc de texte | D18, ligne Texte |
+| 4 | Rouge pour les actions destructives, pour éviter les clics par erreur | « Delete Account » avec « Cancel » gris et « Yes, Delete » rouge | D18, ligne Composants |
+| 5 | Le texte du bouton dit ce qui se passe ensuite | « Create Account » → « Next » | D12 (déjà là) |
+
+- Slide 1 : couverture. Slide 6 : pub pour un ebook UX/UI de 510 pages (« lien en bio »), ignorée.
+- Récupération : les slides 2 et 4 renvoyaient des erreurs 403/429/503 avec curl. Lues depuis le navigateur intégré, une fois chargées dans la page.
+- Limites :
+  - La carte « Do » de la slide 3 écrit chaque mot avec une majuscule (« Keep Your Account And Personal… »), ce qui contredit D18 (casse de phrase). Garder l'idée, pas la casse.
+  - Des icônes simples et du même jeu, pas des emojis (c'est un signe « fait par IA » pour la passe unslop).
+  - Le rouge seul ne suffit pas (daltonisme) : le libellé du bouton doit aussi dire l'action (T3, accessibilité).
+- Format : même compte que la source 28. Ici encore plus de favoris que de likes en proportion (358 pour 438).
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
