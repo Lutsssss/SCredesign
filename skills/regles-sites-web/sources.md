@@ -645,6 +645,16 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 37. Arrondis imbriqués, version précédente
+
+- Source : @matteocourquin, 20 s, https://vm.tiktok.com/ZGd4QNpUo/ (2,3 K vues, 77 likes). Description : « Ajuste tes border radius ! »
+- Même règle que la source 34, publiée avant elle : rayon extérieur = rayon intérieur + padding. Une carte montre un bouton dans une carte arrondie, puis les deux arrondis repérés et validés.
+- Seul ajout : c'est un détail qu'on remarque sans savoir le nommer, et des arrondis bien emboîtés rendent tout de suite l'interface « propre et maîtrisée ».
+- Dans le skill : D18, ligne Arrondis imbriqués (aucune règle nouvelle).
+- Limite : le bouton de la démo s'appelle « Valider », que D12 interdit.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
