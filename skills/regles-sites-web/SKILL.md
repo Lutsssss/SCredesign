@@ -1,0 +1,133 @@
+---
+name: regles-sites-web
+description: Règles de design, sécurité, légal (France), SEO, qualité technique, visibilité dans les IA et travail avec l'IA à appliquer quand on crée, modifie, audite ou lance un site internet, une landing page, une app web ou un SaaS pour l'utilisateur. Use when building, reviewing or launching any website, landing page, web app or SaaS, and when the user sends TikTok links about web design or security to learn from.
+---
+
+# Règles pour les sites web
+
+Règles tirées des TikToks envoyés par l'utilisateur, qui veut qu'elles soient appliquées sur tous ses sites. Le numéro entre crochets renvoie à la vidéo source dans [sources.md](sources.md).
+
+## Comment s'en servir
+
+- Quand tu construis un site, applique dès le départ chaque règle qui le concerne.
+- Avant de dire qu'un site est fini, vérifie toutes les règles et rends un tableau : OK / À faire / Sans objet. Exemple : L3 est sans objet s'il n'y a pas d'abonnement.
+- Si une règle contredit une demande explicite de l'utilisateur, suis l'utilisateur et signale la règle concernée.
+
+## Design et conversion
+
+- **D1** Le titre dit le problème du client et la promesse, pas le nom de l'entreprise. « Fuite d'eau ? On passe aujourd'hui. » [2]
+- **D2** Le formulaire a le minimum de champs. Idéalement 2 questions qui trient les bons prospects. [2] S'il faut plus de champs : les regrouper par thème ou en étapes avec une barre de progression (D6), chaque libellé collé à son champ. Le site remplit ce qu'il peut deviner (attributs `autocomplete`, ville déduite du code postal). [28]
+- **D3** Preuve sociale : photos avant/après de vrais projets proches du client, plutôt que des avis seuls, et jamais des logos au hasard. [2]
+- **D4** Une landing page = une page, un formulaire, aucun menu. [2]
+- **D5** Après l'envoi, une action immédiate (choisir un créneau) au lieu de « on vous recontactera ». [2] La page de confirmation dit ce qui se passe et quand (« Demande reçue : on vous rappelle demain avant midi »), pas un simple numéro de dossier : c'est la fin du parcours qu'on retient. [28]
+- **D6** Barre de progression ou de chargement : lente au début, rapide à la fin. Jamais figée à 99 %. [6][30]
+- **D7** Look premium : une seule offre mise en avant, jamais « pas cher », de l'espace vide, le texte parle du client plus que de l'entreprise, un prix affiché plutôt que « ça dépend ». [7] Page de prix : voir D20.
+- **D8** Promo e-commerce : offrir plus de produit (« +50 % offert ») plutôt qu'une baisse de prix (« -35 % »). [9]
+- **D9** Pour sortir du look « site fait par IA » : d'abord enlever les tics de Claude (bannières, effets de verre partout, pastilles à fond coloré) [25]. Ensuite, sur un site React/Next.js : piocher 1 ou 2 composants animés dans React Bits (gratuit), Skiper UI (composants gratuits + premium payants) ou Vengeance UI (open source), au lieu d'animer toute la page. Respecter `prefers-reduced-motion`. Sans objet pour un site HTML/CSS simple : ces librairies sont React uniquement. [19]
+- **D10** Look « studio éditorial » qui fait récent : fond blanc cassé, texte presque noir, une seule police sans-serif sobre, le nom de la marque en très grand à l'ouverture, beaucoup d'espace, petites étiquettes discrètes (année, numéros 01 à 04), photos en noir et blanc ou peu saturées. [20]
+- **D11** Fluidité au scroll : le texte d'intro apparaît avec un léger flou, les images glissent doucement, une section sombre casse le rythme, un titre reste collé à gauche pendant que la liste défile à droite (services, FAQ). En CSS natif d'abord (`animation-timeline: view()`, `position: sticky`), une librairie seulement si ça ne suffit pas. Respecter `prefers-reduced-motion`. [20]
+- **D12** Texte des boutons : dire ce que le client obtient en cliquant, avec un verbe et si possible « mon/ma » : « Recevoir mon devis », « Voir comment ça marche », « Trouver ma taille », « Réserver mon créneau ». Jamais « Valider », « Envoyer », « En savoir plus », « Découvrir », « Cliquez ici ». Un seul bouton principal par écran. L'urgence (« avant minuit », « avant rupture ») seulement si elle est vraie : une fausse urgence est une pratique commerciale trompeuse. [22][24][25][29]
+- **D13** Site à plusieurs pages : menu de 4 liens maximum + 1 bouton, pas de lien « Accueil » (le logo y mène), pas de sélecteur de langue si le site n'existe qu'en une langue, une seule police. Les landing pages gardent D4 (aucun menu). [25]
+- **D14** La grande photo du haut montre ce que le client vient chercher (le paysage où il va rouler, la voiture qui brille), pas les coulisses (l'atelier, les outils). « Le boulanger parle de ses baguettes, pas de son four. » [25]
+- **D15** Arrondis selon la cible : boutons peu arrondis pour une clientèle haut de gamme, plus ronds pour un public large et convivial. [25]
+- **D16** Animations à demander par leur nom exact. Utiles partout : hover feedback (couleur ou fond qui change au survol, sans gros mouvement), sticky nav (menu qui reste en haut et peut rétrécir au scroll), dropdown menu (utilisable au clavier), back-to-top button (pages longues seulement). Un seul effet « wow » par site, sur ordinateur uniquement (`@media (hover: hover) and (pointer: fine)`) : magnetic button (le bouton principal suit la souris de quelques pixels), cursor spotlight (halo qui suit la souris, sur fond sombre) ou tilt card (carte qui s'incline de quelques degrés). Scroll reveal sur quelques éléments seulement, pas sur chaque section (D11). À éviter : custom cursor (cache le vrai curseur, gêne l'accessibilité) et smooth scrolling en JavaScript (détourne le scroll : `scroll-behavior: smooth` en CSS suffit pour les ancres). Tout est coupé sous `prefers-reduced-motion`. [27]
+- **D17** Le bouton principal est grand et facile à atteindre. Sur mobile, chaque cible tactile fait au moins 44 × 44 px et reste espacée des autres (WCAG 2.2 exige 24 px minimum). Les conventions sont respectées : logo en haut à gauche qui ramène à l'accueil, icônes à leur sens habituel (☰ = menu, loupe = recherche, cœur = favori). [28][31] Sur une landing page, le bouton principal est plus gros que ce qui paraît normal (texte vers 22 px). [29]
+- **D18** Finitions qui font « pro » : [29]
+  - Texte : paragraphes alignés à gauche, jamais centrés au-delà de 2 lignes. Texte courant en regular (400), gras rare, sinon plus rien ne ressort. Libellés en casse de phrase (« Nos services », pas « Nos Services »). Titres avec un interligne serré (1,1 à 1,2) et plus d'espace au-dessus qu'en dessous. Textes de tailles différentes sur une même ligne alignés sur la ligne de base (`align-items: baseline`). Chiffres des tableaux alignés à droite (`font-variant-numeric: tabular-nums`).
+  - Couleur : jamais de gris pur, le teinter légèrement (bleu ou couleur de marque). Une seule teinte pour toutes les nuances d'une couleur. Sur un fond coloré, texte teinté de ce fond plutôt que noir pur. En dark mode, couleur de marque adoucie.
+  - Composants : texte du bouton vers la moitié de sa hauteur. Padding plus grand sur les côtés qu'en haut (`12px 22px`). Plusieurs petites ombres superposées plutôt qu'une grosse. Label au-dessus du champ (le placeholder disparaît quand on tape). « Supprimer » loin de « Enregistrer ». Un bouton d'action dans chaque état vide (« Aucun projet » + « Nouveau projet »).
+  - Arrondis imbriqués : arrondi extérieur = arrondi intérieur + espace entre les deux (24 + 16 = 40 px). Dans l'autre sens, l'intérieur = extérieur − espace, jamais moins de 4 px. [34]
+- **D19** Micro-interactions qui font « fini » : [31]
+  - Succès confirmé par une coche et une petite pulsation, pas un texte qui change d'un coup.
+  - Un élément qui s'ouvre grandit depuis sa place au lieu d'être remplacé par un autre (API View Transitions, sans animation si le navigateur ne la gère pas) : l'œil ne le perd pas.
+  - Changement d'icône en fondu avec un léger flou (copier → coche), jamais un remplacement sec qui ressemble à un bug.
+  - Au bout d'un carrousel qu'on fait glisser, un léger effet élastique plutôt qu'un arrêt sec. Jamais sur le scroll de la page (D16).
+  - Entrée principale révélée par un masque qui balaie (`clip-path`) plutôt qu'un simple fondu. Une seule par page (D16).
+  - Une fenêtre ouverte estompe le reste de la page : un seul point focal à la fois.
+  - Plus une action est fréquente, moins elle est animée : une animation vue 100 fois par jour finit par agacer.
+  - Tout est coupé sous `prefers-reduced-motion`.
+- **D20** Page de prix : [28][31][32]
+  - 3 formules maximum. Pour chacune, les 3 fonctionnalités qui comptent, le reste dans un tableau comparatif à part.
+  - Prix en grand et lisible, TTC pour les particuliers. La formule recommandée est le choix évident : bordure de couleur, bouton plein (les autres en contour), badge « Le plus choisi » seulement si c'est vrai.
+  - Bascule Mensuel / Annuel bien visible, avec l'économie en euros (« Économise 48 €/an ») et le montant vraiment facturé (« 192 € facturés par an »).
+  - Boutons qui disent ce qui se passe : « Créer mon compte », « Essayer 14 jours », « Parler à l'équipe » (D12). Un essai gratuit déclenche le rappel de L4.
+  - Réassurance sous les prix : paiement sécurisé, sans engagement, remboursement, note des clients. Seulement les garanties et la note qui sont réelles (L2).
+- **D21** Couleurs en 60-30-10 : 60 % de fond (blanc pour un rendu net, presque noir pour un rendu tech), 30 % de surfaces (cartes, panneaux) qui sont une simple nuance plus claire ou plus foncée du fond, 10 % de couleur de marque, réservée à ce que l'utilisateur doit toucher (bouton principal, liens, sélection). Chaque couleur a un rôle, jamais « parce que ça fait stylé ». Test des yeux plissés : en plissant les yeux devant l'écran, une seule chose doit ressortir. Sinon, la couleur de marque est trop présente. [33]
+
+## Sécurité
+
+- **S1** Compte bloqué après 5 mauvais mots de passe d'affilée. [1]
+- **S2** Connexion depuis un pays ou un appareil inconnu : bloquée, ou alerte envoyée au propriétaire. [1]
+- **S3** Fausse page admin piège avec de fausses données, qui déclenche une alerte quand on la visite. [1]
+- **S4** Alerte en temps réel sur le téléphone avec un bouton « Bloquer ». [1]
+- **S5** Sans réponse au bout de 5 minutes, le site se fige tout seul : lecture seule, export clients bloqué, toutes les sessions déconnectées. [1]
+- **S6** Toute automatisation (script, IA) peut fermer, figer ou bloquer, **jamais supprimer**. [1]
+- **S7** Admin : connexion par passkey (empreinte ou visage), journal des actions, liste des appareils qu'on peut révoquer. [1]
+- **S8** Buckets de stockage privés. [3]
+- **S9** « Supprimer » efface vraiment le fichier du stockage. [3]
+- **S10** Erreurs suivies (Bugsink) et disponibilité surveillée à la minute (Uptime Kuma). [5]
+- **S11** Aucune clé secrète dans le front. Test : DevTools → Network → All → recharger → filtrer `sk`. Si une clé apparaît (`sk-ant-…`, `sk-…`), on la passe côté serveur et on la régénère. [10]
+- **S12** App mobile : déverrouillage Face ID / empreinte si l'appareil le permet, mot de passe sinon (Expo : `expo-local-authentication`). [11]
+- **S13** HTTPS partout : `http://` redirige vers `https://`, certificat valide. [22]
+- **S14** Formulaires : validation côté serveur (celle du navigateur se contourne) et anti-spam invisible : champ piège caché (honeypot) ou Cloudflare Turnstile, pas de CAPTCHA à puzzle. [22]
+
+## Légal (France)
+
+- **L1** La politique de confidentialité liste les données collectées, l'usage de l'IA et chaque tiers qui reçoit des données. [3]
+- **L2** Aucun faux témoignage. [3]
+- **L3** Résilier en 3 clics maximum, pas plus d'étapes que pour s'inscrire. [3]
+- **L4** Rappel envoyé avant qu'un essai gratuit devienne payant. [3]
+- **L5** Chatbot IA : réponse prévue face à un utilisateur en détresse (renvoi vers une aide humaine). [3]
+- **L6** Statistiques de visite sans cookies (Umami), donc pas de bannière à afficher. [5] Si on ajoute un outil qui pose des cookies (Microsoft Clarity, Google Analytics, pixel Meta), bannière obligatoire avec « Refuser » aussi visible qu'« Accepter » (règle CNIL), et l'outil ne se charge qu'après accord. [22][23]
+- **L7** Pages obligatoires, en lien dans le pied de page : mentions légales (tout site pro, loi LCEN), politique de confidentialité (L1), CGV si on vend en ligne, CGU si les utilisateurs ont un compte. [22]
+
+## SEO
+
+- **R1** Site inscrit sur Google Search Console et Bing Webmaster Tools, avec une fiche Google Business Profile qui pointe vers le site. [4][23]
+- **R2** Une page = une recherche précise visée. Titre et méta-titre contiennent le mot-clé, et si pertinent un chiffre, une date ou un lieu. [4] Une page par service, titre au format « service + zone » (« Débouchage canalisation Lyon 3e »), et une méta-description propre à chaque page. [22][23]
+- **R3** Chaque image a un texte alternatif (alt) avec un mot-clé. [4]
+- **R4** Les pages longues ont un sommaire avec des mots-clés dans les sous-titres. [4]
+- **R5** Les liens internes sont posés sur des mots-clés, jamais sur « cliquez ici ». [4]
+- **R6** Données structurées schema.org (produit, avis, article, événement…). [4]
+- **R7** Backlinks presse : répondre 2 à 3 fois par semaine aux demandes de journalistes sur PressValue ou Castiz, en 2-3 phrases avec un angle clair. Suivre les nouveaux liens dans Search Console. [12]
+- **R8** Visibilité dans les IA : le site ne pèse que la moitié de ce que l'IA sait d'une entreprise. Remplir aussi les profils hors site (liste des 20 dans sources.md [13]). La plupart des entreprises n'en remplissent que 2 ou 3. [13][23]
+- **R9** `sitemap.xml` généré et envoyé dans Search Console. `robots.txt` présent, qui ne bloque ni tout le site (`Disallow: /` oublié après la préprod) ni, par erreur, les robots IA (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended). [22][23]
+- **R10** Image de partage (`og:image`, 1200 × 630) pour les réseaux sociaux, et un favicon (affiché aussi dans les résultats Google sur mobile). [22]
+
+## Qualité technique
+
+- **T1** Vitesse : images compressées (WebP ou AVIF, à la taille affichée, `loading="lazy"` sous le premier écran), test PageSpeed Insights en mobile avant livraison. [22][23]
+- **T2** Responsive vérifié sur un écran de téléphone (375 px de large). [22]
+- **T3** Contraste du texte suffisant : au moins 4,5:1 pour le texte normal (WCAG AA). [22]
+- **T4** Page 404 personnalisée avec un lien vers l'accueil et vers le formulaire. Aucun lien cassé avant livraison. [22]
+- **T5** Vitesse perçue, surtout pour une app ou un SaaS : [30]
+  - Toute action montre une réponse en moins de 400 ms (seuil de Doherty), sinon on a l'impression que ça rame. [31]
+  - Attente : un skeleton (forme grise de ce qui arrive) au lieu d'un spinner. Aucun spinner si le chargement dure moins de 300 ms environ. Dire ce qui se passe vraiment (« Envoi de tes 3 photos… ») au lieu de « Chargement… ».
+  - Prendre de l'avance : optimistic update (l'interface réagit avant la réponse du serveur, et revient en arrière avec un message si ça échoue). Upload lancé dès que le fichier est choisi, avant le clic sur « Publier » (et effacé du stockage s'il n'est jamais publié, S9). Page ou contenu suivant préchargé (Speculation Rules, ou `<link rel="prefetch">`). Recherche lancée pendant la frappe, avec environ 250 ms d'attente entre deux requêtes.
+  - Animations d'interface courtes (150 à 300 ms). Barre de progression qui accélère à la fin (D6).
+
+## Travailler avec l'IA
+
+Ces règles concernent la façon de construire, pas le site livré : elles ne vont pas dans le tableau de fin de site.
+
+- **W1** Modern Web Guidance (Google Chrome) installé dans l'agent de code, pour du HTML/CSS/JS moderne au lieu de pratiques de 2019. Installé dans Claude Code le 2026-12-07 (plugin `modern-web-guidance@googlechrome`, portée utilisateur) : s'en servir pour tout site. Vieux code : `npx modern-web-guidance@latest legacy-scan`. [14]
+- **W2** Demander un style par son nom exact : rébus (texte avec des images dans la ligne), glassmorphism, typographie modulaire. [8] Tendances 2026 et où les utiliser : liquid glass (flou, bords lumineux, profondeur) pour cartes, barre de navigation, boutons ; bento grid (blocs de tailles différentes) pour landing page et sections d'avantages ; giant type (texte géant) pour le haut de page ; soft 3D (objets 3D doux, comme gonflés) pour icônes et visuels produit. Une ou deux par site, pas les quatre. [21] Le verre sur 1 ou 2 éléments, pas partout (voir D9). [25] Pareil pour les animations : leurs noms sont dans D16. [27]
+- **W3** Ne pas envoyer de PDF à Claude (lu page par page en images, environ 3 000 tokens par page). Le convertir d'abord en Markdown : Google Drive → Ouvrir avec Google Docs → Télécharger en `.md`. [15]
+- **W4** Avant de demander un design à Claude, lui montrer 2 ou 3 références trouvées sur : Land-book (land-book.com) et Landdding (landdding.com) pour les landing pages, Recent Design (recent.design, ex-Godly) pour une galerie large, 60fps (60fps.design) pour les animations d'apps mobiles, Font in Logo (fontinlogo.com) pour retrouver la police d'un logo connu. Motionsites (motionsites.ai) : 800+ prompts de sites animés à copier dans Claude. [26]
+
+## Business (clients)
+
+- **B1** Fin d'année : envoyer à chaque client un récap façon Spotify Wrapped (meilleur résultat, nombre d'interventions, chiffre généré, plus grosse progression). [16]
+- **B2** Argument de vente d'un site : il convertit la demande qui existe déjà. Un client recommandé par bouche-à-oreille vérifie sur Google avant d'appeler. [17]
+- **B3** Argument de vente : à service égal, un site soigné fait paraître l'entreprise compétente, un site moche la fait paraître douteuse. [25] Limite : le beau ne sauve pas un parcours mal pensé. [28]
+
+## Ajouter de nouveaux TikToks
+
+1. Depuis un dossier de travail (pas ce dossier de skill) : `uv run "<dossier de ce skill>/tiktok.py" URL1 URL2 ...` (le chemin s'affiche en haut du skill quand il se charge). Sortie : `./tiktoks/<id>/` avec info.txt, transcript.txt et frame_1..6.jpg.
+2. Lis info.txt et transcript.txt, puis regarde les images. Corrige les mots mal transcrits (noms d'outils surtout).
+3. Si l'URL contient `/photo/` (diaporama), yt-dlp échoue. Ouvre la page dans le navigateur intégré, récupère les `img` uniques avec naturalWidth > 400, télécharge-les avec curl. Titre, légende et compteurs (likes, favoris, partages) : `get_page_text` du navigateur. Le sélecteur `[data-e2e="browse-video-desc"]` ne marche pas toujours.
+4. Si un téléchargement s'arrête en cours (« bytes read, more expected »), relance la même URL.
+5. Ajoute les nouvelles règles ci-dessus (numéro suivant dans la bonne catégorie, ou une nouvelle catégorie), puis le détail de la vidéo dans sources.md, avec le numéro de source suivant. Modifie la copie git du dépôt SCredesign (`~/.claude/plugins/marketplaces/scredesign/skills/regles-sites-web/`), jamais celle du cache (`~/.claude/plugins/cache/…`), écrasée à chaque mise à jour.
+6. Commit dans ce dépôt. Push seulement avec l'accord de l'utilisateur, puis monte la version dans `.claude-plugin/plugin.json` (0.3.0 → 0.3.1) et lance `claude plugin update redesign@scredesign`.
+
+Le script tourne sous Python 3.12 via uv (le Python 3.15 du système n'a pas onnxruntime) et épingle `av<18` (av 19 casse faster-whisper 1.2.1).

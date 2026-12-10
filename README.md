@@ -13,7 +13,7 @@ Dans Claude Code :
 /plugin install redesign@scredesign
 ```
 
-Sans le système de plugins : copie le dossier `skills/redesign` dans `~/.claude/skills/`.
+Sans le système de plugins : copie les dossiers `skills/redesign` et `skills/regles-sites-web` dans `~/.claude/skills/`.
 
 ## Utilisation
 
@@ -45,6 +45,12 @@ Si le skill [unslop](https://heydamir.design/unslop) est installé chez toi, `/r
 
 Si le skill [Impeccable](https://impeccable.style) est installé chez toi, `/redesign` l'utilise en plus pour une passe de finition. Il n'est pas obligatoire.
 
+## Skill inclus : regles-sites-web
+
+Le plugin contient aussi `regles-sites-web` : des règles de design, conversion, sécurité, légal (France), SEO et qualité technique, tirées de vidéos TikTok sur le web design. Chaque vidéo est résumée et créditée dans `skills/regles-sites-web/sources.md`. Claude s'en sert dès qu'il crée, modifie ou audite un site, et `/redesign` l'applique à chaque passage.
+
+Pour en ajouter : envoie un lien TikTok à Claude. Le script `tiktok.py` télécharge la vidéo, la transcrit et en extrait des images (il faut [uv](https://docs.astral.sh/uv/) et ffmpeg).
+
 ## Ajouter un thème
 
 Copie `skills/redesign/themes/_template.md` en `themes/<nom>.md`, remplis-le, et `/redesign <nom>` fonctionne.
@@ -62,7 +68,7 @@ One Claude Code command that redesigns your whole site: design system, every pag
 /plugin install redesign@scredesign
 ```
 
-Or copy `skills/redesign` into `~/.claude/skills/`.
+Or copy `skills/redesign` and `skills/regles-sites-web` into `~/.claude/skills/`.
 
 ### Use
 
@@ -74,6 +80,8 @@ Open Claude Code in your site's folder:
 - `/redesign luxe /pricing`: one page only
 
 It works on a new git branch, takes before/after screenshots, keeps every URL, never invents content, and ends with a rules report (✅ done · 🔧 fixed · 📝 TODO). If the [unslop](https://heydamir.design/unslop) skill is installed, it runs an unslop pass by default to remove the AI look; `--no-unslop` turns it off. If the Impeccable skill is installed, it adds a polish pass with it. Both are optional.
+
+The plugin also ships `regles-sites-web`, a set of design, conversion, security, French legal, SEO and technical-quality rules (in French) taken from web design TikToks, each credited in its `sources.md`. Claude uses it whenever it builds or reviews a site, and `/redesign` applies it on every run. Send Claude a TikTok link to add more (needs uv and ffmpeg).
 
 ### Add a theme
 

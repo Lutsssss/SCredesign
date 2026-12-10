@@ -1,0 +1,618 @@
+# Sources des règles
+
+Une section par TikTok. Les numéros de section sont ceux cités entre crochets dans SKILL.md.
+
+## 1. Sécurité : que faire quand un pirate est déjà entré
+
+- Source : @dev_dson, 2 min 55, https://vm.tiktok.com/ZGd4Pr6XN/
+- Idée : le mot de passe ne suffit pas. Le site doit réagir tout seul d'abord, comme un corps face à un microbe. L'humain arrive après.
+
+Trois niveaux :
+1. **Réflexes** (règles fixes, sans IA)
+   - 5 mauvais mots de passe d'affilée → la porte se ferme.
+   - Connexion depuis un pays jamais vu → la porte se ferme.
+   - Piège (honeypot) : une fausse page admin avec de fausses données. Le pirate perd son temps, et toi tu sais qu'il est là.
+2. **Assistant IA qui demande ta confirmation**
+   - Appareil inconnu → message sur ton téléphone : « Je bloque ? » Tu appuies, il agit.
+   - Si c'est grave, il t'appelle avec une voix IA à qui tu peux répondre.
+3. **Assistant IA quand tu n'es pas là**
+   - 5 minutes sans réponse → il fige le site. La boutique reste visible, mais plus rien ne peut être modifié.
+   - Il bloque l'export de la liste clients et déconnecte tout le monde.
+
+**Règle d'or : l'assistant peut fermer, figer, bloquer. Jamais supprimer.**
+
+Au retour, 4 étapes : se reconnecter avec empreinte ou visage (passkey), changer le mot de passe, lire le journal de ce que le pirate a tenté, retirer les appareils inconnus.
+
+---
+
+## 2. Landing page : mauvais, bon ou excellent
+
+- Source : @matteocourquin, 32 s, https://vm.tiktok.com/ZGd4Pyv3d/
+
+| Élément | Mauvais | Bon | Excellent |
+|---|---|---|---|
+| Titre | « Bienvenue chez Dupont Plomberie » | « Plombier à Lyon » | « Fuite d'eau ? On passe aujourd'hui. » (le problème + la promesse) |
+| Formulaire | 10 champs | email + mot de passe | 2 questions qui filtrent les bons prospects |
+| Preuve sociale | « Ils nous font confiance » + logos au hasard | quelques avis clients | photos avant/après de vrais projets, si possible près de chez le client |
+| Liens | menu complet | 2-3 liens | aucun lien : une seule page, un seul formulaire |
+| Confirmation | « Merci, on vous recontactera » | « On vous rappelle aujourd'hui » | « Choisissez un créneau, on vous appelle tout de suite » |
+
+À retenir : chaque élément doit soit rapprocher le visiteur de l'action, soit être supprimé.
+
+---
+
+## 3. Dix façons dont une app « vibe codée » peut te coûter de l'argent (droit français)
+
+- Source : @matteocourquin, 38 s, https://vm.tiktok.com/ZGd4PYceL/ (description : « La 9 c'est la pire »)
+
+| # | Problème | Risque |
+|---|---|---|
+| 1 | Pas de politique de confidentialité | RGPD |
+| 2 | Collecte de données utilisateurs non annoncée | RGPD (transparence) |
+| 3 | Utilisation de l'IA non déclarée | RGPD |
+| 4 | Tiers qui reçoivent les données non nommés | RGPD |
+| 5 | Fichiers « supprimés » encore stockés | RGPD (droit à l'effacement) |
+| 6 | Bucket de stockage public | CNIL : fuite de données |
+| 7 | Faux témoignages sur le site | DGCCRF : pratique commerciale trompeuse |
+| 8 | Résilier demande plus d'étapes que s'inscrire | Interdit : la loi impose la résiliation en 3 clics |
+| 9 | Essai gratuit qui devient payant sans rappel | Droit de la consommation |
+| 10 | Chatbot IA sans garde-fou face à un utilisateur en détresse | Responsabilité |
+
+Check-list avant lancement : vérifier ces 10 points. Les n° 5 et 6 se vérifient dans le code et la config du stockage.
+
+---
+
+## 4. 17 astuces SEO pour être n° 1 sur Google
+
+- Source : @ledevultime, 7 min 41, https://vm.tiktok.com/ZGd4PjQxM/
+- Base : être référencé = être dans la liste. Être en page 1 = du bon contenu + des backlinks (liens d'autres sites vers le tien, sur le même sujet).
+- On référence **page par page** : une page vise une recherche précise (ex. « taxi privé Saint-Malo »).
+
+**Trouver quoi écrire**
+1. S'inscrire sur Google Search Console et Bing Webmaster Tools. C'est le minimum.
+2. Chercher les mots-clés : Google Keyword Planner (gratuit), Haloscan ou Ubersuggest (payants).
+3. Utiliser l'autocomplétion de Google et de YouTube.
+4. Mettre un astérisque `*` entre deux mots dans Google pour voir les mots du milieu.
+5. Écrire sur les sujets tendance liés à ton offre, avant les autres.
+6. Repérer les questions des gens sur les réseaux sociaux et y répondre. Les IA cherchent aussi dans Google.
+7. Citer une personne ou un sujet connu pour capter son trafic.
+
+**Optimiser la page**
+
+8. Mettre des chiffres dans les titres (titre affiché + méta-titre + méta-description).
+9. Mettre des dates dans les titres quand c'est pertinent.
+10. Mettre une localisation : une page par quartier ou arrondissement visé.
+11. Ajouter un sommaire avec des mots-clés dans chaque sous-titre.
+12. Mettre des mots-clés dans le texte alternatif (alt) des images : `pain.jpg` → « pain au levain bio ».
+13. Faire des pages comparatives : « X vs Y », « alternative à X », « avis X ». Rester factuel, sinon c'est puni par la loi.
+14. Mettre les liens internes sur de vrais mots-clés, jamais sur « cliquez ici ».
+
+**Liens externes et technique**
+
+15. Créer une fiche Google Business Profile, même sans local physique, avec les mots-clés principaux et le lien vers le site.
+16. Placer des liens vers ton site sur des sites déjà bien classés : articles invités, annuaires de ta niche, plateformes freelance, annuaires de startups.
+17. Ajouter des données structurées (schema.org) : article, événement, produit, recette, nombre d'avis…
+
+Pas besoin d'appliquer les 17 sur la même page.
+
+---
+
+## 5. Quatre outils auto-hébergés pour un SaaS, sans abonnement
+
+- Source : @maxencemazeau, diaporama de 5 photos, https://vm.tiktok.com/ZGd4P5muq/
+
+| Outil | Remplace | Ce qu'il fait |
+|---|---|---|
+| **PocketBase** | Firebase | Base de données, connexion des utilisateurs et fichiers. Tout le backend dans un seul fichier. |
+| **Umami** | Google Analytics | Visites, provenance, comportement. Sans cookies, donc pas de bannière de consentement. |
+| **Bugsink** | Sentry | Récupère les erreurs de l'app avec tout le détail. Tu vois le bug avant qu'un client te l'écrive. |
+| **Uptime Kuma** | — | Vérifie le site toutes les minutes. S'il tombe, tu reçois une alerte. |
+
+Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/bannière.
+
+---
+
+## Chaîne @matteocourquin (analysée le 2026-12-07)
+
+- Profil : « Matteo | Sites web Créatifs », 3 000 abonnés, 39 K j'aime. Bio : « Je fais de ton site le meilleur de ton secteur », « 39 awards en 1 an ».
+- 15 vidéos, toutes analysées : sources 2, 3 et 6 à 18 ci-dessous.
+- Les plus vues : noms des designs (16,1 K vues, 1 105 j'aime), Modern Web Guidance (9,8 K), landing page (8,3 K). Les moins vues : les vidéos « commente X et je t'envoie… » (290 et 986 vues).
+
+---
+
+## 6. Barre de chargement : le cerveau retient la fin
+
+- Source : @matteocourquin, 27 s, https://www.tiktok.com/@matteocourquin/video/7716229640813022486
+- Deux barres de 10 s qui finissent en même temps : l'une constante, l'autre lente puis rapide. La plupart des gens trouvent la 2e plus rapide.
+- Raison : le cerveau ne fait pas la moyenne du temps, il retient la fin. Une barre bloquée à 99 % est une torture.
+- Règle : mettre la partie lente au début, quand l'utilisateur est encore patient.
+
+---
+
+## 7. Marques cheap vs marques premium
+
+- Source : @matteocourquin, 22 s, https://www.tiktok.com/@matteocourquin/video/7714745209371823382
+
+| Cheap | Premium |
+|---|---|
+| Liste tous ses services | Connue pour une seule chose |
+| Dit « pas cher » | Ne parle jamais du prix comme argument |
+| Remplit chaque centimètre de la page | Laisse de l'espace pour respirer |
+| Parle d'elle-même | Parle du client |
+| Répond « ça dépend » quand on demande le prix | Connaît son chiffre |
+| Change de look chaque année | Garde le même look pendant des années |
+
+---
+
+## 8. Connaître le nom des designs
+
+- Source : @matteocourquin, 21 s, https://www.tiktok.com/@matteocourquin/video/7714732471828401430 (sa vidéo la plus vue)
+- Idée : l'IA sait faire ces designs, le problème est qu'on ne sait pas comment ils s'appellent. « Du texte avec des icônes » peut vouloir dire un million de choses.
+- **Rébus** : un gros titre où des petites images s'insèrent entre les mots (ex. « UNLOCK THE [photo] BEST WORK OF [photo] YOUR LIFE »).
+- **Glassmorphism** : surfaces en verre dépoli, translucides et floues (pas des « lignes en verre »).
+- **Typographie modulaire** : lettres construites à partir de modules géométriques répétés (pas du « texte pixelisé »).
+
+---
+
+## 9. « +50 % offert » bat « -35 % »
+
+- Source : @matteocourquin, 26 s, https://www.tiktok.com/@matteocourquin/video/7714374518529166614
+- Un magasin a alterné les deux offres chaque semaine pendant 4 mois sur la même crème. « 50 % de produit en plus » a vendu presque 2 fois plus.
+- Pourtant -35 % est la meilleure affaire. 50 paraît plus gros que 35 et presque personne ne fait le calcul.
+- À faire : sur une promo, offrir plus de produit plutôt que baisser le prix.
+
+---
+
+## 10. Vérifier que ses clés API ne sont pas visibles
+
+- Source : @matteocourquin, 20 s, https://www.tiktok.com/@matteocourquin/video/7715098725395270934
+- Test sur une app « vibe codée » : clic droit → Inspecter → onglet Network → All → recharger la page → taper `sk` dans le filtre.
+- Si une clé secrète apparaît (ex. Anthropic `sk-ant-…`), elle est dans le front-end, visible par n'importe qui. Quelqu'un peut vider ton budget API ou accéder à ton compte.
+
+---
+
+## 11. Face ID dans les apps mobiles
+
+- Source : @matteocourquin, 21 s, https://www.tiktok.com/@matteocourquin/video/7715820062254370070
+- Forcer la saisie email + mot de passe sur un téléphone qui reconnaît le visage ajoute une friction qu'Apple a supprimée depuis des années.
+- Dans Expo, une seule vérification : l'appareil a-t-il la biométrie ? Oui → Face ID. Non → mot de passe.
+
+---
+
+## 12. Backlinks gratuits grâce aux journalistes
+
+- Source : @matteocourquin, 38 s, https://www.tiktok.com/@matteocourquin/video/7716563394114981142 (description : « Commente "PRESSE" et je t'envoie le process »)
+- Les journalistes français cherchent tous les jours des experts à citer. Plateformes : **PressValue** et **Castiz**.
+- Méthode : choisir une demande liée à ton domaine (un sujet, un témoignage, l'avis d'un expert), répondre clairement en 2-3 phrases avec un vrai angle.
+- Si le journaliste te cite : lien vers ton site depuis un média que Google respecte. Éditorial, naturel, propre : aucun achat de backlink ne vaut ça.
+- Rythme : 2-3 réponses par semaine, suivre les nouveaux liens dans Search Console.
+
+---
+
+## 13. Les 20 plateformes que l'IA lit sur toi
+
+- Source : @matteocourquin, 34 s, https://www.tiktok.com/@matteocourquin/video/7714354688950275350
+- Ton site = 50 % de ce que l'IA sait de toi. Les 50 % restants viennent de ces plateformes. La plupart des entreprises n'en remplissent que 2 ou 3 sur 20.
+
+1. Fiche Google Business
+2. Avis Google
+3. Page LinkedIn
+4. Instagram
+5. Facebook
+6. TikTok
+7. YouTube
+8. Trustpilot
+9. Avis Vérifiés
+10. Pages Jaunes
+11. Societe.com
+12. Wikipédia
+13. Discussions Reddit
+14. Réponses Quora
+15. Forums de ton secteur (même ceux où tu n'as jamais posté)
+16. Crunchbase
+17. Product Hunt
+18. Articles de presse
+19. Classements « meilleurs [ton métier] » écrits par quelqu'un d'autre
+20. Podcasts où tu as été invité
+
+---
+
+## 14. Modern Web Guidance (Google)
+
+- Source : @matteocourquin, 28 s, https://www.tiktok.com/@matteocourquin/video/7715487425556008214
+- Skill publié par Google Chrome qui apprend aux IA de code (Claude Code, Codex, Copilot) à utiliser le web moderne au lieu des pratiques de 2019.
+- Dans la vidéo : 212 fonctionnalités, benchmark de 56 % à 80 %. Sur la page officielle (vérifiée le 2026-12-07) : version 1.0, plus de 200 guides, environ 51 % sans le skill contre 91 % avec.
+- Page : https://developer.chrome.com/docs/modern-web-guidance
+- Installation Claude Code :
+  ```
+  claude plugin marketplace add GoogleChrome/modern-web-guidance
+  claude plugin install modern-web-guidance@googlechrome
+  ```
+- Moderniser un vieux projet : `npx modern-web-guidance@latest legacy-scan`
+
+---
+
+## 15. PDF → Markdown pour économiser les tokens Claude
+
+- Source : @matteocourquin, 33 s, https://www.tiktok.com/@matteocourquin/video/7715116274476403990
+- Selon la vidéo, une page de PDF peut coûter 3 000 tokens : Claude transforme chaque page en image puis en extrait le texte. Un PDF de 50 pages peut consommer une journée d'utilisation.
+- À la place : déposer le PDF sur Google Drive → les 3 points → Ouvrir avec Google Docs → Télécharger au format Markdown (.md) → envoyer ce fichier.
+
+---
+
+## 16. Un récap « Spotify Wrapped » pour tes clients
+
+- Source : @matteocourquin, 26 s, https://www.tiktok.com/@matteocourquin/video/7715840231005539606
+- En fin d'année, envoyer à chaque client un récap stylé « Ton année avec nous » : meilleur résultat, nombre d'interventions, chiffre généré, plus grosse progression.
+- Pourquoi : le client voit que tu tiens à sa marque et que tu fais un effort que personne d'autre ne fait. Plus il reste longtemps, mieux c'est pour toi.
+
+---
+
+## 17. « Je n'ai pas besoin de site, tout vient du bouche-à-oreille »
+
+- Source : @matteocourquin, 32 s, https://www.tiktok.com/@matteocourquin/video/7716191773097233686
+- Exemple : un ami te recommande un dentiste. Tu le cherches sur Google, tu regardes son site, tu lis les avis, puis seulement tu prends rendez-vous.
+- La question à poser au client : quand quelqu'un te recommande, où cette personne peut-elle aller pour en savoir plus et te faire confiance ? Si la réponse est « nulle part », il perd des clients.
+- Un site ne crée pas seulement de la demande, il convertit celle qui existe déjà.
+
+---
+
+## 18. Sommeil (hors sujet)
+
+- Source : @matteocourquin, 22 s, https://www.tiktok.com/@matteocourquin/video/7715449769233042710
+- Format « Si tu dors X heures… » de 0 à 15 h. Conclusion : 7 à 9 h par nuit. Aucune règle web.
+
+---
+
+## 19. Trois librairies de composants animés pour un site « premium, pas AI-slop »
+
+- Source : @melvynx.dev, 38 s, https://vm.tiktok.com/ZGd4a1NMV/ (23,7 K vues). Description : « Ton site vibe codé ressemble à tous les autres ? Ça vient souvent des composants. »
+- Idée : un site fait avec l'IA ressemble aux autres à cause des composants de base. Des composants animés tout prêts changent le rendu en quelques minutes. On copie-colle, ou on demande à Claude de le faire.
+- Détails vérifiés sur les sites officiels le 2026-12-07 :
+
+| Librairie | Ce qu'elle apporte (vidéo) | Prix | Stack | Installer un composant |
+|---|---|---|---|---|
+| **React Bits** https://reactbits.dev | 200+ composants animés : effets au scroll, fonds animés, effets qui suivent la souris | Gratuit (licence MIT + Commons Clause, usage commercial OK). Une version Pro payante existe à côté. | React (JS ou TS), CSS ou Tailwind. Ports Vue, Svelte, Solid. | `npx shadcn@latest add @react-bits/SplitText-TS-TW`, ou copier le code depuis l'onglet Code |
+| **Skiper UI** https://skiper-ui.com | Cartes qui s'empilent au scroll, carrousels 3D, menus animés | Mixte : composants gratuits + premium (129 $ ou 549 $, paiement unique) | Next.js, Tailwind, Motion, shadcn/ui | `npx shadcn add @skiper-ui/skiper40` (un seul fichier par composant) |
+| **Vengeance UI** https://www.vengenceui.com (attention à l'orthographe de l'URL) | Animations modernes, blocs de design tout prêts. Selon la vidéo, la meilleure des trois. | Open source, aucun prix affiché | React / Next.js, Tailwind, shadcn | `npx shadcn@latest add @vengeanceui/<composant>` après avoir ajouté le registre dans components.json |
+
+- Aucune des trois ne propose de version HTML/CSS pure.
+- Limite : trop d'animations contredit D7 (espace vide, look premium) et alourdit la page. 1 ou 2 effets bien placés (fond du hero, apparition du titre) suffisent.
+
+---
+
+## 20. « Webdesign 2026 » avant/après : site d'un studio d'architecture (Velde)
+
+- Source : @webdesigndorsten, 13 s, https://vm.tiktok.com/ZGd4aLvtn/ (249 K vues, 11,5 K likes). Description : « Webdesign before and after. » L'auteur propose son prompt en commentaire et tague #claude.
+- Pas de voix : la bande-son est une musique, la transcription n'apporte rien. Tout vient des images.
+- Ce qu'on voit (« avant » = maquette grise vide, « après » = site du studio Velde, architecture et intérieur en Scandinavie) :
+  1. Ouverture : seulement le logo « Velde® » en énorme, noir sur blanc cassé.
+  2. Phrase de présentation en très gros caractères, qui apparaît au scroll avec un flou de mouvement.
+  3. Projets : images posées sur une grille libre, chacune avec un nom (Havn, Lindholm, Meridian) et une année. Photos d'architecture en noir et blanc.
+  4. Services : section sombre, numérotée (« 04 Build Management & Renovation »), liste à puces à gauche, photo à droite.
+  5. FAQ : titre « Questions & Answers » fixé à gauche, questions numérotées qui défilent à droite et s'estompent en haut et en bas, lien « Send a question → ».
+- Limite : la phrase d'accroche parle de l'entreprise (« Velde is an architecture… studio »), ce qui contredit D1. Garder la mise en forme, pas ce texte.
+
+---
+
+## 21. Quatre tendances design 2026
+
+- Source : @brandlet_official, diaporama de 6 images, https://vm.tiktok.com/ZGd45oMRQ/ (6,7 K j'aime). Légende : « If your site still looks like this, your brand looks like 2023. Save this before your next redesign. »
+- Accroche : « Your design still looks like 2023. 4 trends taking over 2026. »
+
+| Tendance | À quoi ça ressemble | À utiliser pour |
+|---|---|---|
+| **Liquid glass** | Carte translucide floutée devant des taches de couleur, bord clair, effet de profondeur | Cartes, barres de navigation, boutons |
+| **Bento grid** | Grille de blocs arrondis de tailles différentes (logo, typo, photos, appli) | Landing pages, sections de fonctionnalités |
+| **Giant type** | Un mot énorme qui remplit la largeur (« NOTHIN' » blanc sur noir) avec peu d'autres éléments | Haut de page, affiches, packaging |
+| **Soft 3D** | Objets 3D mats et rebondis, comme gonflés (cube matelassé violet, fauteuil arrondi) | Icônes d'app, visuels produit |
+
+- Dernière slide : « Save this before your next redesign » + pub pour l'agence (lien en bio).
+- Lien avec les autres règles : giant type rejoint D10 (nom de marque en très grand) ; liquid glass est une version plus récente du glassmorphism (W2, source 8).
+- Limite : ce sont des modes, pas des règles de conversion. Pour un site d'entreprise locale, D1 (le titre dit le problème et la promesse) passe avant le texte géant décoratif.
+
+---
+
+## 22. 20 choses à vérifier avec Claude avant de lancer un site
+
+- Source : @pabloetlucas, 37 s, https://vm.tiktok.com/ZGd4medTx/ (32,1 K vues, 1,7 K likes). Description : « 20 choses que tu dois ABSOLUMENT vérifier avec Claude ! »
+- Mots mal transcrits corrigés : « clés à pays » = clés API, « consottement » = consentement, « fage d'icône » = favicon, « robot contexte » = robots.txt, « réconcible » = responsive, « réparle » = répare.
+- La liste, et où elle va dans le skill :
+
+| # | Point de la vidéo | Règle |
+|---|---|---|
+| 1-2 | Politique de confidentialité, CGU | L1, L7 |
+| 3 | Clés API hors du front | S11 (déjà là) |
+| 4 | Forcer le HTTPS | S13 |
+| 5 | Bandeau de consentement cookies | L6 (nuancé) |
+| 6 | Méta-titres et méta-descriptions | R2 |
+| 7-8 | Image de partage réseaux sociaux, favicon | R10 |
+| 9 | Sitemap et robots.txt | R9 |
+| 10 | Textes alternatifs des images | R3 (déjà là) |
+| 11-12 | Compresser les images, tester la vitesse | T1 |
+| 13 | Contraste des couleurs | T3 |
+| 14 | Responsive | T2 |
+| 15-16 | Page 404 personnalisée, liens cassés | T4 |
+| 17-18 | Validation des formulaires, anti-spam | S14 |
+| 19 | Outil d'analytics | L6 (Umami, déjà là) |
+| 20 | Un seul call-to-action clair | D12 |
+
+- Limites : la vidéo oublie les mentions légales, obligatoires en France pour tout site pro (ajoutées dans L7). Les CGU ne sont utiles que si les utilisateurs ont un compte. Le bandeau cookies n'est obligatoire que si un outil pose des cookies non exemptés : avec Umami seul, il n'en faut pas.
+
+---
+
+## 23. 10 choses à faire après la mise en ligne d'un site
+
+- Source : @nicholas.kw.cheung, 26 s, en anglais, https://vm.tiktok.com/ZGd4mrRuK/ (44,4 K vues, 3,2 K likes). Titre : « 10 things to do after website goes live that gets you customer ».
+- Mots mal transcrits corrigés : « Robotics T » = robots.txt, « Microsoft Charity » = Microsoft Clarity, « Being Webmaster Tool » = Bing Webmaster Tools, « page speed » = PageSpeed Insights, « revealed sites » = review sites (sites d'avis).
+- La liste : 1. Google Search Console. 2. Vérifier que robots.txt ne bloque pas les robots IA par accident. 3. Envoyer le sitemap XML. 4. Installer Microsoft Clarity. 5. Bing Webmaster Tools. 6. Google Business Profile. 7. Une landing page par service. 8. Titre de page au format « service + zone desservie ». 9. Tester la vitesse avec PageSpeed. 10. Créer des profils sur tous les sites d'avis (à l'écran : Google, Yelp, Trustpilot, Facebook).
+- Dans le skill : R1, R2, R8, R9, T1, L6.
+- Limites : Microsoft Clarity (cartes de chaleur, enregistrements de sessions) pose des cookies, donc en France il faut une bannière de consentement (L6). Yelp est peu utilisé en France : préférer la liste de la source 13 (Avis Vérifiés, Pages Jaunes…).
+
+---
+
+## 24. Des textes de boutons qu'on a envie de cliquer
+
+- Source : @matteocourquin, 21 s, https://vm.tiktok.com/ZGd4m1r1c/ (2,1 K vues). Titre : « STOP les CTA's que personne n'a envie de cliquer ! »
+
+| À éviter | À utiliser à la place |
+|---|---|
+| Acheter | Trouver ma taille |
+| Cliquez ici | Obtenir mes -20 % |
+| En savoir plus | Voir comment ça marche |
+| Valider | Recevoir mon code |
+| Acheter maintenant | Réserver le mien avant rupture |
+| Voir les soldes | Profiter des -40 % avant minuit |
+| Voir plus | Voir les best-sellers |
+| Commencer | Composer mon pack |
+| Jeter un œil | Finaliser ma commande |
+| Découvrir | Faire le test |
+
+- Principe : le bouton dit ce que le client obtient, souvent à la 1re personne (« mon », « ma »).
+- Limite : « avant rupture » et « avant minuit » ne sont permis que si c'est vrai. Annoncer faussement une offre limitée dans le temps est une pratique commerciale trompeuse (Code de la consommation). Règle D12.
+
+---
+
+## 25. Redesign « premium » de deux sites : atbike et Carglow
+
+- Source : @tekiyo_, 1 min 52, https://vm.tiktok.com/ZGd4mRWC7/ (66 K vues, 12,6 K likes). Description : « vous savez où nous trouver ».
+- Format : maquettes en noir et blanc sur une grille de colonnes en pointillés rouges, « pour que vous captiez que l'architecture compte plus que le style ».
+- Mots mal transcrits corrigés : « At-bike » = atbike, « Carglot » = Carglow, « bugettis » = Bugatti, « On verre » = On vire, « Techio » = Tekiyo.
+- **atbike** (location de vélos) :
+  1. Menu : on enlève « Accueil », les raccourcis, les pastilles et le sélecteur de langue. Résultat : 4 liens, 1 bouton, une seule police, « pour réduire la charge cognitive ». → D13
+  2. Photo du haut : un paysage où on va rouler au lieu de l'atelier. « Si je vais chez le boulanger, je veux qu'il me parle de ses baguettes, pas de son four. » → D14
+  3. Titre en bas à gauche, texte du bouton réécrit pour qu'on comprenne ce qui se passe au clic. → D12
+  4. Logo : partir d'une forme que tout le monde connaît, l'incliner suffit à donner du mouvement.
+- **Carglow** (nettoyage de voitures de luxe à domicile, Suisse romande) :
+  1. On enlève les bannières, les effets de verre et le fond bleu des pastilles « générés par Claude ». → D9
+  2. Photo dans la moitié basse, texte noir sur blanc. Titre plus court à gauche, preuve sociale à droite.
+  3. Boutons moins arrondis « pour s'adapter à une cible à fort pouvoir d'achat ». → D15
+  4. Logo : reprend l'idée de brillance (une étoile), avec plus de caractère.
+- Conclusion : « Si c'est beau, ça paraît compétent. Un logo propre, c'est un service fiable. Un site moche, c'est une boîte douteuse. » → B3
+- Limites : la vidéo dit qu'un site se traduit tout seul selon la langue de l'appareil « depuis 1996 ». C'est faux : c'est le navigateur qui propose une traduction automatique, de qualité variable. Un site qui existe vraiment en plusieurs langues garde un sélecteur discret. Les arrondis selon la cible (D15) sont un avis de l'auteur, sans chiffres.
+
+---
+
+## 26. 8 ressources pour faire du web design avec l'IA
+
+- Source : @promptolog, diaporama de 10 images, https://vm.tiktok.com/ZGd4aw5yf/ (`/photo/7704727883666787616`). Légende : « Voici 8 ressources qui vont te faire gagner du temps si tu fais du web design avec l'IA. »
+
+| Outil | Ce que c'est (diaporama) |
+|---|---|
+| Studio Motionsites (studio.motionsites.ai) | Générateur de sites par IA, présenté comme une alternative moins chère à Lovable |
+| Land-book (land-book.com) | Sélection de landing pages pour l'inspiration |
+| Motionsites (motionsites.ai) | 800+ prompts de sites premium avec effets 3D et animations, à copier dans Claude |
+| Recent Design (recent.design) | Galerie de références web design |
+| Landdding (landdding.com) | Landing pages particulièrement bien conçues |
+| Godly (godly.website) | Sites primés et créations originales |
+| 60fps (60fps.design) | Animations et interactions d'interfaces mobiles |
+| Font in Logo (fontinlogo.com) | Retrouver la police des logos de grandes marques |
+
+- Vérifié le 2026-12-08 : godly.website redirige vers recent.design (`?ref=godly`), Godly et Recent Design sont donc le même site (les slides 5 et 7 montrent la même interface). Land-book bloque les requêtes automatiques (Cloudflare) mais existe. Les autres répondent normalement.
+- Dans le skill : W4. Studio Motionsites n'y est pas : c'est un concurrent de Lovable, pas utile quand on code avec Claude.
+
+---
+
+## 27. 10 animations à demander à Claude Code
+
+- Source : @cenit.ma, 1 min 33, https://vm.tiktok.com/ZGd4H96yL/ (7,3 K vues, 444 likes). Description : « 10 animations à demander à Claude Code pour un site qui a l'air pro. »
+- Idée : Claude sait faire ces animations, il suffit de connaître leur nom. Même principe que W2 pour les styles.
+- Mot mal transcrit corrigé : « Overfeedback » = Hover Feedback.
+
+| # | Animation | Ce que ça fait (vidéo) | Ligne de CSS montrée |
+|---|---|---|---|
+| 1 | Magnetic Button | Le bouton est attiré par la souris comme un aimant, puis revient | `transform: translate(-46px, -2px)` |
+| 2 | Cursor Spotlight | Halo lumineux qui suit la souris et éclaire les bords proches, pour les fonds sombres | |
+| 3 | Tilt Card | Les cartes s'inclinent selon la souris, effet 3D | |
+| 4 | Scroll Reveal | Les sections apparaissent au scroll | `opacity: 0 → 1 · translateY(60px → 0)` |
+| 5 | Sticky Nav | Le menu reste en haut, rétrécit, verre dépoli | `backdrop-filter: blur(18px)` |
+| 6-10 | Hover Feedback, Dropdown Menu, Custom Cursor, Smooth Scrolling, Back-to-Top Button | Juste cités, sans démo | |
+
+- Dans le skill : D16, et un renvoi dans W2.
+- Limites :
+  - Plusieurs effets contredisent D9, D11 et la passe unslop de `/redesign`, qui enlève les mouvements de plus de quelques pixels au survol et le fondu sur chaque section. Un bouton qui bouge de 46 px sera supprimé : rester à quelques pixels ou quelques degrés.
+  - Custom cursor : remplace le curseur du système, moins lisible, inutile au toucher.
+  - Smooth scrolling en JavaScript : prend le contrôle du scroll et gêne trackpads et lecteurs d'écran. `scroll-behavior: smooth` en CSS suffit pour les liens d'ancre.
+  - Magnetic button, spotlight et tilt n'ont pas de sens sur téléphone : les réserver aux souris (`@media (hover: hover) and (pointer: fine)`).
+
+---
+
+## 28. 10 lois UX expliquées en images
+
+- Source : @ux_snacks, diaporama de 12 images, https://vm.tiktok.com/ZGd4xrpVv/ (`/photo/7694529429711686933`). 549 likes, 716 favoris, 103 partages. Titre : « 10 UX/UI Laws Explained Visually ». Les slides sont signées @vamshi.work : c'est un repost.
+- Format de chaque slide : la loi, une phrase-résumé, un exemple « à éviter » contre « à faire », « use it for », et une leçon dans une bande noire.
+
+| # | Loi | Résumé (slide) | Dans le skill |
+|---|---|---|---|
+| 1 | Fitts | Plus grand et plus proche = plus facile à cliquer. Pour les CTA, les cibles tactiles mobiles, la navigation | D17 |
+| 2 | Hick | Plus de choix = décision plus lente. 3 formules au lieu de 8 | D7 |
+| 3 | Jakob | Les gens s'attendent à ce que ton site marche comme ceux qu'ils connaissent | D17 |
+| 4 | Miller | On retient peu d'informations à la fois : regrouper les champs (Perso / Adresse / Travail) au lieu de les aligner | D2 |
+| 5 | Von Restorff | L'élément différent est retenu : l'action principale se démarque, le contraste reste rare | D7, D12 |
+| 6 | Proximité | Ce qui est proche semble lié : « Mot de passe oublié ? » collé au champ mot de passe | D2 |
+| 7 | Tesler | La complexité ne disparaît pas, on choisit qui s'en charge : le site déduit indicatif, devise et fuseau du pays | D2 |
+| 8 | Zeigarnik | On retient les tâches pas finies : barre de progression « 80 % » pour pousser à terminer | D2, D6 |
+| 9 | Esthétique-utilisabilité | Une interface soignée paraît plus facile, mais le beau ne sauve pas une mauvaise UX | B3 |
+| 10 | Peak-end | On retient le pic et la fin : finir sur « Commande confirmée, livrée mardi » plutôt qu'un numéro de transaction | D5 |
+
+- Dernière slide : pub pour un ebook UX de 510 pages (« 100 % positive reviews », lien en bio). Rien à garder.
+- Limite : la taille des cibles tactiles n'est pas chiffrée dans la vidéo. Le chiffre de D17 vient des recommandations Apple (44 pt) et du critère WCAG 2.2 « Target Size (Minimum) » (24 px).
+
+---
+
+## 29. 20 détails qui séparent une interface pro d'une interface amateur
+
+- Source : @matteocourquin, 1 min 04, https://vm.tiktok.com/ZGd4xUJnM/ (5,1 K vues, 481 likes). Description : « La dernière est ma préférée ! »
+- Transcription très abîmée (débit rapide) : la liste vient des images, qui l'affichent au-dessus de sa tête. Chaque point a une carte avant/après avec la ligne de CSS clé.
+
+| # | Détail (vidéo) | CSS montré | Règle |
+|---|---|---|---|
+| 1 | Paragraphes longs alignés à gauche | | D18 |
+| 2 | Texte du bouton = ½ de sa hauteur | | D18 |
+| 3 | Texte courant en regular ; si tout est en gras, rien ne ressort | `p { color: #6b7280 }` | D18 |
+| 4 | Gris pur = terne, le teinter de bleu | | D18 |
+| 5 | « Supprimer » à l'écart d'« Enregistrer » | | D18 |
+| 6 | Titres : line-height plus serré que le texte courant | avant `h1 { line-height: 1.5 }` | D18 |
+| 7 | Plusieurs petites ombres plutôt qu'une grosse | | D18 |
+| 8 | Libellés en casse de phrase, pas une majuscule à chaque mot | | D18 |
+| 9 | Sur fond coloré, texte teinté au lieu de noir pur | | D18 |
+| 10 | Textes de tailles différentes alignés sur la baseline, pas au centre | | D18 |
+| 11 | Label au-dessus du champ (le placeholder disparaît quand on tape) | | D18 |
+| 12 | Même teinte (hue) pour toutes les nuances d'une couleur | | D18 |
+| 13 | Padding : plus sur les côtés qu'en haut | `.toast { padding: 12px 22px }` | D18 |
+| 14 | Un bouton qui dit l'action, pas « Valider » | | D12 |
+| 15 | Plus d'espace au-dessus des titres qu'en dessous | | D18 |
+| 16 | Dark mode : couleur de marque adoucie | | D18 |
+| 17 | Chiffres alignés à droite dans un tableau | | D18 |
+| 18 | Textes empilés : écart selon la hauteur du plus petit | | D18 |
+| 19 | Un CTA par état vide | `.empty-state { + CTA }` | D18 |
+| 20 | Sur une landing, CTA bien plus gros que ce qui paraît normal | `.cta { font-size: 22px }` | D17 |
+
+- Mots mal transcrits corrigés : « line-aid » = line-height, « grossomme » = grosse ombre, « playsolders » = placeholders, « eau » = hue, « citier » = CTA, « anti-state » = empty state.
+- Limites :
+  - « Texte = ½ du bouton » est un ordre de grandeur : un bouton de 44 px aurait un texte de 22 px, ce qui ne colle qu'aux gros CTA. Les boutons courants tournent plutôt autour de 16 px pour 40 à 48 px.
+  - Le point 18 n'est pas illustré clairement : lu comme « l'écart entre deux textes empilés se règle sur la taille du plus petit ».
+  - Beaucoup de points recoupent la passe unslop de `/redesign` (gris teintés, casse de phrase, espace au-dessus des titres, chiffres tabulaires). D18 les rend valables aussi pour les sites faits sans `/redesign`.
+
+---
+
+## 30. Tricher pour que ton app paraisse plus rapide
+
+- Source : @matteocourquin, 39 s, https://vm.tiktok.com/ZGd4xDjQ9/ (3,2 K vues, 239 likes). Description : « La dernière change clairement la donne ! »
+- Accroche : « des techniques de triche pour faire croire que ton app est plus rapide ». Chaque point est montré sur une carte d'interface en verre au-dessus de sa tête.
+- La liste :
+  1. Skeleton au lieu d'un spinner : il montre la forme des données à venir, on a l'impression que c'est déjà chargé.
+  2. Optimistic update : l'animation d'une action se lance avant que le serveur confirme.
+  3. Upload commencé avant le clic sur « Publier ».
+  4. Contenu suivant chargé à l'avance, comme Instagram : le post d'en dessous est déjà là quand on scrolle.
+  5. Pas de spinner sur un chargement très rapide.
+  6. Dire ce qui se passe vraiment au lieu de « Chargement » : l'attente paraît utile.
+  7. Recherche lancée pendant la frappe : les résultats arrivent avant la fin de la saisie (démo : « latte macchiato »).
+  8. Animations légères et très courtes.
+  9. Barre de progression accélérée : à la fin, elle paraît plus rapide qu'une barre constante (démo : « Constante 93 % » contre « Accélérée 74 % »). Déjà dans D6 (source 6, même auteur).
+- Mots mal transcrits corrigés : « plôde » = upload, « poste » = post.
+- Dans le skill : T5, et D6.
+- Limites et ajouts (pas dans la vidéo) :
+  - Les seuils (300 ms pour le spinner, 250 ms entre deux recherches, 150 à 300 ms pour les animations) sont des valeurs courantes ajoutées par moi, la vidéo n'en donne aucun.
+  - Optimistic update : si le serveur refuse, l'interface doit revenir en arrière et le dire. Sinon l'utilisateur croit que son action est enregistrée alors qu'elle est perdue.
+  - Upload anticipé : le fichier part avant que la personne ait décidé de publier. S'il n'est jamais publié, il faut l'effacer (S9) et le prévoir dans la politique de confidentialité (L1).
+  - Préchargement : sur un site, la Speculation Rules API précharge la page suivante au survol d'un lien. À doser sur mobile (données).
+  - La plupart de ces techniques visent une app ou un SaaS. Pour un site vitrine, T5 se limite souvent au préchargement et aux animations courtes.
+
+---
+
+## 31. 10 détails d'animation et de psychologie d'interface
+
+- Source : @matteocourquin, 45 s, https://vm.tiktok.com/ZGd4xBPkn/ (21,6 K vues, 1,6 K likes). Description : « Le dernier est le meilleur ! »
+- Même format que la source 29 : liste 1 → 10 au-dessus de sa tête, carte avant/après pour chaque point.
+
+| # | Point (vidéo) | Démo avant → après | Règle |
+|---|---|---|---|
+| 1 | Une pulsation pour confirmer | « Changement sec » → « Coche + pulsation » sur un bouton « Enregistré » | D19 |
+| 2 | Agrandir au lieu de remplacer : l'œil ne perd jamais l'élément | | D19 |
+| 3 | Changer d'icône avec un flou : un remplacement d'un coup fait bug, le flou donne l'impression qu'elle se transforme | | D19 |
+| 4 | Effet élastique au bout : un blocage sec fait bug, une résistance fait naturel | | D19 |
+| 5 | Révéler avec un masque : un fondu passe, un balayage fait une vraie entrée | | D19 |
+| 6 | Un seul point focal : si tout attire l'œil, rien ne ressort | « Tout crie » → « Le fond s'efface » derrière une fenêtre « Renommer » | D19 |
+| 7 | Fréquent = moins d'animation : vue 100 fois par jour, elle agace | | D19 |
+| 8 | Loi de Fitts : gros et proche bat petit et loin | | D17 (déjà là, source 28) |
+| 9 | Loi de Hick : chaque choix en plus fait hésiter, alléger le menu | | D7, D13 (déjà là) |
+| 10 | Seuil de Doherty : répondre en moins de 400 ms | « Attend le serveur » (spinner, 128) → « Réponse immédiate » (cœur rempli, 129) | T5 |
+
+- Mots mal transcrits corrigés : « sein enregistré » = simple « enregistré », « Fitz » = Fitts, « Mais en avant… est-on plus reste ? » = « Mets en avant un seul point à la fois… estompe le reste ».
+- Limites :
+  - L'effet élastique est déjà natif sur iPhone et Mac. Le recoder sur le scroll de toute la page revient à détourner le scroll (interdit par D16) : seulement sur un composant qu'on fait glisser, comme un carrousel.
+  - Le masque qui balaie compte comme l'entrée principale de la page : un seul, pas sur chaque section (D11, D16, passe unslop).
+  - La démo du point 10 est un optimistic update (T5, source 30) : même idée, ici avec un seuil chiffré.
+
+---
+
+## 32. Optimiser une page de prix faite par l'IA
+
+- Source : @matteocourquin, 23 s, https://vm.tiktok.com/ZGd4x6Xw1/ (19,2 K vues, 1,4 K likes). Description : « J'optimise la conversion de cette page IA dégueu. »
+- Une maquette de page de prix (Gratuit / Pro / Équipe) est corrigée en 6 étapes numérotées dans le coin.
+- **Avant** (sortie de l'IA) : petit interrupteur Mensuel/Annuel, badge « Populaire ! » discret, trois boutons gris identiques « Commencer », prix 0 € / 20 € / 50 €, tableau comparatif collé dessous.
+- Les 6 étapes :
+  1. Montrer les fonctionnalités les plus importantes, tout le reste dans un tableau à part.
+  2. Agrandir le prix, le rendre plus lisible, enlever le superflu.
+  3. Faire du plan populaire le choix évident.
+  4. Améliorer la bascule mensuel/annuel et afficher l'économie à l'année.
+  5. Enlever les boutons vagues, dire exactement ce qui se passe au clic.
+  6. Ajouter de la réassurance au moment de payer.
+- **Après** : bascule en deux boutons « Mensuel | Annuel −20 % », Pro encadré en bleu avec « Le plus choisi », prix barrés 20 € → 16 € et 50 € → 40 € avec « Économise 48 €/an » et « Économise 120 €/an », boutons « Créer mon compte » (contour), « Essayer 14 jours » (plein), « Parler à l'équipe » (contour), ligne « Paiement sécurisé · Sans engagement · Remboursé 30 j », puis « ★★★★★ 4,9/5 · 2 400 clients satisfaits ».
+- Mots mal transcrits corrigés : « Liat sort » = l'IA sort, « A grandit » = agrandis, « quand on crie » = quand on clique. « Le bas du superflu » est probablement « le blabla superflu ».
+- Dans le skill : D20 (D7 y renvoie), D12, L2, L4.
+- Limites (droit français, pas dans la vidéo) :
+  - Prix barré : ici, c'est le prix mensuel comparé à l'annuel, pas une promotion. Il ne doit pas ressembler à une réduction temporaire. Une vraie annonce de réduction doit partir du prix le plus bas pratiqué dans les 30 jours d'avant.
+  - Afficher le montant réellement facturé à l'année : « 16 €/mois » seul cache qu'on paie 192 € d'un coup.
+  - Prix TTC obligatoire pour les particuliers.
+  - « Remboursé 30 j », « 4,9/5 » et « 2 400 clients » doivent être vrais et vérifiables (L2). Sinon, on les enlève.
+
+---
+
+## 33. La règle 60-30-10 pour les couleurs d'une app
+
+- Source : @matteocourquin, 46 s, https://vm.tiktok.com/ZGd4x8HxT/ (26,2 K vues, 2 K likes). Description : « Les apps multicolor ça pique les yeux... »
+- Accroche : arrête de choisir tes couleurs au hasard parce que ça fait stylé.
+- Exemples : sur Spotify, le vert sert presque seulement au bouton lecture. Sur Pinterest, le rouge sert presque seulement au bouton « Enregistrer ». Sur PayPal, le bleu ne ressort que quand on paie ou envoie de l'argent.
+- Les 4 règles (comptées à rebours) :
+  4. 60 % = le fond. Blanc pour un rendu propre, presque noir pour un rendu tech.
+  3. 30 % = une nuance du 60 % : les cartes un peu plus claires ou plus foncées, ça donne de la profondeur.
+  2. 10 % = la couleur de marque, sur tout ce que l'utilisateur doit toucher.
+  1. Test des yeux plissés : si plus d'une chose ressort, la couleur de marque est trop partout. Démo : maquette arc-en-ciel « avant », maquette grise avec un seul bouton orange « après ».
+- Mots mal transcrits corrigés : « 70-30-10 » = 60-30-10 (affiché à l'écran), « le verre » = le vert, « ton âme » = ton app.
+- Dans le skill : D21. Recoupe D7 (une seule offre mise en avant), D18 (couleurs) et la passe unslop de `/redesign` (une seule couleur d'accent).
+- Limites :
+  - Les pourcentages parlent de surface à l'écran, pas du nombre de couleurs.
+  - Les couleurs d'état (rouge erreur, vert succès) restent à part du 10 %, utilisées seulement quand elles ont un sens.
+  - Le 10 % de marque doit quand même passer le contraste de T3 quand il porte du texte.
+
+---
+
+## 34. Arrondis imbriqués : la règle simple
+
+- Source : @matteocourquin, 19 s, https://vm.tiktok.com/ZGd4xFmV6/ (1 K vues, 13 likes). Description : « Simple ! »
+- Idée : des arrondis choisis au hasard et mal alignés sautent aux yeux. Règle : arrondi intérieur + espace autour de l'élément = arrondi extérieur. Exemple : 24 + 16 = 40.
+- Mots mal transcrits corrigés : « corneurs Radius » = corner radius, « en nuit » = en UI.
+- Dans le skill : D18 (ligne Arrondis imbriqués). D15 choisit le niveau d'arrondi général, cette règle garde les arrondis cohérents entre eux.
+- Limite : quand on part de l'extérieur, l'arrondi intérieur peut tomber trop bas. Garder au moins 4 px (même seuil que la passe unslop de `/redesign`).
+
+---
+
+## Format : pourquoi ces TikToks marchent
+
+- **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
+- **Listes numérotées** (10 raisons, 17 astuces, 4 apps) avec un appel à enregistrer la vidéo.
+- **Comparaison Mauvais / Bon / Excellent** : format court (30 s), très visuel, facile à refaire sur n'importe quel sujet.
+- **Analogie du quotidien** pour un sujet technique (le corps face à un microbe = la sécurité du site).
+- **Série** : « dans ma vidéo d'avant… / dans la prochaine… » pour faire revenir l'audience.
+- **Diaporama « X remplace Y »** : une slide par outil, barre de progression 01/05, appel « zéro abonnement ».
+- **Style @matteocourquin** : face caméra, 20 à 38 s, micro à la main, sous-titres mot par mot. Au-dessus de sa tête, une carte d'interface en glassmorphism qui se remplit au rythme de la voix (compteur 1/20, colonnes Cheap / Premium, graphique, notification client).
+- **Légende-question** : « Tu te serais fait avoir toi ? », « Réponse à la fin », « T'es dans quelle team toi ? » pour pousser les commentaires.
+- **Checklist en rafale** : 20 points en 37 s, une phrase par point, aucune explication (@pabloetlucas, source 22).
+- **Avant/après commenté** : maquette noir et blanc sur une grille en pointillés rouges, chaque changement justifié en une phrase avec une image du quotidien (« le boulanger parle de ses baguettes ») (@tekiyo_, source 25 : 66 K vues, plus gros score du lot).
+- **Liste 1 → 20 qui se remplit au-dessus de la tête**, avec une carte avant/après et la ligne de CSS pour chaque point, 1 min pour 20 points (@matteocourquin, source 29).
+- **Cheat sheet en diaporama** : slide de couverture en tableau périodique (« Ft » pour Fitts, « Hk » pour Hick…), puis une slide par loi avec la même grille et une frise 01 → 10 en bas. 716 favoris pour 549 likes : le format se fait enregistrer plus que liker (@ux_snacks, source 28).
+- **Une fiche par technique** : maquette de navigateur avec compteur 1/10 en haut à droite, la ligne de CSS clé dans une bande noire en dessous, récap cochée à la fin (@cenit.ma, source 27).
+- **Liste « À éviter → À utiliser » côte à côte**, numérotée de 1 à 10, qui se remplit pendant qu'il parle (@matteocourquin, source 24).
+- **« Commente MOT et je t'envoie… »** : récolte de contacts en message privé. Sur sa chaîne, ces vidéos font moins de vues que les vidéos « nouvel outil » ou « nomme la chose ».
