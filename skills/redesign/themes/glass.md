@@ -55,7 +55,7 @@ html::before { content:""; position:fixed; inset:-10%; z-index:-1; background:va
   mask:linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
 /* lens: real refraction of the background, for controls and chips (short text only).
    shortcut: noise lens = liquid wobble, not Apple's exact edge-bending lens, and SVG backdrop filters render in Chromium only (Safari keeps the
-   -webkit- blur). Upgrade to a JS lens library only if the user approves the download. */
+   -webkit- blur). On React 19 + Tailwind v4, upgrade to Liquid Glass UI (end of section 9) if the user approves the download. */
 .glass--lens { backdrop-filter:url(#lg-lens) blur(3px) saturate(var(--glass-saturate)); }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .glass { background:var(--surface); } }
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
@@ -152,6 +152,8 @@ export default { theme: { extend: {
 } } };
 ```
 Keep `.glass`, `.glass::before` and `.glass--lens` as plain CSS in the global stylesheet; Tailwind utilities cannot express the rim mask or the lens.
+
+**True lens on React 19 + Tailwind v4:** for controls that must really refract in every browser (button, tabs, switch, slider, select, dialog, toast), offer [Liquid Glass UI](https://liquidglass.onemorethink.dev/docs) (MIT, WebGL2, no npm dependency). It is a download: ask first, then run the shadcn command from its docs (all components, or one component's own command) and read its `/llms.txt` for the props. Copy its files verbatim and customise only through props and classes. Keep the CSS `.glass` above for cards, nav and panels, and keep its lens to a few controls per view: it is one canvas, but each lens costs GPU on phones. Without WebGL2 it shows plain CSS, which must still pass contrast; reduced motion stops its springs. List the added files in the report. Other stacks keep the SVG lens.
 
 Sources: visual direction from Apple Liquid Glass (WWDC 2025, Apple Human Interface Guidelines "Materials") and the liquidglassdesign.com
 gallery; Apple system colors as the palette base. Adapted from ui-ux-pro-max (Next Level Builder, MIT) styles.csv "Liquid Glass" and ecc

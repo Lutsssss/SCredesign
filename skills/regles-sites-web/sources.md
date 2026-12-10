@@ -621,6 +621,30 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 36. Liquid Glass UI (site, pas un TikTok)
+
+- Source : https://liquidglass.onemorethink.dev/docs, envoyé par l'utilisateur. Code sur GitHub : bilalgursen/liquid-glass (licence MIT, environ 4,8 K étoiles, mis à jour le 2026-12-10, un seul développeur). Version 3.2 au moment de la lecture.
+- Ce que c'est : des composants React en verre liquide, dessinés en WebGL2. Le verre réfracte vraiment ce qui passe derrière, avec des ressorts physiques.
+- 21 composants : bouton, bouton d'action (la flèche fond comme une goutte), onglets (la sélection est une loupe qui glisse), badge, glisser pour confirmer, carte, slider, interrupteur, case à cocher, liste déroulante, groupe de boutons, menu déroulant, menu, popover, recherche, champ, fenêtre, accordéon, toast, roue de dates, transition de page (« Sweep »).
+- Fonctionnement :
+  - Un seul contexte WebGL2 dessine tout le verre de la page (sauf slider, interrupteur et case à cocher, qui ont le leur). Le verre est un canvas derrière tes propres éléments HTML.
+  - La boucle de rendu s'arrête quand rien ne bouge.
+  - Sans WebGL2, ou avant la première image, chaque composant garde un style CSS normal, jamais une boîte vide.
+  - Avec « réduire les animations », les ressorts s'arrêtent.
+  - Clavier, focus et ARIA viennent d'une couche « UI SDK ».
+- Installation : React 19, Tailwind CSS v4 et l'alias `@/`. Commande shadcn (tous les composants dans `components/liquid-glass/`, ou un par un), ou copie du dossier à la main. Aucune dépendance npm.
+- Leur règle : copier les fichiers tels quels. Le rendu tient aux valeurs exactes du shader et des ressorts, on personnalise seulement par les props et les classes.
+- Pour les IA : `/llms.txt`, `/llms-full.txt`, chaque page en Markdown, et un skill (`npx skills add bilalgursen/liquid-glass`).
+- Dans le skill : W2. Dans `/redesign` : thème glass, fin de la section 9 (option pour les sites React 19 + Tailwind v4).
+- Limites :
+  - Uniquement React 19 + Tailwind v4. Pour du HTML/CSS simple, Vue ou WordPress, le thème glass de `/redesign` garde son effet CSS (une lentille SVG qui ne déforme que dans Chrome, Edge et les navigateurs du même moteur).
+  - L'installation télécharge du code : demander avant.
+  - Chaque surface en verre sollicite la carte graphique du téléphone : quelques contrôles par écran, pas toute la page (W2, D9).
+  - Projet maintenu par une seule personne : vérifier qu'il est encore mis à jour avant de l'utiliser sur un site client.
+  - Le skill qu'ils proposent n'est pas installé ici : à décider par l'utilisateur.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
