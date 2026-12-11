@@ -830,6 +830,42 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 46. « Si c'est Claude qui a codé ton app, tes données sont peut-être ouvertes à tout le monde »
+
+- Source : @techunlockedfr, 51 s, https://vm.tiktok.com/ZGd446sdA/ (4,8 K vues, 180 likes). Description : « Le skill s'appelle security-audit, sur le GitHub de Cloudflare. »
+- Accroche : des chercheurs auraient trouvé plus de 16 000 bases Supabase ouvertes (passeports, messages privés, mots de passe en clair), parce que quand l'IA crée les tables, le verrou (RLS) n'est pas activé. Chiffre non vérifié. Le mécanisme est juste : une table créée en SQL n'a pas la RLS par défaut, celle créée dans l'éditeur de tables de Supabase l'a. → S16
+- Démo : le skill security-audit de Cloudflare lancé sur une boutique faite exprès pour être piratée. Il trouve comment se connecter comme n'importe qui, même en admin, et lire le panier des autres clients. Un deuxième agent essaie de prouver que chaque faille est fausse. → W6
+- Il précise : « lance-le seulement sur ton app à toi ». → W6
+- Mots mal transcrits corrigés : « super base » = Supabase, « Lia » = l'IA, « admine » = admin, « pronte » = prompt.
+
+## 47. Deux commandes gratuites de Claude Code pour sécuriser ton SaaS
+
+- Source : @system_ia, 56 s, https://vm.tiktok.com/ZGd44RPJa/ (43,5 K vues, 1,7 K likes, la plus vue des 4). Description : « Comment sécuriser tes saas avec Claude ».
+- `/code-review` : plusieurs agents relisent le code en parallèle (respect des consignes, respect de tes règles, bugs, sécurité et logique). → W6
+- `/security-review` : plus ciblée. Mots de passe et clés dans le code, injections de commandes, authentification mal faite. → W6
+- Mots mal transcrits corrigés : « Wadcoding » = vibecoding, « Cloudcode » = Claude Code.
+- Limite : ces deux commandes relisent le code. Elles ne testent pas le site en ligne (en-têtes, fichiers exposés, plafonds de dépenses), d'où les tests manuels de S18 et S15.
+
+## 48. Le skill de sécurité que Cloudflare utilise pour son propre code
+
+- Source : @anthonyquinchon, 57 s, https://vm.tiktok.com/ZGd44BqpC/ (1,5 K vues, 57 likes). Description longue avec le mode d'emploi, fin en « Commente FAILLE ».
+- Le skill : github.com/cloudflare/security-audit-skill, licence MIT, 84,9 K étoiles (vérifié le 11 décembre 2026 ; la source 46 disait « presque 70 000 »). Déjà installé dans ce Claude Code (`~/.claude/skills/security-audit`). D'après la vidéo, le système construit autour a relevé plus de 7 000 problèmes dans les projets de Cloudflare (non vérifié).
+- Mode d'emploi en 3 étapes : installer le skill, ouvrir Claude Code dans le dossier de l'app et demander « Fais un audit de sécurité de ce projet », puis faire corriger les failles confirmées une par une. → W6
+- Ce que fait l'audit : cartographie de l'app, une équipe d'agents qui fouille la connexion, la base, les API et l'injection de prompt, puis un autre agent chargé de prouver que chaque faille n'existe pas. À lancer avant chaque mise en ligne.
+- Le skill lui-même précise qu'il ne lance l'audit complet que sur demande explicite (« audit complet », « pen test ») : il faut donc le demander en ces termes.
+
+## 49. Une facture de 100 000 $ pour un site statique
+
+- Source : @thedevrelmarkus, 1 min 41, https://vm.tiktok.com/ZGd44DvdE/ (27,9 K vues, 1,3 K likes). Description : « Why vibe coded website are not secure and can end up costing you. »
+- L'histoire : en 2024, un site statique hébergé sur le plan gratuit de Netlify a subi une attaque par déni de service (DDoS). La facture a grimpé jusqu'à environ 100 000 $, et Netlify l'a annulée après que le post est devenu viral.
+- La vidéo annonce 8 vérifications mais n'en montre que 2 en entier (la n° 5 et la n° 6, illustrées par des schémas animés : compteur de requêtes par minute, jauge de facture qui monte) :
+  - **Limite de requêtes et CDN** : sans rien devant le serveur, chaque requête arrive sur ta facture. Un CDN absorbe les vagues, et la limite de requêtes par adresse IP fait le reste. → S16
+  - **Plafond de dépenses** : une alerte budget par email quand la dépense grimpe, et un plafond dur si l'hébergeur le propose. → S15
+- Fin : publicité pour l'agent de son employeur (blocks.ai) qui teste le site en ligne et envoie un rapport à Claude Code. Pas retenu : le skill de Cloudflare (W6) et les tests de S18 font la même chose gratuitement.
+- Mots mal transcrits corrigés : « CloudCodes » = Claude Code.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
