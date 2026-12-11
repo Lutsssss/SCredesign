@@ -1,6 +1,6 @@
 ---
 name: redesign
-description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, editorial, or any style you describe). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Not for a single small UI tweak.
+description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, editorial, or any style you describe). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Also use when the user sends TikTok links about web design or security to learn new rules from (see regles/regles-sites-web.md, "Ajouter de nouveaux TikToks"). Not for a single small UI tweak.
 argument-hint: "[minimal|luxe|brutal|glass|editorial|<any style>] [page or route] [--no-unslop]"
 ---
 
@@ -47,7 +47,7 @@ Other cases:
 - **Dark mode**: apply the theme's dark tokens through `@media (prefers-color-scheme: dark)` unless the site already has a toggle. Never add a toggle unasked.
 - **Theme content that does not fit** (e.g. "product screenshot hero" for a plumber): keep the theme's look, use the content the site really has, never fake it.
 - **Unslop vs theme**: unslop's style bans (glass, bento grids, italics, uppercase tracked labels, its own palette and font picks) give way to a chosen theme, so a glass theme keeps its glass. In polish mode they apply in full. Unslop never undoes the SEO work from step 6 (keyword H1, titles, alt text).
-- **regles-sites-web** (`../regles-sites-web/SKILL.md`, the rules skill shipped in this plugin): its S, L, R and T rules add to the references and always apply. Its D rules on conversion (button wording, forms, menus, pricing) rank with `references/conversion.md`; its other D rules rank with design-principles.md, so a chosen theme wins on look. Its W and B rules are not about the site: skip them. Write its IDs with an `rsw-` prefix (rsw-D12) so they don't clash with the references' S and L numbers.
+- **regles-sites-web** (`regles/regles-sites-web.md`, the site rules bundled in this skill): its S, L, R and T rules add to the references and always apply. Its D rules on conversion (button wording, forms, menus, pricing) rank with `references/conversion.md`; its other D rules rank with design-principles.md, so a chosen theme wins on look. Its W and B rules are not about the site: skip them. Write its IDs with an `rsw-` prefix (rsw-D12) so they don't clash with the references' S and L numbers.
 - **Site language**: write every new UI string (skip link, labels, errors, CTAs) in the site's language.
 - **Missing pieces** (legal pages, live domain, phone number, broken images, a form that posts nowhere): never fake them and never add dead links. Look for the domain in config, `package.json`, `CNAME` or README; if absent, leave absolute-URL tags (canonical, `og:url`) out. Report each as a TODO, marked **High** when it is broken or legally required.
 
@@ -59,7 +59,7 @@ Other cases:
 
 ## 3. Audit and plan
 
-Read `references/design-principles.md`, `../regles-sites-web/SKILL.md` and, if a theme is set, the theme file. Skim the other references; read the parts you need.
+Read `references/design-principles.md`, `regles/regles-sites-web.md` and, if a theme is set, the theme file. Skim the other references; read the parts you need.
 Score the current site 0–10 per category (design, accessibility, SEO, conversion, security, legal) and list the 5–10 biggest problems.
 Tell the user the plan in at most 10 lines (theme, scope, page order, anything risky, anything to download), then proceed without waiting unless something is destructive, ambiguous or needs a download.
 
@@ -78,13 +78,13 @@ Large sites: shared templates first, then home → main landing/service pages �
 2. `references/conversion.md` on any page meant to make visitors act
 3. `references/accessibility.md`
 4. `references/seo.md` (keep every existing URL)
-5. `../regles-sites-web/SKILL.md`: its D, R and T rules not already covered above
+5. `regles/regles-sites-web.md`: its D, R and T rules not already covered above
 
 ## 7. Security and legal pass
 
 - `references/security.md`: fix front-end items, report the rest (S1–S10) as TODOs with priority.
 - `references/legal-fr.md` only when the site targets France or the EU: fix footer links, consent-banner balance and font hosting; report the rest.
-- The S and L rules of `../regles-sites-web/SKILL.md`, the same way: fix what the front end can, report the rest.
+- The S and L rules of `regles/regles-sites-web.md`, the same way: fix what the front end can, report the rest.
 
 ## 8. Unslop pass (default) and optional extra
 

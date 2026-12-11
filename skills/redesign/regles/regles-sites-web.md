@@ -1,7 +1,3 @@
----
-name: regles-sites-web
-description: Règles de design, sécurité, légal (France), SEO, qualité technique, visibilité dans les IA et travail avec l'IA à appliquer quand on crée, modifie, audite ou lance un site internet, une landing page, une app web ou un SaaS pour l'utilisateur. Use when building, reviewing or launching any website, landing page, web app or SaaS, and when the user sends TikTok links about web design or security to learn from.
----
 
 # Règles pour les sites web
 
@@ -123,11 +119,11 @@ Ces règles concernent la façon de construire, pas le site livré : elles ne vo
 
 ## Ajouter de nouveaux TikToks
 
-1. Depuis un dossier de travail (pas ce dossier de skill) : `uv run "<dossier de ce skill>/tiktok.py" URL1 URL2 ...` (le chemin s'affiche en haut du skill quand il se charge). Sortie : `./tiktoks/<id>/` avec info.txt, transcript.txt et frame_1..6.jpg.
+1. Depuis un dossier de travail (pas ce dossier) : `uv run "<dossier du skill redesign>/regles/tiktok.py" URL1 URL2 ...` (le chemin du skill redesign s'affiche en haut quand il se charge). Sortie : `./tiktoks/<id>/` avec info.txt, transcript.txt et frame_1..6.jpg.
 2. Lis info.txt et transcript.txt, puis regarde les images. Corrige les mots mal transcrits (noms d'outils surtout).
 3. Si l'URL contient `/photo/` (diaporama), yt-dlp échoue. Ouvre la page dans le navigateur intégré, récupère les `img` uniques avec naturalWidth > 400, télécharge-les avec curl. Titre, légende et compteurs (likes, favoris, partages) : `get_page_text` du navigateur. Le sélecteur `[data-e2e="browse-video-desc"]` ne marche pas toujours.
 4. Si un téléchargement s'arrête en cours (« bytes read, more expected »), relance la même URL.
-5. Ajoute les nouvelles règles ci-dessus (numéro suivant dans la bonne catégorie, ou une nouvelle catégorie), puis le détail de la vidéo dans sources.md, avec le numéro de source suivant. Modifie la copie git du dépôt SCredesign (`~/.claude/plugins/marketplaces/scredesign/skills/regles-sites-web/`), jamais celle du cache (`~/.claude/plugins/cache/…`), écrasée à chaque mise à jour.
-6. Commit dans ce dépôt. Push seulement avec l'accord de l'utilisateur, puis monte la version dans `.claude-plugin/plugin.json` (0.3.0 → 0.3.1) et lance `claude plugin update redesign@scredesign`.
+5. Ajoute les nouvelles règles ci-dessus (numéro suivant dans la bonne catégorie, ou une nouvelle catégorie), puis le détail de la vidéo dans sources.md, avec le numéro de source suivant. Modifie la copie git du dépôt SCredesign (`~/.claude/plugins/marketplaces/scredesign/skills/redesign/regles/`), jamais celle du cache (`~/.claude/plugins/cache/…`), écrasée à chaque mise à jour.
+6. Commit dans ce dépôt. Push seulement avec l'accord de l'utilisateur, puis monte la version (patch) dans `.claude-plugin/plugin.json` et `.claude-plugin/marketplace.json` et lance `claude plugin update redesign@scredesign`.
 
 Le script tourne sous Python 3.12 via uv (le Python 3.15 du système n'a pas onnxruntime) et épingle `av<18` (av 19 casse faster-whisper 1.2.1).
