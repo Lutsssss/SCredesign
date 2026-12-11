@@ -691,6 +691,37 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 40. 20 contrôles de sécurité à donner à Claude (en anglais)
+
+- Source : @yatesvids, 25 s, https://vm.tiktok.com/ZGd4X7Ppj/ (62,4 K vues, 4,2 K likes). Description : « 20 essential website security checks (give this list to Claude). If you vibecoded your website and don't have technical experience, you need to make sure you check all of these things. »
+- Format : liste 1 → 20 qui se remplit en deux colonnes au-dessus de sa tête, lue d'une traite en 25 s, sans explication.
+
+| # | Point (vidéo) | Règle |
+|---|---|---|
+| 1 | Cacher les clés API | S11 (déjà là) |
+| 2-3 | Vérifier les variables d'environnement, chercher des clés dans l'historique git | S15 |
+| 4-6 | Protéger les routes admin, ajouter l'authentification, vérifier les permissions | S16 (S7 pour l'admin) |
+| 7 | Nettoyer ce que l'utilisateur envoie | S14, S17 |
+| 8-9 | Protéger contre le XSS et l'injection SQL | S17 |
+| 10 | Vérifier les règles de la base de données | S16 |
+| 11 | Limiter le nombre de requêtes | S16 (S1 pour la connexion) |
+| 12 | Plafond de dépenses | S15 |
+| 13 | Uploads sécurisés | S17 (S8, S9) |
+| 14-15 | Protection CSRF, réglages CORS | S17 |
+| 16 | HTTPS | S13 (déjà là) |
+| 17-19 | En-têtes de sécurité, cookies sécurisés, mode debug coupé | S18 |
+| 20 | Vérifier les réglages de production | S18 |
+
+- Mots mal transcrits corrigés : « get history » = git history, « cause settings » = CORS settings.
+- Limites et ajouts (pas dans la vidéo) :
+  - Pensée pour une app avec comptes et base de données. Sur un site vitrine statique, la plupart des points sont sans objet : seuls HTTPS, les en-têtes et le formulaire restent.
+  - « Nettoyer les entrées » ne suffit pas contre le XSS : il faut aussi que l'affichage échappe le texte (React le fait par défaut, sauf `dangerouslySetInnerHTML`).
+  - Une clé trouvée dans l'historique git doit être régénérée, pas seulement effacée : elle a pu être copiée.
+  - Le plafond de dépenses protège la facture si une clé fuit ou si un robot abuse d'une API IA (lien avec S11).
+  - Outils ajoutés par moi : `gitleaks` pour l'historique git, securityheaders.com pour les en-têtes.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
