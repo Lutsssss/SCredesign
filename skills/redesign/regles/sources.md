@@ -802,6 +802,34 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 44. 20 points pour que ton site ne se fasse pas hacker (version française)
+
+- Source : @julienlallouche, 49 s, https://vm.tiktok.com/ZGd4XEFxC/ (2,7 K vues, 123 likes). Description : « Ton site est-il vraiment sécurisé ? 20 points à vérifier ! »
+- Même liste que les sources 40 à 42, dite à la première personne (« je cache mes clés API côté serveur… »). Déjà couvert par S11 et S15 à S20, sauf deux points ajoutés à S20 :
+  - Vérifier les paiements côté serveur.
+  - Activer la double authentification sur GitHub et l'hébergeur.
+- Mots mal transcrits corrigés : « clés à pays » = clés API, « moi un point off dans le guide ignore » = mon `.env` dans le `.gitignore`, « historique guide » = historique git, « roquette » = requête, « 8 points de mon API » = endpoints, « formuleurs » = formulaires, « aideurs » = headers, « héberdure » = hébergeur.
+- Ajouts (pas dans la vidéo) : la double authentification vaut aussi pour le nom de domaine, la base et le prestataire de paiement. Un paiement se confirme par un webhook signé, jamais par la page de retour, qu'on peut ouvrir sans avoir payé.
+- Format : 4e version de la même checklist sécurité en quelques jours. C'est la moins vue (2,7 K) : sans angle propre, la reprise ne marche pas.
+
+---
+
+## 45. 4 choses à vérifier avant de mettre en ligne un site fait avec l'IA
+
+- Source : @matthis_rymav, 2 min 01, https://vm.tiktok.com/ZGd44e3vu/ (793 vues, 20 likes). Description : « Quoi vérifier avant de mettre en ligne un site fait à l'IA ? »
+- Les 4 points, chacun montré sur un faux site « exemple.fr » :
+  1. **Clés secrètes** : une clé (IA, envoi d'emails) visible dans le code, c'est comme le code de ta carte bancaire. Test : F12, puis chercher le nom du service, et repérer une longue suite de lettres et de chiffres à côté. → S11
+  2. **Outils qu'on peut abuser** : son outil d'analyse mal configuré aurait pu être lancé des milliers de fois par quelqu'un, à ses frais. Démo : « Un plafond sur chaque outil payant », une liste de `POST /analyse` et une barre « Plafond ». → S15
+  3. **Page 404** : l'IA oublie souvent de la faire. Une adresse inventée (`exemple.fr/page-inventee`) affiche la page d'accueil, et ça brouille le référencement. → T4
+  4. **Textes** : l'IA invente des prix, des témoignages, des histoires, et écrit des textes qui « sentent l'IA ». Il recommande le dépôt GitHub Humanizer (blader/humanizer). → D22, L2
+- Mots mal transcrits corrigés : « l'Ir » = l'IA, « enwad email » = envoi d'emails, « Thucard » = ta carte, « en tournoi » = en ton nom, « contrôle mage F » = Ctrl+F, « calta felci » = la checklist (probablement), « un visiteux » = sans visiteurs, « paria » = par l'IA.
+- Ajouts (pas dans la vidéo) :
+  - Ctrl+Maj+F dans les outils de développement cherche dans tous les fichiers chargés, alors que Ctrl+F ne cherche que dans la page.
+  - Le skill humanizer est déjà installé dans ce Claude Code.
+- Format : long (2 min), 4 points expliqués avec une démo chacun, fin en « commente CHECK » pour recevoir la checklist. Très peu de vues : sur ce sujet, les listes rapides de 20 points marchent beaucoup mieux (sources 40 à 42).
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
