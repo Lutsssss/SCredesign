@@ -138,7 +138,7 @@ Ces règles concernent la façon de construire, pas le site livré : elles ne vo
   - transitions.dev : 43+ transitions prêtes (fenêtres, menus, chiffres qui défilent, coches), une partie payante. Respecter D16 et D19.
   - designlang (github.com/Manavarya09/design-extract) : lit les couleurs, polices et espacements d'un site à partir de son adresse. Pour s'inspirer (W4), jamais pour copier l'identité d'une marque.
   - Playwright CLI (Microsoft) : Claude ouvre le site, clique et fait des captures. Inutile ici, le navigateur intégré le fait déjà.
-- **W6** Audit de sécurité avant chaque mise en ligne d'une app, d'un SaaS ou d'un site avec code serveur : [46][47][48]
+- **W6** Audit de sécurité avant chaque mise en ligne d'une app, d'un SaaS ou d'un site avec code serveur : [46][47][48][52]
   - `/security-review` (commande intégrée à Claude Code) sur les changements en cours : secrets dans le code, injections, authentification mal faite. `/code-review` pour les bugs.
   - Audit complet avec le skill security-audit de Cloudflare (github.com/cloudflare/security-audit-skill, MIT, déjà installé) : demander « Fais un audit de sécurité complet de ce projet ». Il cartographie l'app, cherche les failles (connexion, base, API, injection de prompt si l'app utilise l'IA), puis un autre agent essaie de prouver que chaque faille est fausse, pour écarter les fausses alertes.
   - Corriger les failles confirmées une par une, puis relancer l'audit.

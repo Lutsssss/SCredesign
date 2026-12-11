@@ -903,6 +903,17 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 52. Le skill d'audit de Cloudflare, encore
+
+- Source : @andre_masteria, 58 s, https://vm.tiktok.com/ZGd44mbQG/ (2,6 K vues, 95 likes). Accroche : « Cloudflare a trouvé plus de 700 000 failles dans son propre code. »
+- Même sujet que les sources 46 et 48 (skill security-audit de Cloudflare). Aucune nouvelle règle, W6 couvre déjà tout.
+- Le prompt proposé : « Installe la compétence Security Audit de Cloudflare depuis GitHub. Lance un audit complet de mon site et corrige chaque faille que tu as trouvée. »
+- Chiffre en contradiction avec la source 48 (« plus de 7 000 problèmes »). Aucun des deux n'est vérifié : ne pas les reprendre.
+- Limite du prompt : « corrige chaque faille » saute l'étape où l'on lit le rapport. W6 garde l'ordre : lire le rapport, corriger seulement les failles confirmées, une par une, puis relancer l'audit.
+- Mots mal transcrits corrigés : « Inya », « Iya » = l'IA, « Cloud » = Claude, « conmatées » = colmatées.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
