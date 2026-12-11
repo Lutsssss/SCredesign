@@ -880,6 +880,29 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 51. 10 réglages Cloudflare à vérifier
+
+- Source : @talk.security.to, 1 min 36, https://vm.tiktok.com/ZGd44LUh8/ (895 vues, 30 likes). Description : « Tu crois que ton site est sécurisé parce que tu as activé Cloudflare ? Le nuage orange, c'est bien. Mais sans les bons réglages… » Fin : « soyez parano, mais pas trop ».
+- Les 10 réglages, tous repris dans S21 :
+  1. Proxy activé (nuage orange) sur les domaines web.
+  2. SSL en « Full (strict) » : Cloudflare chiffre et vérifie aussi la connexion jusqu'au serveur.
+  3. « Always Use HTTPS » : redirige le HTTP vers le HTTPS.
+  4. TLS 1.3 activé, TLS 1.2 minimum.
+  5. HSTS, une fois le HTTPS parfaitement en place.
+  6. Règles gérées du WAF actives (bloquent les attaques connues comme les injections SQL).
+  7. Protection anti-bots.
+  8. Accès à l'admin restreint par IP ou avec Cloudflare Access.
+  9. Limite de requêtes sur les pages de connexion.
+  10. Pare-feu du serveur : connexions web acceptées seulement depuis les IP de Cloudflare.
+- Mots mal transcrits corrigés : « admine » = admin, « Pas IP » = par IP, « parfum » = pare-feu, « Ça a aidé qu'au navigateur » = ça indique au navigateur.
+- Ajouts (pas dans la vidéo) :
+  - Pourquoi attendre pour HSTS : le navigateur garde la consigne en mémoire. Si un sous-domaine n'a pas encore de HTTPS, il devient inaccessible.
+  - Le point 10 ne concerne que les sites sur un serveur à soi.
+  - Sur Vercel ou Netlify, on ne met pas de proxy Cloudflare devant : ces hébergeurs ont leur propre CDN et le déconseillent.
+- Limite : Cloudflare protège le trafic, pas le code. Les failles d'accès aux données (S16) et les clés exposées (S11) passent à travers.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
