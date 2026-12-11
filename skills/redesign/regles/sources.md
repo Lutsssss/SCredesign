@@ -665,6 +665,32 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 39. 7 outils pour que Claude fasse de meilleurs designs (diaporama)
+
+- Source : @franceiamedia (France IA), diaporama de 9 images, https://vm.tiktok.com/ZGd4XEWd9/ (1,2 K likes, 2,5 K favoris, 309 partages, 6 commentaires). Titre : « 7 outils pour améliorer le design de sites créés par Claude AI ».
+- Idée : Claude n'est pas mauvais en design, il lui manque des outils. Sans consignes, il ne choisit pas de style, n'a pas de bibliothèque d'animations et ne regarde pas son propre rendu.
+
+| # | Outil (slide) | Ce qu'il apporte | Dépôt, vérifié le 2026-12-11 | Dans le skill |
+|---|---|---|---|---|
+| 1 | Taste Skill | Direction artistique, vraies images, vérification dans un navigateur | Leonxlnx/taste-skill, MIT, ~128 K ★ | W5 |
+| 2 | Impeccable | 24 commandes (polish, audit, critique…) et 62 règles contre les défauts des pages faites par IA | pbakaus/impeccable, Apache-2.0, ~125 K ★ | Déjà installé, option de `/redesign` |
+| 3 | React Bits | 215+ composants animés gratuits, avec démo | DavidHDev/react-bits, ~54 K ★ | D9 (déjà là, source 19) |
+| 4 | GSAP Skills | Animations au scroll et enchaînements, écrits par l'équipe GSAP | greensock/gsap-skills, MIT, ~20 K ★ | W5 |
+| 5 | Playwright CLI | Claude ouvre le site, clique, fait des captures | microsoft/playwright-cli, Apache-2.0, ~16 K ★ | W5 (le navigateur intégré suffit) |
+| 6 | transitions.dev | 43+ transitions à coller, une partie payante | Jakubantalik/transitions.dev, licence non précisée, ~6,8 K ★ | W5 |
+| 7 | designlang | Lit le design d'un site à partir de son adresse (17+ fichiers : couleurs, polices, espacements) | Manavarya09/design-extract, MIT, ~5,3 K ★ | W5 |
+
+- Conseils de la légende : commencer par un ou deux outils, pas les sept. designlang pour s'inspirer, pas pour copier l'identité d'une marque.
+- Limites (pas dans le diaporama) :
+  - Taste Skill, Impeccable et unslop font en partie le même travail. Les lancer l'un après l'autre sur une même page donne des directions qui se contredisent. `/redesign` lance déjà unslop, et Impeccable en option.
+  - GSAP est gratuit, même pour un usage commercial (dit la slide), mais sous sa propre licence, pas MIT : seuls les skills sont MIT. Son plugin ScrollSmoother détourne le scroll, ce que D16 exclut.
+  - transitions.dev n'affiche pas de licence standard sur GitHub : vérifier les conditions avant de l'utiliser sur un site client.
+  - Copier les couleurs, la police et la mise en page d'une marque concurrente expose à la concurrence déloyale ou au parasitisme. designlang sert à étudier.
+  - Les chiffres (215 composants, 43 transitions, 24 commandes, 62 règles) sont ceux des slides, ils changent avec les versions.
+- Format : chaque slide suit le même gabarit (« OUTIL N · thème », titre avec mots en bleu, capture du dépôt, adresse GitHub et licence en bas, barre de progression), et la dernière slide récapitule les 7. Deux fois plus de favoris que de likes : une liste d'outils se garde pour plus tard.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
