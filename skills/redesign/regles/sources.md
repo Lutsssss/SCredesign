@@ -722,6 +722,42 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 41. 20 points de sécurité avant de lancer une app vibecodée
+
+- Source : @thesaasdaddy, 44 s, https://vm.tiktok.com/ZGd4XEFhJ/ (198,7 K vues, 15,3 K likes, la plus vue du lot). Description : « Enregistre avant ton lancement. J'en ai oublié ? Dis-le en commentaire. »
+- Même format que la source 40 (liste 1 → 20 qui se remplit en deux colonnes, lue d'une traite), en français.
+
+| # | Point (à l'écran) | Règle |
+|---|---|---|
+| 1-2 | Clés API dans `.env`, `.env` dans `.gitignore` | S15 |
+| 3 | Rate limiting sur le login | S16, S1 |
+| 4 | RLS activée | S16 |
+| 5 | Mots de passe hachés | S19 |
+| 6 | Droits vérifiés côté serveur | S16 |
+| 7 | Clé publique côté client (jamais la secrète) | S19, S11 |
+| 8 | HTTPS partout | S13 |
+| 9 | Sessions qui expirent | S19 |
+| 10 | Entrées validées | S14, S17 |
+| 11-12 | Taille max des uploads, type de fichier vérifié | S17 |
+| 13 | CORS configuré | S17 |
+| 14 | Erreurs détaillées coupées en production | S18 |
+| 15 | `console.log` propres | S20 |
+| 16 | Un seul message d'erreur pour l'email et le mot de passe | S19 |
+| 17 | Webhooks signés | S20 |
+| 18 | Dépendances à jour | S20 |
+| 19 | Email confirmé à l'inscription | S19 |
+| 20 | Sauvegarde automatique | S20 |
+
+- Transcription : entre 15 et 30 s, Whisper a répété « des textes » en boucle. La liste vient de la dernière image, où les 20 points sont affichés. « le corps configuré » = le CORS configuré, « web-books » = webhooks.
+- Limites et ajouts (pas dans la vidéo) :
+  - La clé publique (Supabase `anon`) n'est sans danger que si la RLS est active sur chaque table : les points 4 et 7 vont ensemble.
+  - Une sauvegarde qu'on n'a jamais essayé de restaurer ne prouve rien.
+  - Le message d'erreur unique vaut aussi pour « mot de passe oublié » : répondre « Si ce compte existe, un email a été envoyé ».
+  - Hacher soi-même les mots de passe est rarement nécessaire : un service d'authentification (Supabase Auth, Clerk…) le fait déjà.
+- Format : 4 fois plus de vues que la source 40 pour la même idée. Le titre « avant ton lancement » et la question « J'en ai oublié ? » poussent à enregistrer et à commenter.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
