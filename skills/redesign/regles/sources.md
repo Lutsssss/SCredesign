@@ -772,6 +772,36 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 43. 18 obligations légales pour ton site web
+
+- Source : @matteocourquin, 38 s, https://vm.tiktok.com/ZGd4XshyM/ (19,4 K vues, 1,2 K likes). Description : « Check les 18 ! » Accroche : « Tu peux te faire attaquer en justice si ton site n'a pas ces 18 choses. »
+- Format habituel : carte « 18 obligations légales pour ton site web » qui se remplit au-dessus de sa tête, compteur 18/18.
+
+| # | Point (à l'écran) | Règle |
+|---|---|---|
+| 1, 2, 5 | Bandeau cookies, tracking analytics, politique cookies | L6, L1 (déjà là) |
+| 3 | Données minimales | L8, D2 |
+| 4 | Politique de remboursement | L7 |
+| 6 | Zéro faux avis (et pas de promesses non prouvées) | L2 (déjà là) |
+| 7 | Intégrations tierces (YouTube, Maps…) | L6 |
+| 8 | Site accessible | T6 |
+| 9 | Consentement sur les formulaires | L8 |
+| 10, 11, 16 | Confidentialité, CGV / CGU, mentions légales | L1, L7 (déjà là) |
+| 12, 13 | Texte alternatif, contrastes | R3, T3 (déjà là) |
+| 14, 15 | Formulaires utilisables au clavier, libellés de boutons clairs | T6, D12 |
+| 17 | Droits des images | L9 |
+| 18 | Lois locales | Ligne sous L9 |
+
+- Mots mal transcrits corrigés : « bande d'eau » = bandeau, « collètes » = collectes, « formuleurs cancerokies » = formulaires (« cancerokies » vient sans doute de « et cookies »), « libérés des doutes » = libellés de boutons.
+- Ajouts (pas dans la vidéo) :
+  - Rétractation de 14 jours pour la vente en ligne à des particuliers, avec ses exceptions (produits sur mesure, par exemple).
+  - Accessibilité : la directive européenne s'applique depuis le 28 juin 2025 au commerce en ligne et à plusieurs services, avec une exemption pour les micro-entreprises. À vérifier pour chaque client.
+  - Intégrations : un aperçu cliquable qui charge le service au clic. Le domaine sans cookies de YouTube ne règle pas tout.
+  - Case newsletter séparée et décochée : un consentement doit être libre et explicite.
+- Limite : la vidéo mélange obligations légales et bonnes pratiques. La politique de remboursement ne concerne que la vente, les CGU que les sites avec comptes, et l'accessibilité n'est pas obligatoire pour tous.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »

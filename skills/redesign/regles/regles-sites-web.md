@@ -83,8 +83,11 @@ Pour un site avec comptes, base de données ou API (app, SaaS, site vibecodé). 
 - **L3** Résilier en 3 clics maximum, pas plus d'étapes que pour s'inscrire. [3]
 - **L4** Rappel envoyé avant qu'un essai gratuit devienne payant. [3]
 - **L5** Chatbot IA : réponse prévue face à un utilisateur en détresse (renvoi vers une aide humaine). [3]
-- **L6** Statistiques de visite sans cookies (Umami), donc pas de bannière à afficher. [5] Si on ajoute un outil qui pose des cookies (Microsoft Clarity, Google Analytics, pixel Meta), bannière obligatoire avec « Refuser » aussi visible qu'« Accepter » (règle CNIL), et l'outil ne se charge qu'après accord. [22][23]
-- **L7** Pages obligatoires, en lien dans le pied de page : mentions légales (tout site pro, loi LCEN), politique de confidentialité (L1), CGV si on vend en ligne, CGU si les utilisateurs ont un compte. [22]
+- **L6** Statistiques de visite sans cookies (Umami), donc pas de bannière à afficher. [5] Si on ajoute un outil qui pose des cookies (Microsoft Clarity, Google Analytics, pixel Meta), bannière obligatoire avec « Refuser » aussi visible qu'« Accepter » (règle CNIL), et l'outil ne se charge qu'après accord. [22][23] Pareil pour les intégrations (vidéo YouTube, Google Maps, Calendly, fil Instagram) : un aperçu cliquable (« Charger la vidéo ») qui ne charge le service qu'au clic. Le domaine `youtube-nocookie.com` seul ne suffit pas toujours. [43]
+- **L7** Pages obligatoires, en lien dans le pied de page : mentions légales (tout site pro, loi LCEN), politique de confidentialité (L1), CGV si on vend en ligne, CGU si les utilisateurs ont un compte. [22] Vente en ligne à des particuliers : les CGV donnent le droit de rétractation de 14 jours et les conditions de remboursement, affichés avant le paiement. [43]
+- **L8** Formulaires : seulement les champs utiles (D2). Sous chaque formulaire, une ligne qui dit à quoi servent les données et combien de temps on les garde, avec un lien vers la politique de confidentialité. Newsletter ou prospection : une case à part, jamais cochée d'avance. [43]
+- **L9** Images, vidéos, polices et textes : seulement ce qu'on a le droit d'utiliser (photos du client, banque d'images avec licence, licence libre avec le crédit demandé). Jamais une image prise sur Google. Garder la preuve de licence. [43]
+- Site visant un autre pays que la France : vérifier ses lois, ces règles sont françaises. [43]
 
 ## SEO
 
@@ -110,6 +113,7 @@ Pour un site avec comptes, base de données ou API (app, SaaS, site vibecodé). 
   - Attente : un skeleton (forme grise de ce qui arrive) au lieu d'un spinner. Aucun spinner si le chargement dure moins de 300 ms environ. Dire ce qui se passe vraiment (« Envoi de tes 3 photos… ») au lieu de « Chargement… ».
   - Prendre de l'avance : optimistic update (l'interface réagit avant la réponse du serveur, et revient en arrière avec un message si ça échoue). Upload lancé dès que le fichier est choisi, avant le clic sur « Publier » (et effacé du stockage s'il n'est jamais publié, S9). Page ou contenu suivant préchargé (Speculation Rules, ou `<link rel="prefetch">`). Recherche lancée pendant la frappe, avec environ 250 ms d'attente entre deux requêtes.
   - Animations d'interface courtes (150 à 300 ms). Barre de progression qui accélère à la fin (D6).
+- **T6** Accessibilité, obligatoire pour beaucoup de sites marchands depuis le 28 juin 2025 (directive européenne sur l'accessibilité, sauf micro-entreprises : vérifier pour chaque client). Tout se fait au clavier (Tab, Entrée, Échap), avec un contour de focus visible. Chaque champ a un libellé, chaque bouton dit ce qu'il fait (D12), chaque image a son alt (R3), le contraste passe (T3). [43]
 
 ## Travailler avec l'IA
 
