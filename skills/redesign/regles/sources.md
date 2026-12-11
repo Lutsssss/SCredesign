@@ -866,6 +866,20 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 50. Un prompt pour que Claude verrouille ton site vibecodé
+
+- Source : @baron.ai7, 58 s, https://vm.tiktok.com/ZGd44jMkA/ (1,5 K vues, 70 likes). Description : « One prompt that makes Claude lock down your vibe-coded site: 20 security checks… Comment SECURE for the full prompt. »
+- Même format que la source 42 (prompt dit à Claude : « Claude, I don't want hackers breaking into my vibe-coded site overnight, so… »), même liste ou presque. Fin : « teste les protections et envoie-moi un rapport de ce que tu as corrigé ».
+- Déjà couvert par S11, S13, S15 à S20 et W6. Quatre ajouts :
+  - Lien de réinitialisation du mot de passe à usage unique → S19
+  - Double authentification à la connexion → S19 (pour les admins, déjà dans S7)
+  - Journal des connexions suspectes → S19
+  - Base de données cachée d'internet → S16 (pour une base installée sur son serveur ; Supabase et Firebase sont faits pour être joignables, d'où la RLS)
+- Ajout (pas dans la vidéo) : le lien de réinitialisation expire aussi au bout d'une heure au plus.
+- Format : copie du format de @yatesvids (source 42, 398 K vues) en 1,5 K vues. Le format seul ne suffit pas : la source 42 avait le gag de fin (« make no mistakes ») et les coches animées.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
