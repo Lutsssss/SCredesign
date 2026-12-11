@@ -758,6 +758,20 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 42. « Hey Claude, je ne veux pas que mon site vibecodé se fasse hacker »
+
+- Source : @yatesvids (même créateur que la source 40), 32 s, https://vm.tiktok.com/ZGd4XXjwg/ (397,9 K vues, 30,6 K likes, la plus vue du lot). Description : « Hey Claude I do not want my vibecoded website to get hacked… »
+- Format : il récite un prompt à Claude d'une traite, et chaque demande apparaît autour de sa tête avec une coche verte (ou une croix rouge pour ce qu'on enlève : « debug mode », « remove unused packages »). Chute en blague : « Most importantly, make no mistakes. »
+- Le prompt, dans l'ordre : cacher les clés API, vérifier les variables d'environnement, protéger les routes admin, une vraie authentification, chacun n'accède qu'à ce qu'il doit, nettoyer les formulaires, protéger contre le XSS, limiter les requêtes, sécuriser les endpoints API, vérifier le CORS, ajouter les en-têtes de sécurité, couper le mode debug, mettre à jour les dépendances, retirer ce qui ne sert pas, chercher les fichiers exposés, sécuriser la base, hacher les mots de passe, chercher des secrets dans l'historique git, lancer un audit de sécurité complet.
+- Déjà couvert par S11 et S15 à S20 (sources 40 et 41). Deux ajouts :
+  - Retirer les paquets inutilisés → S20.
+  - Chercher les fichiers exposés → S18 (test : `/.env`, `/.git/config` et les sauvegardes doivent répondre 404).
+- Mot mal transcrit corrigé : « cause settings » = CORS settings.
+- Limites : « make no mistakes » ne remplace pas une vérification. Après le passage de Claude, tester soi-même les points qui se vérifient de l'extérieur : en-têtes (securityheaders.com), fichiers exposés, accès aux données d'un autre compte (S16).
+- Format : la vidéo la plus vue des 42 (presque 400 K). Le prompt prêt à copier, dit comme si on parlait à Claude, marche mieux que la même liste lue comme une checklist (source 40, 62 K vues).
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
