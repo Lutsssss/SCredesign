@@ -655,6 +655,16 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 38. Les 20 choses à demander à Claude, reprises par un autre créateur
+
+- Source : @pierrick.ia, 69 s, https://vm.tiktok.com/ZGd4C9s8L/ (17,2 K vues, 899 likes). Description : « 20 choses à demander à Claude avant de lancer ton site. Guide : mot-clé CHECKLIST dans le lien en bio. »
+- Mêmes 20 points que la source 22, dans le même ordre : confidentialité, CGU, secrets hors du front, HTTPS, consentement cookies, méta-titres, image de partage, favicon, sitemap et robots.txt, alt, compression, vitesse, contraste, mobile, 404, liens cassés, validation des formulaires, anti-spam, mesure d'audience, un seul appel à l'action.
+- Aucune règle nouvelle : tout est déjà couvert (tableau de la source 22). Les limites de la source 22 restent valables (mentions légales oubliées, CGU seulement avec des comptes, bandeau cookies seulement si un outil pose des cookies).
+- Mots mal transcrits corrigés : « bordeaux » = bandeau, « tapage » = ta page.
+- Format : la liste dure 50 s, puis 20 s pour récupérer un guide (« abonne-toi, lien en bio, tape le mot-clé CHECKLIST »). C'est le même aimant à contacts que « Commente MOT ». Une checklist qui marche est reprise telle quelle par d'autres comptes.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
