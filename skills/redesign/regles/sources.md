@@ -919,13 +919,14 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Source : @melvynx.dev, 39 s, https://vm.tiktok.com/ZGd44Hdcv/ (25,8 K vues, 1,4 K likes). Description : « Ton app vibe codée tourne, et un hacker a déjà sa liste prête… 14 attaques en tout. »
 - Format : il liste les attaques à la première personne, comme un hacker (« Mais si je tapais juste /admin… »), puis « Bon, je ne vais pas le faire. Mais il y a des gens qui vont le faire ». Ressource derrière un lien en bio (mot « faille »).
 - Les 14 attaques :
-  - Déjà couvertes : taper `/admin`, changer l'id dans l'URL (S16), trouver la clé API dans le navigateur (S11), modifier le prix, commander, simuler un paiement (S20), mettre un script dans son pseudo, envoyer un fichier qui n'est pas une photo, injection SQL (S17), trouver le `.env` ou le `.git` (S18).
+  - Déjà couvertes : taper `/admin`, changer l'id dans l'URL (S16), trouver la clé API dans le navigateur (S11), modifier le prix avant de payer, simuler une confirmation de paiement (S20), mettre un script dans son pseudo, envoyer un fichier qui n'est pas une photo, injection SQL (S17), trouver le `.env` ou le `.git` (S18).
   - Nouvelles :
     - Réutiliser un code promo 100 fois → S19
     - Se mettre admin à l'inscription (le formulaire envoie un champ « rôle » que le serveur accepte) → S19
     - Deviner le code de connexion → S19
     - Dire à l'IA du site d'ignorer ses instructions (injection de prompt) → S17
-- Mots mal transcrits corrigés : « ton Nia » = ton IA, « membre pseudo » = mon pseudo, « ton point en vdn git » = ton .env ou ton .git (probablement), « request » = requête SQL, « chité » = cheatée (probablement).
+    - Commander « -1 article » (quantité négative qui fait baisser le total) → S20
+- Mots mal transcrits corrigés : « ton Nia » = ton IA, « membre pseudo » = mon pseudo, « ton point en vdn git » = ton .env ou ton .git (probablement), « request » = requête SQL, « chité » = cheatée (probablement). « Commander un article » = order -1 items : corrigé grâce à la liste en anglais du prompt, envoyée en capture le 12 décembre 2026.
 - Ajouts (pas dans la vidéo) : limite de 5 essais avant d'invalider un code ; le chatbot n'accède qu'aux données de la personne connectée et ne déclenche aucune action sensible sans vérification côté serveur.
 - Format : 25,8 K vues. Se mettre à la place du hacker rend la liste concrète, mieux que « vérifie tes accès ».
 
