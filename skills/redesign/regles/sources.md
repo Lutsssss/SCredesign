@@ -1069,6 +1069,93 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Mots mal transcrits corrigés : « nothing fonts on small text » = no thin small text ; « sveh » = svh ; « ease gradients » = eased gradients.
 - Interprétation : le point 4 (carte « Keep the meaning, change the shade ») montre des boutons succès et erreur recolorés pour aller avec un fond jaune. Le point 9 (carte « Or the active row jumps sideways ») montre une pastille de menu actif plus large que le texte, avec le texte qui reste aligné.
 
+## 64. Le compte @charles.unemployed (Charles Liu) : 35 vidéos et les légendes du compte
+
+- Source : 35 vidéos envoyées le 13/12/2026, plus les légendes des 113 vidéos du profil (tiktok.com/@charles.unemployed), lues dans le navigateur. Ses légendes donnent souvent la liste complète en texte, avec le CSS. Pour les vidéos du profil non envoyées, seule la légende a été lue.
+- Qui : ancien développeur de Toronto passé par SF et NYC, qui construit une app avec un associé (l'auteur de Glisse). Il crédite ses sources : Emil Kowalski (aiforui.dev), Josh Puckett (Interface Craft), Dan Liu, Laws of UX de Jon Yablonski, userinterface.wiki de Raphael Salaja, Nate Baldwin (colorandcontrast.com).
+- Vidéos envoyées, de la plus vue à la moins vue :
+
+  | Id | Vues | Sujet | Règle |
+  |---|---|---|---|
+  | 7708439548958723348 | 370 K | 10 règles de design (arrondis, bordures transparentes, OKLCH, multiply) | D26, D18 |
+  | 7706562938173295892 | 259 K | Série accent (fond + 2 couleurs + 1 accent) | D21 |
+  | 7707328302939163956 | 242 K | 12 principes d'animation Disney + lois UX | D25, D29 |
+  | 7703999846109318408 | 219 K | Liste des signes « fait par IA » | D28 |
+  | 7704685504305876242 | 200 K | 22 règles d'animation en 54 s | D25 |
+  | 7703604691388697863 | 102 K | Sélecteur d'âge, de « IA » à « fini » | D29, W4 |
+  | 7706223795203263751 | 99 K | Série accent | D21 |
+  | 7705822155262414086 | 76 K | 22 textures à demander par leur nom | W2 |
+  | 7717035465089518869 | 53 K | Paywall de 0 à 10 | D20 |
+  | 7709207277240159494 | 50 K | 10 règles d'animation « comme Apple » | D25 |
+  | 7706565502264413461 | 42 K | Sélecteur de thème sombre (verre, profondeur) | D25, W4 |
+  | 7714388318728867080 | 35 K | Quiz A ou B sur les animations | D25 |
+  | 7705095150845824257 | 24 K | Tendances qu'il aime quand même (signes IA) | D28 |
+  | 7708791329932774662 | 22 K | 10 règles de typo | D26 |
+  | 7705480372376980754 | 21 K | Écran de connexion « unslop » | W4, D18 |
+  | 7710680045035064596 | 19 K | 5 librairies GitHub (partie 3) | D9 |
+  | 7706223830523546900 | 14 K | Écran de remerciement | W4 |
+  | 7709561662524771590 | 13 K | Captures App Store de Duolingo | D30 |
+  | 7709562331440745749 | 12 K | 10 règles mobile | D27 |
+  | 7708051977237761281 | 11 K | Accent : cercle chromatique | D21 |
+  | 7718436140138777857 | 10 K | Espace entre liens de menu | D18 |
+  | 7706949052109212949 | 8 K | Écran de mot de passe | D29 |
+  | 7710286399181835572 | 8 K | Captures App Store de Spotify | D30 |
+  | 7706949024766561557 | 6 K | Accent : la promesse du titre | D21 |
+  | 7708791593809104149 | 6 K | Accent : page chaude, accent froid | D21 |
+  | 7707739823477476614 | 5 K | Polices qui ne font pas IA (partie 1) | D28 |
+  | 7705820001038601480 | 5 K | Écran de chat IA | D29 |
+  | 7707328470711422214 | 5 K | Accent : celui qui manque à la page | D21 |
+  | 7708437849615453446 | 5 K | Accent : deux couleurs qui s'entendent, une qui détonne | D21 |
+  | 7708051831678635265 | 4 K | Polices qui ne font pas IA (partie 2) | D28 |
+  | 7707741453027527957 | 4 K | Accent : sur ce que tu vends | D21 |
+  | 7710286289496526101 | 2 K | 5 librairies GitHub (partie 2) | D9 |
+  | 7709936096452283669 | 2 K | Captures App Store de Strava | D30 |
+  | 7710286409050983701 | 2 K | Accent : deux couleurs calmes, une forte | D21 |
+  | 7709207859652857089 | 141 | Accent : moins que tu crois | D21 |
+
+- Repris aussi des légendes du profil (vidéos non envoyées) : 10 règles en plus (double clic, `<form>`, thème sans flash, validation, toasts, `scroll-margin-top`, `aspect-ratio`) → T7. 20 règles d'animation de plus → D25. Formule d'arrondi avec la bordure → D18. Pourquoi l'IA fait du violet (Tailwind UI 2020, « baseline purple » de Material) → D28. Termes (orphelin, gris teinté, état vide) et techniques (grain de film contre les bandes, mise à jour optimiste, apparition depuis le point touché) → W2, T5, D29. Amendes pour une app (chatbot d'Air Canada, Google Fonts à Munich, Netlify à 104 500 $, clé Gemini à 15 400 $, faux SMS de double authentification de Twitter à 60 M$/an) → S17, et déjà S11, S15, S31, L-fonts.
+- Non retenu : les affiches (néo-suisse, japonais-suisse, botanique, space age, photos de sport), l'inspiration sans règle (« IB: »), l'histoire de l'icône menu (Xerox Star, 1981) et des liens bleus (Mosaic, 1993), les vidéos sur sa vie. Les noms de styles d'affiches sont repris dans W2.
+- Désaccord : sa vidéo de 370 K vues conseille `100dvh`. Sa vidéo plus récente (source 63) conseille `svh`, et c'est ce que garde le skill (D23, design-principles).
+- Mots mal transcrits corrigés : « Glyce » = Glisse, « 3Gio Spatial » = three-geospatial, « Purcell » = Vercel, « React 3 Fiber » = React Three Fiber, « dual lingo » = Duolingo, « Leer colors » = couleurs de l'écran des paroles, « Delherty » = Doherty, « Pastel's law » = Postel's law, « Quad » = Claude, « Scion » = cyan.
+- Limites : les chiffres du paywall (270 % de ventes en plus avec 5 avis, +23 % de conversions chez Blinkist avec un rappel avant la fin de l'essai) viennent de la vidéo, sans source relue. Les noms des librairies sont repris des légendes : vérifier leur dépôt avant d'installer (S26).
+
+## 65. Deux fiches produit Shopify refaites en une minute (@theo.jehle)
+
+- Sources : @theo.jehle, https://vm.tiktok.com/ZGd4pSR4B/ (sérum, 73 s, 13 K vues) et https://vm.tiktok.com/ZGd4pFTYd/ (vêtement, 59 s, 2,1 K vues).
+- Format : capture de la page à côté de lui, chaque correction faite en direct au rythme de la voix, « On vire direct… / Par contre, on garde… ».
+- Sérum : titre qui dit le résultat, texture et avant/après, avis sous le titre, 3 pastilles, 3 offres en paliers, 3 actifs expliqués, routine, avis avec photos, FAQ, mentions qui rassurent sous le bouton, crème de nuit en un clic.
+- Vêtement : photos portées face et dos, gros plan matière, tailles en boutons avec les épuisées barrées, guide des tailles, « taille normalement », stock bas, pack à −15 %, accordéon, date de livraison, retours offerts sous 30 jours, photos des clients.
+- Dans le skill : D24. Le stock bas et les mentions sont soumis à L2 et L10.
+- Non retenu : la promotion du Story Thème (thème Shopify relié à Claude par MCP, 7 jours d'essai), c'est de la publicité.
+
+## 66. 20 choses avant de mettre un site vibecodé en ligne (@buildwithmathias)
+
+- Source : @buildwithmathias, 39 s, https://vm.tiktok.com/ZGd4pjgXS/ (31 K vues). Checklist en rafale, une phrase par point.
+- Déjà couvert : limites de requêtes et de dépenses (S15, S37), double paiement (S20), poids des fichiers (S23), alertes et erreurs (S10), sauvegarde restaurée (S20).
+- Nouveau → T7 : message quand ça plante, chargement au lieu d'un écran blanc, état vide, requêtes et API qui échouent, double clic, ne charger que ce qui s'affiche, index, pagination, compression des fichiers envoyés, cache, test avec plusieurs visiteurs à la fois.
+- Mots mal transcrits corrigés : « soit alertez son site ton » = sois alerté si ton site tombe, « vérifique ta sauvegarde sur Restore » = vérifie que ta sauvegarde se restaure.
+
+## 67. Accent de couleur, trois autres comptes (@toolandtea, @arty_ecom, @bymarcoperez)
+
+- Sources : @toolandtea (141 K vues, 18 s), @arty_ecom (82 K vues, 24 s), @bymarcoperez (437 K vues, 20 s, palettes faites avec l'outil Purist). Même format que la série de @charles.unemployed : deux couleurs calmes, puis « ajoute une touche de… ».
+- Déjà dans D21 (sources 33 et 56). Ajouté : accent froid sur page chaude et l'inverse (@bymarcoperez), la couleur en face sur le cercle chromatique.
+
+## 68. Noms de styles de design (@7deptdesign)
+
+- Source : @7deptdesign, 22 s (30 K vues). Liste lue d'une traite : claymorphism, cybercore, neo-brutalism, scrapbook, surrealism, Y2K, pixel art, synthwave, glassmorphism, neumorphism, bento grid, editorial, swiss, minimalism, maximalism, luxury typography, conceptual sketch, ethereal, bohemian, victorian, cyberpunk, wabi-sabi.
+- Dans le skill : W2 (demander un style par son nom). « wabi-savvy » = wabi-sabi.
+
+## 69. 3 astuces pour la section prix (@matteocourquin)
+
+- Source : @matteocourquin, 25 s, https://vm.tiktok.com/ZGd4pNLg2/ (792 vues). Bascule mensuel/annuel (déjà D20), curseur d'usage avec prix en direct, offre à composer soi-même avec cases à cocher.
+- Dans le skill : D20.
+
+## 70. Auto layout qui fait junior (@ux_snacks, diaporama)
+
+- Source : @ux_snacks, diaporama de 9 images signées @uxbrainy, https://vm.tiktok.com/ZGd4pSf4F/ (`/photo/7718124758147009812`, 70 likes, 45 favoris). Légende : « Became a great UX Designer Now! ». yt-dlp refuse les diaporamas : images lues dans le navigateur.
+- Contenu (Figma) : activer le retour à la ligne, largeur minimale, badge flottant, espace automatique, espace négatif pour les avatars, texte long tronqué. Récap « Six fixes » en slide 8, publicité pour un ebook en slide 9.
+- Dans le skill : traduit en CSS dans D26 (`flex-wrap`, `min-width`, `position: absolute`, marge négative, « … »).
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
@@ -1088,3 +1175,6 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - **Une fiche par technique** : maquette de navigateur avec compteur 1/10 en haut à droite, la ligne de CSS clé dans une bande noire en dessous, récap cochée à la fin (@cenit.ma, source 27).
 - **Liste « À éviter → À utiliser » côte à côte**, numérotée de 1 à 10, qui se remplit pendant qu'il parle (@matteocourquin, source 24).
 - **« Commente MOT et je t'envoie… »** : récolte de contacts en message privé. Sur sa chaîne, ces vidéos font moins de vues que les vidéos « nouvel outil » ou « nomme la chose ».
+- **Échelle « This is the X AI gives you »** : il part de l'écran que donne l'IA, puis 5 corrections, chacune suivie de « Now it feels… » (clean, immersive, premium, polished). Se termine par « Comment UNSLOP and I'll send you the skill » (@charles.unemployed, source 64 : jusqu'à 233 K vues).
+- **Série accent** : trois paires de couleurs calmes, « add a touch of… », puis une règle d'une phrase. Très copiée (sources 56, 64, 67), 437 K vues chez @bymarcoperez.
+- **Prompt lu à voix haute** : « Hey Claude, I really don't want my site to look vibe coded… » puis la liste, et la chute « and please, make no mistakes » (source 63, 334 K vues).
