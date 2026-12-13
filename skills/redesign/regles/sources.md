@@ -1013,6 +1013,24 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Non retenu : HTTP request smuggling et web cache poisoning en détail. Ils se règlent dans le serveur ou le CDN, pas dans le code du site : la mise à jour du serveur (S33) et Cloudflare (S21) suffisent pour un petit site. Clickjacking : déjà couvert par `frame-ancestors` (S18).
 - Limites : à part React2Shell et la liste PortSwigger, ces points viennent de mes connaissances. C'est le cas de CVE-2025-29927 (contournement du middleware Next.js par l'en-tête `x-middleware-subrequest`, mars 2025), de Docker et UFW, du SMS pumping et de `SECURITY DEFINER`.
 
+## 61. Recherche web, troisième passe : fuites par les outils, accès humains, incidents
+
+- Source : pas un TikTok. Troisième recherche demandée le 13/12/2026, après les sources 59 et 60. Cette fois, ce sont les failles qui ne viennent pas du code du site :
+  - Étude « No Boundaries » de Princeton (2017) sur les scripts d'enregistrement de sessions, et sa suite sur Hotjar (arXiv 2309.11253, 2023) : mots de passe, cartes et données médicales envoyés à des tiers. Depuis, Hotjar ne collecte plus le contenu des champs par défaut.
+  - PCI DSS 4.0.1, exigences 6.4.3 (liste des scripts de la page de paiement) et 11.6.1 (détection des changements) : obligatoires depuis le 31 mars 2025 pour les SAQ A-EP et D. Pour le SAQ A (paiement entièrement chez le prestataire), une condition de protection contre les scripts les remplace (FAQ 1588 du PCI SSC).
+- Nouveau :
+  - App mobile décompilée, clé montrée à l'écran → S11
+  - Champs de carte chez le prestataire, scripts de la page de paiement → S20
+  - IP lue dans `X-Forwarded-For` → S23
+  - Abus du parrainage → S25
+  - Antivirus, phishing hébergé → S30
+  - Enregistrement CAA → S27
+  - Enregistrement de sessions, logs, jetons dans l'URL, chiffrement par champ, liens signés, emails et PDF → S34
+  - Comptes nominatifs, départ d'un freelance, intégrations → S35
+  - Search Console, `security.txt`, plan en cas de piratage, CNIL sous 72 heures → S36
+  - Agent IA de code → W7
+- Limites : l'article 33 du RGPD (72 heures), la RFC 9116, CAA, `trust proxy` et ClamAV viennent de mes connaissances, sans page relue. Les sources 59 à 61 couvrent maintenant les grandes familles de failles connues. Une 4e passe trouverait surtout des cas très particuliers : la suite logique est l'audit W6 sur un vrai projet.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
