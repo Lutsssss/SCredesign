@@ -1041,6 +1041,34 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Mes valeurs, pas celles d'une source : les chiffres du tableau sont des valeurs de départ courantes, à ajuster. Comme le fait qu'un compteur en mémoire ne marche pas en serverless.
 - Limites : une grosse attaque DDoS se gère au niveau du CDN (Cloudflare, Vercel), pas dans le code. S37 empêche le spam et les factures, mais pas une attaque de très grande ampleur sans CDN devant.
 
+## 63. 17 finitions de design à demander à Claude (anglais, 220 K vues)
+
+- Source : @charles.unemployed, 37 s, https://vm.tiktok.com/ZGd4gRvxg/ (220 K vues, 16,9 K likes). Description : « How many of these does your site already do? »
+- Format : face caméra, un prompt lu d'une traite (« Hey Claude, I really don't want my vibe-coded website to look vibe coded… »), se termine sur la blague « and please, make no mistakes ». Au-dessus de sa tête, la liste 1 à 17 « 17 Design Polish Tips to Give Claude (Before you publish) » se remplit. En bas, une carte Avant / Après pour chaque point, avec une phrase d'explication.
+- Liste :
+  1. Fewer alignment lines.
+  2. Meta tags + preview image.
+  3. 24 fps or more.
+  4. All shades the same hue.
+  5. Buttons on one line.
+  6. Eased gradients.
+  7. Slashed zeros in code.
+  8. Fade overlaps as a group.
+  9. Highlights stick out.
+  10. Use my design system.
+  11. Keep the focus ring.
+  12. Nothing scrolls sideways.
+  13. No thin small text.
+  14. Urgency in words.
+  15. Full screens in svh.
+  16. Tint shadows on color.
+  17. Hang the quote marks.
+- Déjà couvert : 2 (R10), 10, 11, 12, 14 (design-principles, accessibility, T6).
+- Nouveau : 1, 3, 4, 5, 6, 7, 8, 9, 13, 16 et 17 → D23.
+- Corrigé : le point 15 contredisait references/design-principles.md, qui disait `100dvh`. Passé en `100svh` : `dvh` change de taille quand la barre d'adresse se cache, et la page saute.
+- Mots mal transcrits corrigés : « nothing fonts on small text » = no thin small text ; « sveh » = svh ; « ease gradients » = eased gradients.
+- Interprétation : le point 4 (carte « Keep the meaning, change the shade ») montre des boutons succès et erreur recolorés pour aller avec un fond jaune. Le point 9 (carte « Or the active row jumps sideways ») montre une pastille de menu actif plus large que le texte, avec le texte qui reste aligné.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent

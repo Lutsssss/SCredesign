@@ -50,6 +50,19 @@ Règles tirées des TikToks envoyés par l'utilisateur, qui veut qu'elles soient
   - Réassurance sous les prix : paiement sécurisé, sans engagement, remboursement, note des clients. Seulement les garanties et la note qui sont réelles (L2).
 - **D21** Couleurs en 60-30-10 : 60 % de fond (blanc pour un rendu net, presque noir pour un rendu tech), 30 % de surfaces (cartes, panneaux) qui sont une simple nuance plus claire ou plus foncée du fond, 10 % de couleur de marque, réservée à ce que l'utilisateur doit toucher (bouton principal, liens, sélection). Chaque couleur a un rôle, jamais « parce que ça fait stylé ». Test des yeux plissés : en plissant les yeux devant l'écran, une seule chose doit ressortir. Sinon, la couleur de marque est trop présente. [33] Les 10 % sont une couleur qui tranche : deux couleurs proches posent l'ambiance (noir profond et gris glacier, bleu ciel et bleu océan), la troisième se voit tout de suite (rouge, vert acide, vert fluo) et c'est celle dont on se souvient. [56]
 - **D22** Textes : chaque prix, chiffre, témoignage et histoire vient du client, jamais inventé par l'IA (L2). Ensuite, passer les textes dans le skill humanizer (github.com/blader/humanizer, déjà installé) pour enlever les tournures qui sentent l'IA (« pas X mais Y », listes de trois forcées, tirets partout, mots gonflés). [45]
+- **D23** Finitions avant mise en ligne, ce qui sépare un site soigné d'un site « fait par l'IA » : [63]
+  - Peu de lignes d'alignement : les blocs d'une section partagent les mêmes bords gauches, au lieu que chaque élément ait le sien.
+  - Couleurs d'état (succès, erreur) gardées, mais ajustées au fond : sur un fond jaune, un vert et un rouge plus chauds, pas les couleurs par défaut. Les nuances d'une couleur (survol, bordure, fond clair) gardent la même teinte et changent seulement la clarté.
+  - Texte d'un bouton jamais sur deux lignes (`white-space: nowrap`) : raccourcir le texte plutôt que de le laisser se couper sur petit écran.
+  - Dégradés « adoucis » (plusieurs étapes, ou un outil d'easing gradient) au lieu d'un dégradé linéaire à deux couleurs, qui laisse une ligne visible au milieu.
+  - Zéros barrés dans les codes, identifiants et clés (`font-variant-numeric: slashed-zero`, ou une police mono qui les barre) : personne ne confond 0 et O.
+  - Plusieurs éléments qui se chevauchent et disparaissent ensemble : le fondu s'applique au groupe (`opacity` sur le parent), pas à chaque élément, sinon on voit les zones de chevauchement.
+  - Surlignage d'un élément actif (menu, liste) qui déborde du texte, avec le texte qui ne bouge pas : la pastille a une marge négative ou un padding fixe, pour que la ligne active ne saute pas sur le côté.
+  - Pas de texte fin en petite taille : en dessous d'environ 16 px, graisse 400 minimum.
+  - Ombres teintées sur un fond coloré (ombre bordeaux sur fond rouge, pas grise ni noire).
+  - Guillemets d'une citation sortis de la marge (`hanging-punctuation: first` sur Safari, sinon un `text-indent` négatif) : chaque ligne commence sur le même bord.
+  - Animations fluides : rien en dessous de 24 images par seconde, sinon le mouvement saccade. Animer `transform` et `opacity` seulement, et tester sur un téléphone moyen.
+  - Déjà dans d'autres règles : image de partage et balises meta (R10), contour de focus jamais supprimé (T6), aucun défilement horizontal, hauteur d'écran en `svh` qui ne saute pas quand la barre d'adresse se cache, et utilisation du design system (references/design-principles.md), urgence dite avec des mots et pas seulement en rouge (references/accessibility.md).
 
 ## Sécurité
 

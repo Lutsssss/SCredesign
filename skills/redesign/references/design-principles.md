@@ -87,7 +87,7 @@ Read this once before touching the site, then apply it page by page. These are d
 - Grid: 4 columns mobile, 8 tablet, 12 desktop, or CSS grid with `repeat(auto-fit, minmax(…))`. Align to it; break it on purpose only for the page's one memorable element.
 - Vertical rhythm: every margin and gap comes from the spacing scale. Section padding about `clamp(48px, 8vw, 128px)`. Proximity: heading to body 8–16px, block to block 24–32px, group to group 48–64px; more space between groups than inside them.
 - Hierarchy: each view has one focal point and one primary CTA. Asymmetric splits (5/7, 4/8) and left-aligned text usually read as more deliberate than centering everything; center only short, isolated content.
-- Use `min-height: 100dvh`, not `100vh`, on mobile; do not force full-height sections for short content.
+- Use `min-height: 100svh`, not `100vh`, on mobile: `svh` stays put when the address bar hides, while `dvh` resizes during scroll and makes the page jump. Use `dvh` only for an app shell that must fill the screen exactly. Do not force full-height sections for short content.
 - Sticky or fixed headers: reserve their space and set `scroll-padding-top` so anchors and focused elements are never hidden. Avoid nested scroll areas.
 - Stable dimensions: buttons, toolbars, tiles, counters and grids must not resize when labels change, on hover, or while loading. Long labels wrap cleanly on mobile and desktop.
 - Space with `gap` in flex/grid instead of stacked margins. Keep section spacing in one place (the section wrapper); competing selectors (`.section` padding vs a component's own padding) silently cancel each other.
