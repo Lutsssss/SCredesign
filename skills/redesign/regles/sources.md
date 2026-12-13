@@ -1031,6 +1031,16 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
   - Agent IA de code → W7
 - Limites : l'article 33 du RGPD (72 heures), la RFC 9116, CAA, `trust proxy` et ClamAV viennent de mes connaissances, sans page relue. Les sources 59 à 61 couvrent maintenant les grandes familles de failles connues. Une 4e passe trouverait surtout des cas très particuliers : la suite logique est l'audit W6 sur un vrai projet.
 
+## 62. Anti-spam de requêtes : une règle qui regroupe tout
+
+- Source : pas un TikTok. Demande de l'utilisateur le 13/12/2026 : « fais en sorte qu'on ne puisse pas spam mon site de requêtes ».
+- Avant : les limites étaient éparpillées dans S1, S14, S15, S16, S21, S23, S25 et S31, sans valeurs chiffrées ni outils. S37 les regroupe : CDN, code, valeurs de départ, test.
+- Vérifié en ligne :
+  - Cloudflare, nouvelle version des règles de limite de requêtes : 1 règle en Free, 2 en Pro, 5 en Business, 100 en Enterprise, sans frais à l'usage (developers.cloudflare.com, note de dépréciation de l'ancienne version).
+  - Vercel : limite de requêtes disponible sur tous les plans. En Hobby, 1 règle parmi 3 règles de pare-feu, avec un comptage par fenêtre fixe (vercel.com/docs/vercel-firewall/vercel-waf/rate-limiting). Un message du forum d'octobre 2026 signale que choisir une réponse 429 en Hobby demande de passer en Pro : à vérifier dans le tableau de bord.
+- Mes valeurs, pas celles d'une source : les chiffres du tableau sont des valeurs de départ courantes, à ajuster. Comme le fait qu'un compteur en mémoire ne marche pas en serverless.
+- Limites : une grosse attaque DDoS se gère au niveau du CDN (Cloudflare, Vercel), pas dans le code. S37 empêche le spam et les factures, mais pas une attaque de très grande ampleur sans CDN devant.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
