@@ -996,6 +996,23 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Non retenu : les failles mémoire du CWE Top 25 (dépassement de tampon, use after free, pointeur nul). Elles touchent le C et le C++, pas un site en JavaScript, PHP ou Python.
 - Limites : les règles réduisent le risque, elles ne le suppriment pas. Pour aller plus loin, la liste de vérification complète de l'OWASP est l'ASVS 5.0 (mai 2025). Les points WordPress, SPF/DMARC, sous-domaine repris et paquets inventés par l'IA viennent de mes connaissances, pas d'une page relue pendant la recherche. Avant une mise en ligne, lancer quand même l'audit W6.
 
+## 60. Recherche web, deuxième passe : failles moins connues et CVE récentes
+
+- Source : pas un TikTok. Deuxième recherche demandée le 13/12/2026 (« cherche encore d'autres failles »), après la source 59.
+  - Liste des sujets de la Web Security Academy de PortSwigger (portswigger.net/web-security/all-topics) : XXE, web cache deception, WebSockets, failles DOM, clickjacking, request smuggling, en plus de ceux déjà vus.
+  - React2Shell, CVE-2025-55182 (fiche NVD, avis CERT-EU) : exécution de code à distance sans compte dans React Server Components et Next.js 15/16, note 10, annoncée le 3 décembre 2025, exploitée activement.
+- Nouveau :
+  - Webhook reçu deux fois, montants en centimes → S20
+  - GitHub Actions épinglées, secrets et forks → S26
+  - Renouvellement automatique du domaine → S27
+  - Mises à jour des frameworks, Server Actions et middleware Next.js, `SECURITY DEFINER` et vues Supabase, prévisualisations → S29
+  - Images réencodées, SVG, XXE, ZIP, images géantes, ReDoS → S30
+  - Changement d'email, double authentification contournée, emails en minuscules, comparaison en temps constant, SMS pumping, préfixe `__Host-` → S31
+  - CSP stricte, `Permissions-Policy`, XSS dans le navigateur, WebSockets, `localStorage`, iframe `sandbox`, web cache deception, `robots.txt` → S32
+  - SSH, Docker qui passe par-dessus UFW, outils d'admin exposés, droits de la base, sauvegardes hors du serveur → S33
+- Non retenu : HTTP request smuggling et web cache poisoning en détail. Ils se règlent dans le serveur ou le CDN, pas dans le code du site : la mise à jour du serveur (S33) et Cloudflare (S21) suffisent pour un petit site. Clickjacking : déjà couvert par `frame-ancestors` (S18).
+- Limites : à part React2Shell et la liste PortSwigger, ces points viennent de mes connaissances. C'est le cas de CVE-2025-29927 (contournement du middleware Next.js par l'en-tête `x-middleware-subrequest`, mars 2025), de Docker et UFW, du SMS pumping et de `SECURITY DEFINER`.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
