@@ -932,6 +932,50 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 ---
 
+## 54. Ce qui rend un design beau (diaporama)
+
+- Source : @designwithbyy, diaporama de 7 images, https://vm.tiktok.com/ZGd4V4cvA/ (632 likes, 401 enregistrements). Titre : « 5 Tips for Better Graphic Design ».
+- Les 5 bases, chacune avec un exemple d'affiche ou d'écran : hiérarchie visuelle (taille, graisse et contraste guident l'œil), espacement (« le blanc n'est pas vide, c'est de l'espace voulu »), typographie (elle donne le ton, la garder cohérente), contraste (couleur, taille, graisse, forme), cohérence (mêmes couleurs, espacements et styles partout).
+- Déjà couvert (D1, D3, D21, T3). Aucune nouvelle règle.
+- Format : beaucoup plus d'enregistrements que de commentaires (401 contre 0) : un diaporama de bases générales se garde comme aide-mémoire.
+
+## 55. Un skill qui cherche tes prochains clients (hors sujet)
+
+- Source : @saas_builders, 53 s, https://vm.tiktok.com/ZGd4VaAW4/ (6,9 K vues, 276 likes). Description : « Le skill client-room fait chercher douze Claudes en même temps pour te trouver tes trois meilleurs clients potentiels. »
+- Le principe : 12 agents cherchent chacun un signal (entreprises qui viennent d'ouvrir, gens qui demandent ce service, avis Google qui montrent un problème, sites web très datés, offres d'emploi qu'on pourrait faire en freelance), un dernier élimine, puis vote secret (7 sur 12 pour garder un prospect). Résultat : 3 prospects avec la preuve et un premier message.
+- Pas retenu dans les règles : c'est de la prospection, pas de la conception de site, et le skill est derrière un lien en bio, donc impossible à vérifier.
+- Idée utile pour l'atelier : « entreprises avec un site très daté » est un bon signal de prospection pour une refonte.
+- Mot mal transcrit corrigé : « adis Google » = avis Google.
+
+## 56. Deux couleurs pour l'ambiance, une pour la mémoire
+
+- Source : @theo.jehle, 23 s, https://vm.tiktok.com/ZGd4V9Xa8/ (27 K vues, 1,3 K likes). Description : « Les deux premières couleurs posent l'ambiance, la dernière c'est celle dont on se souvient. »
+- Trois palettes : noir profond et gris glacier + rouge ; anthracite et violet électrique + vert acide ; bleu ciel et bleu océan + vert fluo. → D21 (les 10 % d'accent)
+- Mots mal transcrits corrigés : « Entre acides » = anthracite, « verre acide » = vert acide, « verre fluo » = vert fluo.
+- Format : avant / après à chaque palette (« essaie de l'imaginer sans »), question finale « Laquelle tu prends ? » pour les commentaires.
+
+## 57. 20 failles d'une app vibecodée, version moqueuse
+
+- Source : @baroobi, 50 s, https://vm.tiktok.com/ZGd4bBgFx/ (39,6 K vues, 3,4 K likes). Description : « Is your vibe-coded app hackable? Free checklist to fix all 20 in my Skool community. »
+- Format : ton moqueur (« Aw, that's cute, you vibe coded an app this weekend? »). Même liste que les sources 40 à 53, sauf trois points ajoutés à S20 :
+  - Le compte de test encore actif avec le mot de passe « 123 ».
+  - Les vieilles pages oubliées encore en ligne.
+  - Le code copié sans l'avoir lu.
+- Le reste est déjà couvert : clés dans le code (S11), base ouverte (S16), pas de limite d'essais (S1, S19), changer un numéro dans l'URL, `/admin` (S16), faire confiance à ce qui est tapé, uploads (S17), double authentification, mots de passe en clair, s'inscrire en admin (S19), messages d'erreur trop bavards (S18), paiement contourné (S20), chatbot qui fait tout ce qu'on lui dit (S17), mises à jour et sauvegardes (S20).
+- Mot mal transcrit corrigé : « except any single thing » = accept any single thing.
+
+## 58. Les points légaux d'une app (anglais, 414 K vues)
+
+- Source : @cooked_dev_, 32 s, https://vm.tiktok.com/ZGd4VQ1xL/ (414 K vues, 33,9 K likes, la plus vue des 58 sources). Description : « Want to keep your app out of legal trouble? Do these things. »
+- Format : une liste lue d'une traite, en 30 secondes, sans démonstration.
+- Déjà couvert : politique de confidentialité, CGU, remboursement, cookies et bannière, consentement des formulaires, données minimales, outils tiers (L1, L6, L7, L8), faux avis (L2), texte alternatif, contraste, navigation au clavier (R3, T3, T6), coordonnées de l'entreprise (L7, mentions légales), licences des images (L9).
+- Nouveau :
+  - Pièges, frais cachés et promesses non prouvées → L10
+  - Consentement parental pour les données d'enfants, lien de désinscription dans les emails, demande de suppression des données → L11
+- Ajout (pas dans la vidéo) : en France, l'âge du consentement pour les données est 15 ans.
+
+---
+
 ## Format : pourquoi ces TikToks marchent
 
 - **Accroche contre-intuitive dès la 1re seconde** : « Ton mot de passe ne protège pas ta page d'administration. »
