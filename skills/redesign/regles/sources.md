@@ -974,6 +974,28 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
   - Consentement parental pour les données d'enfants, lien de désinscription dans les emails, demande de suppression des données → L11
 - Ajout (pas dans la vidéo) : en France, l'âge du consentement pour les données est 15 ans.
 
+## 59. Recherche web : les listes de failles de référence
+
+- Source : pas un TikTok. Recherche demandée par l'utilisateur le 13/12/2026 : « regarde à travers le net tous les types de failles qu'un site web peut contenir ». Listes comparées une à une aux règles S1 à S21 :
+  - OWASP Top 10 2025 (top10.owasp.org/2025) : A01 contrôle d'accès, A02 mauvaise configuration, A03 chaîne d'approvisionnement logicielle, A04 cryptographie, A05 injection, A06 conception, A07 authentification, A08 intégrité du code et des données, A09 journalisation et alertes, A10 mauvaise gestion des erreurs.
+  - MITRE CWE Top 25 2025 (cwe.mitre.org/top25), établi sur 39 080 CVE : XSS n°1, injection SQL n°2, CSRF n°3, autorisation manquante n°4, path traversal, injection de commande, injection de code, upload dangereux, désérialisation, SSRF, ressources sans limite.
+  - OWASP API Security Top 10 2023 : BOLA, authentification, propriétés exposées ou modifiables, consommation sans limite, fonctions admin, flux métier sensibles (robots), SSRF, configuration, vieilles versions d'API, confiance aveugle dans les API tierces.
+  - OWASP Top 10 pour les applications IA (LLM) 2025 : injection de prompt, fuite de données, sortie non filtrée, trop de pouvoirs donnés à l'agent, fuite du prompt système, faiblesses de la recherche vectorielle (RAG), consommation sans limite.
+  - NIST SP 800-63B révision 4 (2025) pour les mots de passe.
+- Déjà couvert : contrôle d'accès et BOLA (S16), XSS, SQL, CSRF, CORS, uploads (S17), en-têtes, debug, fichiers exposés (S18), comptes et attribution de rôle (S19), paiement, webhooks, dépendances, sauvegardes (S20), limites de requêtes et factures (S15, S16), injection de prompt et pouvoirs du chatbot (S17), suivi d'erreurs (S10).
+- Nouveau :
+  - Injection d'en-tête dans le formulaire de contact → S14
+  - Sortie d'IA, prompt système, RAG → S17
+  - Commande système, `eval`, NoSQL, path traversal, désérialisation, pollution de prototype, liens `javascript:`, formules CSV → S22
+  - SSRF, redirection ouverte, en-tête Host, cache CDN, champs renvoyés par l'API, limites de taille, GraphQL, API tierces, vieilles versions → S23
+  - Aléa crypto, sessions, JWT, longueur des mots de passe, OAuth → S24
+  - Requêtes simultanées (race condition), refus en cas d'erreur, robots, journal → S25
+  - SRI, paquets inventés par l'IA, fichier de verrouillage, `postMessage` → S26
+  - SPF, DKIM, DMARC, verrou de domaine, sous-domaine repris → S27
+  - WordPress → S28
+- Non retenu : les failles mémoire du CWE Top 25 (dépassement de tampon, use after free, pointeur nul). Elles touchent le C et le C++, pas un site en JavaScript, PHP ou Python.
+- Limites : les règles réduisent le risque, elles ne le suppriment pas. Pour aller plus loin, la liste de vérification complète de l'OWASP est l'ASVS 5.0 (mai 2025). Les points WordPress, SPF/DMARC, sous-domaine repris et paquets inventés par l'IA viennent de mes connaissances, pas d'une page relue pendant la recherche. Avant une mise en ligne, lancer quand même l'audit W6.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
