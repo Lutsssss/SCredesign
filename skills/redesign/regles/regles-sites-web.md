@@ -359,11 +359,11 @@ Ces règles concernent la façon de construire, pas le site livré : elles ne vo
   - Taste Skill (github.com/Leonxlnx/taste-skill) : choisit une direction artistique, cherche de vraies images de référence, vérifie la page dans un navigateur. Recoupe unslop et Impeccable : n'en faire tourner qu'un sur une même page.
   - GSAP Skills (github.com/greensock/gsap-skills, officiels) : animations au scroll et enchaînements, quand le CSS natif ne suffit pas (D11). Jamais ScrollSmoother : le smooth scrolling en JavaScript est exclu par D16.
   - Librairies d'animation, quand le CSS natif et GSAP ne suffisent pas, une seule par site : [72]
-    - Motion (github.com/motiondivision/motion, ex-Framer Motion) pour React. anime.js (github.com/juliangarnier/anime) pour un site sans framework.
-    - Lottie (github.com/airbnb/lottie-web) pour jouer une animation faite par un designer dans After Effects. Prévoir une image fixe sous `prefers-reduced-motion`.
-    - Konva ou two.js pour dessiner et animer dans un canvas (éditeur, schéma interactif).
-    - Vidéos de présentation (promo, démo produit), pas pour le site lui-même : Remotion (skill déjà installé), Motion Canvas, Manim pour les explications mathématiques, Blender pour la 3D (serveur MCP Blender déjà branché).
-    - À éviter : TweenJS (CreateJS), qui n'est plus vraiment maintenu.
+    - Motion (github.com/motiondivision/motion, ex-Framer Motion, 37 K étoiles) pour React. anime.js (github.com/juliangarnier/anime, 76 K étoiles) pour un site sans framework. Les deux sont MIT et mis à jour chaque semaine.
+    - Lottie pour jouer une animation faite par un designer dans After Effects : avec le lecteur dotLottie de LottieFiles (github.com/LottieFiles/dotlottie-web, MIT, actif), car lottie-web d'Airbnb n'a plus bougé depuis septembre 2025. Prévoir une image fixe sous `prefers-reduced-motion`.
+    - Konva (MIT, 15 K étoiles) ou two.js (MIT, 9 K étoiles) pour dessiner et animer dans un canvas (éditeur, schéma interactif).
+    - Vidéos de présentation (promo, démo produit), pas pour le site lui-même : Remotion et ses skills officiels (github.com/remotion-dev/skills, `npx remotion skills add`). Remotion est gratuit pour un indépendant ou une entreprise de 3 salariés au plus, payant au-delà : vérifier pour chaque client. Manim (Python, MIT) pour les explications mathématiques. Blender pour la 3D (serveur MCP Blender déjà branché). Motion Canvas ralentit : dernière version en décembre 2024.
+    - À éviter : TweenJS (CreateJS, aucune activité depuis décembre 2023) et gifenc (rien depuis 2024).
   - transitions.dev : 43+ transitions prêtes (fenêtres, menus, chiffres qui défilent, coches), une partie payante. Respecter D16 et D19.
   - designlang (github.com/Manavarya09/design-extract) : lit les couleurs, polices et espacements d'un site à partir de son adresse. Pour s'inspirer (W4), jamais pour copier l'identité d'une marque.
   - Playwright CLI (Microsoft) : Claude ouvre le site, clique et fait des captures. Inutile ici, le navigateur intégré le fait déjà.

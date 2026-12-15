@@ -1182,7 +1182,26 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
   - Gardé : Motion, anime.js, Lottie, Konva et two.js.
   - Gardé pour les vidéos : Remotion, Motion Canvas, Manim, Blender.
 - Non retenu : ola et shifty, deux petites librairies d'interpolation qui font doublon avec Motion et anime.js. Lume (éléments HTML en 3D) : de niche, React Three Fiber est déjà dans D9. gifenc (encodeur GIF) : un outil, pas une animation de site.
-- Limites : la description de chaque librairie et l'état de maintenance de TweenJS viennent de mes connaissances. Je n'ai pas ouvert les dépôts pendant l'analyse : vérifier l'activité récente avant d'installer (S26).
+- Dépôts ouverts le 15/12/2026 (API GitHub : étoiles, dernière activité, licence) :
+
+  | Dépôt | Étoiles | Dernière activité | Licence | Verdict |
+  |---|---|---|---|---|
+  | juliangarnier/anime | 76 K | 08/12/2026 | MIT | Gardé |
+  | ManimCommunity/manim | 44 K | 13/12/2026 | MIT | Gardé (vidéo) |
+  | motiondivision/motion | 37 K | 15/12/2026 | MIT | Gardé |
+  | airbnb/lottie-web | 33 K | 01/09/2025 | MIT | Remplacé par dotLottie (LottieFiles, MIT, actif) |
+  | blender/blender | 24 K | 15/12/2026 | GPL | Gardé (vidéo, déjà branché par MCP) |
+  | motion-canvas/motion-canvas | 21 K | 02/07/2026 | MIT | Mentionné, dernière version en décembre 2024 |
+  | konvajs/konva | 15 K | 09/12/2026 | MIT | Gardé |
+  | remotion-dev/skills | 9 K | 14/12/2026 | aucune sur le dépôt | Gardé (vidéo). Remotion : gratuit jusqu'à 3 salariés |
+  | jonobr1/two.js | 9 K | 15/12/2026 | MIT | Gardé |
+  | CreateJS/TweenJS | 4 K | 18/12/2023 | MIT | À éviter |
+  | franciscop/ola | 2 K | 24/10/2026 | MIT | Non retenu (doublon) |
+  | jeremyckahn/shifty | 2 K | 07/12/2026 | MIT | Non retenu (doublon) |
+  | lume/lume | 2 K | 12/12/2026 | MIT | Non retenu (de niche) |
+  | mattdesl/gifenc | 0,5 K | 19/09/2024 | MIT | À éviter |
+
+- Limites : la licence de Remotion a été lue dans son fichier LICENSE.md (gratuit pour un indépendant, une association ou une entreprise de 3 salariés au plus, licence entreprise au-delà). Les autres licences viennent de l'API GitHub. Le dépôt de Blender est un miroir de l'application entière, pas une librairie.
 
 ---
 
