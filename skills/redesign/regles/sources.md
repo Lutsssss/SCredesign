@@ -1156,6 +1156,23 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Contenu (Figma) : activer le retour à la ligne, largeur minimale, badge flottant, espace automatique, espace négatif pour les avatars, texte long tronqué. Récap « Six fixes » en slide 8, publicité pour un ebook en slide 9.
 - Dans le skill : traduit en CSS dans D26 (`flex-wrap`, `min-width`, `position: absolute`, marge négative, « … »).
 
+## 71. Une librairie de composants React très soignés : dqnamo Lab
+
+- Source : @matteocourquin, 26 s, https://vm.tiktok.com/ZGd4n7C1r/ (2 K vues, 136 likes). Description : « Le composant receipt est exceptionnel ! ».
+- Format : face caméra, titre « La librairie UI la plus premium » au-dessus de la tête, puis des captures du site dans une fenêtre de navigateur.
+- Contenu : dqnamo Lab (dqnamo.com/lab, vérifié dans le navigateur le 15/12/2026) :
+  - Hold to Confirm : un bouton « Hold to delete » qui se remplit pendant qu'on appuie, puis « Project deleted » avec un bouton « Undo ». Ça évite la suppression par erreur sans ouvrir de fenêtre.
+  - Receipt Printer : après le paiement d'un abonnement, un reçu sort d'une imprimante.
+  - Le code complet est sur chaque page, à copier dans son projet.
+  - Autres composants : Tactile Button, Scramble Text, Cassette Audio Player, Magnetic Drop Zone, Dynamic Button, Playing Cards, Ticket, Stamp, Scroll Fade List, Animated Signature, Iridescent Foil, Detent Knob, Contactless Payment.
+- Dans le skill :
+  - D9 : la librairie, avec une réserve sur la licence.
+  - D18 : « maintenir pour supprimer » avec annulation, à la place de la fenêtre de confirmation.
+  - D19 : le moment du paiement réussi.
+- Ajouts (pas dans la vidéo) : l'appui maintenu doit aussi marcher au clavier, et la suppression n'est vraiment faite qu'à la fin du délai d'annulation.
+- Limites : je n'ai trouvé aucune licence sur le site. Le code est visible, mais ça ne veut pas dire qu'on a le droit de le réutiliser.
+- Mots mal transcrits corrigés : « Kitchen » = dqnamo (le nom affiché à l'écran), « bouton d'ilette » = bouton delete, « quand ton paix m'en passe » = quand ton paiement passe.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
