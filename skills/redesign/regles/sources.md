@@ -1173,6 +1173,17 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Limites : je n'ai trouvé aucune licence sur le site. Le code est visible, mais ça ne veut pas dire qu'on a le droit de le réutiliser.
 - Mots mal transcrits corrigés : « Kitchen » = dqnamo (le nom affiché à l'écran), « bouton d'ilette » = bouton delete, « quand ton paix m'en passe » = quand ton paiement passe.
 
+## 72. 14 dépôts open source d'animation pour les agents IA (post X)
+
+- Source : post X de @lucass0x, 14/12/2026, https://x.com/lucass0x/status/2132604667423064116 (190 K vues, 3 K favoris). Pas un TikTok. Texte en espagnol : « Repos open source de animación BRUTALES para agentes de IA ».
+- Liste : remotion-dev/skills, motion-canvas, motiondivision/motion, franciscop/ola, juliangarnier/anime, ManimCommunity/manim, jeremyckahn/shifty, jonobr1/two.js, airbnb/lottie-web, CreateJS/TweenJS, lume/lume, mattdesl/gifenc, konvajs/konva, blender/blender.
+- Format : une liste de liens numérotés, sans explication ni démonstration.
+- Tri pour un site web, dans W5 :
+  - Gardé : Motion, anime.js, Lottie, Konva et two.js.
+  - Gardé pour les vidéos : Remotion, Motion Canvas, Manim, Blender.
+- Non retenu : ola et shifty, deux petites librairies d'interpolation qui font doublon avec Motion et anime.js. Lume (éléments HTML en 3D) : de niche, React Three Fiber est déjà dans D9. gifenc (encodeur GIF) : un outil, pas une animation de site.
+- Limites : la description de chaque librairie et l'état de maintenance de TweenJS viennent de mes connaissances. Je n'ai pas ouvert les dépôts pendant l'analyse : vérifier l'activité récente avant d'installer (S26).
+
 ---
 
 ## Format : pourquoi ces TikToks marchent

@@ -358,6 +358,12 @@ Ces règles concernent la façon de construire, pas le site livré : elles ne vo
 - **W5** Outils à brancher sur Claude Code pour le design, 1 ou 2 à la fois, jamais tous d'un coup (chaque installation est un téléchargement : demander avant). Déjà là : Impeccable (vocabulaire et critique de design) et unslop, utilisés par `/redesign`. Les autres : [39]
   - Taste Skill (github.com/Leonxlnx/taste-skill) : choisit une direction artistique, cherche de vraies images de référence, vérifie la page dans un navigateur. Recoupe unslop et Impeccable : n'en faire tourner qu'un sur une même page.
   - GSAP Skills (github.com/greensock/gsap-skills, officiels) : animations au scroll et enchaînements, quand le CSS natif ne suffit pas (D11). Jamais ScrollSmoother : le smooth scrolling en JavaScript est exclu par D16.
+  - Librairies d'animation, quand le CSS natif et GSAP ne suffisent pas, une seule par site : [72]
+    - Motion (github.com/motiondivision/motion, ex-Framer Motion) pour React. anime.js (github.com/juliangarnier/anime) pour un site sans framework.
+    - Lottie (github.com/airbnb/lottie-web) pour jouer une animation faite par un designer dans After Effects. Prévoir une image fixe sous `prefers-reduced-motion`.
+    - Konva ou two.js pour dessiner et animer dans un canvas (éditeur, schéma interactif).
+    - Vidéos de présentation (promo, démo produit), pas pour le site lui-même : Remotion (skill déjà installé), Motion Canvas, Manim pour les explications mathématiques, Blender pour la 3D (serveur MCP Blender déjà branché).
+    - À éviter : TweenJS (CreateJS), qui n'est plus vraiment maintenu.
   - transitions.dev : 43+ transitions prêtes (fenêtres, menus, chiffres qui défilent, coches), une partie payante. Respecter D16 et D19.
   - designlang (github.com/Manavarya09/design-extract) : lit les couleurs, polices et espacements d'un site à partir de son adresse. Pour s'inspirer (W4), jamais pour copier l'identité d'une marque.
   - Playwright CLI (Microsoft) : Claude ouvre le site, clique et fait des captures. Inutile ici, le navigateur intégré le fait déjà.
