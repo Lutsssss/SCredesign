@@ -346,6 +346,15 @@ Les failles classées par l'OWASP (Top 10 2025, Top 10 API, Top 10 IA) et par MI
   - Mode sombre choisi par un petit script dans le `<head>`, avant l'affichage : la page ne flashe jamais dans le mauvais thème.
   - Ancres sous un menu collant : `scroll-margin-top` de la hauteur du menu, pour que le titre ne finisse pas caché dessous.
   - Avant la mise en ligne : test avec beaucoup de visiteurs en même temps (k6, ou le test de S37), et essai de restauration de la sauvegarde (S20).
+- **T8** Tous navigateurs, poids et vitesse réelle : [76]
+  - Testé sur Safari iPhone, Chrome Android, Firefox et Chrome ordinateur, pas seulement dans le navigateur du développeur. Safari est celui qui casse le plus souvent (dates, `position: sticky`, vidéos en lecture auto). Une propriété CSS récente (D11, D16) a toujours un rendu correct sans elle, avec `@supports`.
+  - JavaScript léger : aucune librairie pour ce que le navigateur sait déjà faire, un composant lourd (carte, éditeur, graphique) chargé seulement quand on en a besoin (`import()` dynamique), poids vérifié au build (moins de 200 Ko de JS compressé sur la page d'accueil pour un site vitrine).
+  - Vitesse suivie après la mise en ligne, pas seulement le jour de la livraison (T1) : rapport « Signaux Web essentiels » de la Search Console (S36), ou Vercel Speed Insights. Objectifs : LCP sous 2,5 s, INP sous 200 ms, CLS sous 0,1.
+- **T9** Livrer sans casser, pour une app, un SaaS ou un site avec code serveur (sans objet pour un site statique, sauf le retour arrière) : [76]
+  - Tests sur ce qui coûte cher s'il casse : tests unitaires du calcul de prix, des droits d'accès (S16) et des règles métier (Vitest). Tests de bout en bout (Playwright) des parcours clés : inscription, connexion, paiement avec les clés de test de Stripe, suppression de compte (L11). Pas besoin de tout tester : ces parcours-là d'abord.
+  - Chaque envoi sur GitHub lance automatiquement (GitHub Actions) : vérification du code (lint, types), tests, build. On ne met en ligne que si tout passe (S26 pour sécuriser ces actions).
+  - Préproduction : une copie du site avec sa propre base et les clés de test, où l'on vérifie avant la vraie mise en ligne (les « previews » de Vercel ou Netlify suffisent). Jamais de test sur la vraie base. Protégée par mot de passe (S20).
+  - Retour arrière en 1 clic : savoir revenir à la version d'avant (Vercel « Instant Rollback », Netlify « Publish deploy » sur un ancien déploiement, ou le tag Git précédent sur un VPS). Une migration de base qui supprime une colonne se fait en deux fois : d'abord le code qui ne l'utilise plus, puis la suppression, pour qu'un retour arrière ne casse pas.
 
 ## Travailler avec l'IA
 

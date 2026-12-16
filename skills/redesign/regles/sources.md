@@ -1252,6 +1252,15 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Limites : la vidéo ne nomme pas les dépôts. J'ai associé chaque nom au dépôt le plus connu qui porte ce nom de skill. « Hallmark » ne correspond à aucun dépôt trouvé.
 - Mot mal transcrit corrigé : « stratégie de compo » = stratégie de contenu.
 
+## 76. Checklist « prêt pour la production » en 50 points (capture d'écran)
+
+- Source : capture d'écran envoyée par l'utilisateur le 16/12/2026, sans auteur visible. Liste de 50 points, puis : « Your app isn't production-ready just because it works on localhost. AI can write your code. You're still responsible for what you ship. »
+- Vérification point par point dans `regles-sites-web.md` :
+  - Déjà couverts (42) : authentification et autorisations (S16, S19, S24, S31), rôles (S19), API (S23), validation (S14), SQL et XSS (S17, S22, S32), CSRF et CORS (S17), limite de requêtes (S37), secrets et `.env` (S11, S15), droits de la base (S29, S33), chiffrement (S34, S18), sessions et mots de passe (S19, S24), dépendances (S20, S26), paiement et webhooks (S20), erreurs (S18, T7), mobile (T2, D27), états de chargement et vides (T7, D18), formulaires (T7, S14), accessibilité (T6), images et lazy loading (T1), cache, index, pagination (T7), SEO (R1–R10), test de charge (T7, S37), test de sécurité (W6), sauvegardes (S20, S33), logs et disponibilité (S10), confidentialité, CGU et suppression de compte (L1, L7, L11), HTTPS (S13, S18), reprise après incident (S36).
+  - Manquants, ajoutés (8) → T8 : compatibilité entre navigateurs, poids du code JavaScript, suivi de la vitesse après la mise en ligne. → T9 : tests unitaires, d'intégration et de bout en bout, chaîne CI/CD, préproduction, retour arrière.
+- Ajouts (pas dans la capture) : les objectifs chiffrés des Signaux Web essentiels, la limite de 200 Ko de JS pour un site vitrine, la migration de base en deux temps.
+- Limites : les points de la capture ne sont que des titres. Ce qui est écrit dans T8 et T9 vient de mes connaissances, pas de la source. Le seuil de 200 Ko est un repère, pas une norme.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
