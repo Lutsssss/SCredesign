@@ -1215,6 +1215,19 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Ajout (pas dans la vidéo) : vérifier aussi la devise. Une commande à 50 000 demandée en francs CFA mais payée 50 000 dans une autre devise ne doit pas passer.
 - Mots mal transcrits corrigés : « l'ordinateur ou vie ton site » = l'ordinateur où vit ton site, « brick par brick » = brique par brique.
 
+## 74. 5 ressources pour un site qui fait premium (@ayzzthedesigner)
+
+- Source : @ayzzthedesigner, 78 s, https://vm.tiktok.com/ZGd4WtqgM/ (10 K vues, 643 likes). Description : « Stop designing your websites with just one prompt 🛑 ».
+- Format : face caméra. Il ouvre sur « voilà ton site maintenant, mais tu veux qu'il ressemble à ça », puis une capture de chaque outil avec son adresse en titre.
+- Les 5 outils :
+  - details.so : 3 700+ sites et leurs sections, avec un serveur MCP → W4.
+  - smooothy.federic.ooo : carrousels fluides → W5.
+  - osmo.supply : interactions prêtes, en code, Figma et Webflow → W5.
+  - annnimate.com : 180+ composants GSAP d'un développeur primé (Julian) → W5.
+  - maxibestof.one : palettes de vrais sites avec codes hex → W4, D21.
+- Limites : je n'ai pas vérifié les prix ni les licences. Plusieurs de ces bibliothèques sont en partie payantes (le « Vault » d'Osmo semble réservé aux membres). Les vérifier avant de les utiliser sur un site client (L9).
+- Mots mal transcrits corrigés : « Detail » = Details (details.so), « Smooth » = Smooothy, « Animate » = Annnimate, « Maxi Bestoff » = maxibestof.one, « cloud » = Claude.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
