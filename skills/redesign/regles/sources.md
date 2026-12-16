@@ -1228,6 +1228,30 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Limites : je n'ai pas vérifié les prix ni les licences. Plusieurs de ces bibliothèques sont en partie payantes (le « Vault » d'Osmo semble réservé aux membres). Les vérifier avant de les utiliser sur un site client (L9).
 - Mots mal transcrits corrigés : « Detail » = Details (details.so), « Smooth » = Smooothy, « Animate » = Annnimate, « Maxi Bestoff » = maxibestof.one, « cloud » = Claude.
 
+## 75. 13 skills à installer dans Claude (@saas_builders)
+
+- Source : @saas_builders, 47 s, https://www.tiktok.com/@saas_builders/video/7717441156702932257 (204 K vues, 13 K likes).
+- Format : un nom de skill toutes les 2 secondes, chacun avec une phrase sur ce qu'il fait. Fin : la commande d'installation est derrière un mot-clé à taper sur le lien du profil (capture de contacts).
+- Les 13 skills et ce que j'en fais :
+
+  | Skill | Verdict |
+  |---|---|
+  | Grill Me | Déjà là : `grilling` (Matt Pocock) |
+  | Caveman | Déjà là : ponytail fait la même chose |
+  | Agent Browser | Déjà là : navigateur intégré |
+  | Find Skills | Pas utile, Claude cherche déjà dans ses skills |
+  | Hallmark | Introuvable sur GitHub. unslop et Impeccable font la même chose |
+  | Web Design Guidelines | Ajouté à W5 (vercel-labs/agent-skills) |
+  | Canvas Design | Hors sujet (affiches), skill officiel Anthropic |
+  | SEO Audit, AI SEO | Ajoutés à W5 (coreyhaines31/marketingskills) |
+  | Video Lens, Video Use | Hors sujet (vidéo) |
+  | Content Strategy | Hors sujet (réseaux sociaux) |
+  | Pricing | Ajouté à W5 (même dépôt que SEO Audit) |
+
+- Vérifié le 15/12/2026 avec l'API GitHub : vercel-labs/agent-skills (36 K étoiles, actif le 11/12/2026, pas de licence déclarée), coreyhaines31/marketingskills (67 K étoiles, actif le 16/12/2026, MIT).
+- Limites : la vidéo ne nomme pas les dépôts. J'ai associé chaque nom au dépôt le plus connu qui porte ce nom de skill. « Hallmark » ne correspond à aucun dépôt trouvé.
+- Mot mal transcrit corrigé : « stratégie de compo » = stratégie de contenu.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent

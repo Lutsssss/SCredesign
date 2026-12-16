@@ -368,6 +368,10 @@ Ces règles concernent la façon de construire, pas le site livré : elles ne vo
   - transitions.dev : 43+ transitions prêtes (fenêtres, menus, chiffres qui défilent, coches), une partie payante. Respecter D16 et D19.
   - designlang (github.com/Manavarya09/design-extract) : lit les couleurs, polices et espacements d'un site à partir de son adresse. Pour s'inspirer (W4), jamais pour copier l'identité d'une marque.
   - Playwright CLI (Microsoft) : Claude ouvre le site, clique et fait des captures. Inutile ici, le navigateur intégré le fait déjà.
+  - Skills utiles pour un site, à installer seulement si `/redesign` ne couvre pas déjà le besoin : [75]
+    - Web Design Guidelines de Vercel (github.com/vercel-labs/agent-skills, dossier `web-design-guidelines`, 36 K étoiles) : relit une page et liste ce qui fait amateur. Recoupe Impeccable : un seul des deux sur une même page.
+    - Marketing Skills (github.com/coreyhaines31/marketingskills, MIT, 67 K étoiles) : `seo-audit` (Google), `ai-seo` (être cité par ChatGPT, Perplexity), `pricing` (fixer ses prix, voir D20), `cro` (taux de conversion), `schema` (données structurées). Installer seulement le skill dont on a besoin, pas le dépôt entier (plus de 50 skills).
+    - Déjà là sous un autre nom : Grill Me = `grilling` (Matt Pocock), Caveman = ponytail, Agent Browser = navigateur intégré, Hallmark = unslop et Impeccable.
 - **W6** Audit de sécurité avant chaque mise en ligne d'une app, d'un SaaS ou d'un site avec code serveur : [46][47][48][52]
   - `/security-review` (commande intégrée à Claude Code) sur les changements en cours : secrets dans le code, injections, authentification mal faite. `/code-review` pour les bugs.
   - Audit complet avec le skill security-audit de Cloudflare (github.com/cloudflare/security-audit-skill, MIT, déjà installé) : demander « Fais un audit de sécurité complet de ce projet ». Il cartographie l'app, cherche les failles (connexion, base, API, injection de prompt si l'app utilise l'IA), puis un autre agent essaie de prouver que chaque faille est fausse, pour écarter les fausses alertes.
