@@ -1203,6 +1203,18 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 
 - Limites : la licence de Remotion a été lue dans son fichier LICENSE.md (gratuit pour un indépendant, une association ou une entreprise de 3 salariés au plus, licence entreprise au-delà). Les autres licences viennent de l'API GitHub. Le dépôt de Blender est un miroir de l'application entière, pas une librairie.
 
+## 73. Le prix ne vient jamais du navigateur (@dev_dson)
+
+- Source : @dev_dson, 84 s, https://vm.tiktok.com/ZGd4WqaKg/ (10 K vues, 748 likes). Description : « Un pirate n'a pas besoin de voler tes identifiants pour te faire perdre de l'argent : une faille dans ton système de paiement peut suffire. »
+- Format : face caméra, l'image du marché (on donne 100 F pour un téléphone à 50 000 F et le vendeur prend sans rien dire), une phrase à copier pour l'IA, et l'annonce d'une série (« on construit notre propre système de paiement, brique par brique »).
+- Déjà couvert : prix jamais pris dans le navigateur, total recalculé par le serveur, paiement confirmé par webhook (S20, sources 41 et 53).
+- Nouveau → S20 :
+  - Le serveur vérifie que le montant et la devise reçus correspondent à ce qu'il a demandé, avant de valider la commande.
+  - Le test avec F12.
+  - La phrase à donner à l'IA.
+- Ajout (pas dans la vidéo) : vérifier aussi la devise. Une commande à 50 000 demandée en francs CFA mais payée 50 000 dans une autre devise ne doit pas passer.
+- Mots mal transcrits corrigés : « l'ordinateur ou vie ton site » = l'ordinateur où vit ton site, « brick par brick » = brique par brique.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
