@@ -1287,6 +1287,22 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Tout est déjà couvert : clé côté serveur et rotation (S11, S15), noms de paquets vérifiés (S26), droits de la base et données des autres (S16), pages admin et 2FA (S16, S31), limite de requêtes (S37), validation (S14), SQL et XSS (S17, S22), uploads (S30), chiffrement (S34), messages d'erreur (S18), alertes (S4, S36), audit (W6).
 - Rien d'ajouté. Ce que le format apprend : un prompt de sécurité ne remplace pas la vérification (W6 : corriger, puis relancer l'audit).
 
+## 80. MotionSites Web Builder, skill Claude (dépôt GitHub)
+
+- Source : https://github.com/Motionsites-AI/claude-skill, lu le 17/12/2026 avec l'API GitHub (3,7 K étoiles, créé le 26/10/2026, dernière activité le 23/11/2026).
+- Contenu : un plugin Claude Code. 16 designs gratuits (des prompts de construction complets), 76 vidéos de fond, 55+ techniques avec du code (boucle vidéo sans coupure, liquid glass, titre mot par mot, carrousel en profondeur, Three.js), des règles de goût chiffrées (`references/craft.md`), une grille de relecture sur 10 (`references/review.md`) et un script de capture Playwright.
+- Méthode : 1. lire la demande sans poser 10 questions, 2. choisir UN design de référence, 3. tout changer sauf la structure (textes, couleurs, médias), 4. construire, 5. une capture, corriger ce qui casse puis les 2 points les plus faibles, 6. livrer avec la capture.
+- Licence : code et instructions MIT. Designs et vidéos © MotionSites, utilisables pour des sites clients avec le skill, pas revendables en collection.
+- Ajouté :
+  - D31 : premier écran, tailles du titre, entrée en cascade, vidéo de fond sans flash, relecture notée.
+  - W5 : le skill lui-même.
+- Déjà couvert : grain (W2), une couleur d'accent (D21), pas de dégradé violet ni de halo (D28), `prefers-reduced-motion` (D16), 100svh (design-principles.md), arrondis concentriques et ombres (D18, D23).
+- Pas repris : les dizaines de valeurs précises (palettes, ombres de boutons, durées par type d'animation). Elles sont dans `craft.md` du dépôt si un site en a besoin.
+- Limites :
+  - C'est un produit d'appel (lien vers l'offre payante dans chaque livraison, une fois).
+  - Le dépôt dit `100dvh` pour la hauteur sur mobile. Le skill garde `100svh` (design-principles.md), qui ne fait pas sauter la page au défilement.
+  - Le skill n'est pas installé : demander avant de l'installer (W5).
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
