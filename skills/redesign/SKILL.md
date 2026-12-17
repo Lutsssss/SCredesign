@@ -1,7 +1,7 @@
 ---
 name: redesign
-description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, editorial, or any style you describe). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Also use when the user sends TikTok links about web design or security to learn new rules from (see regles/regles-sites-web.md, "Ajouter de nouveaux TikToks"). Not for a single small UI tweak.
-argument-hint: "[minimal|luxe|brutal|glass|editorial|<any style>] [page or route] [--no-unslop]"
+description: Redesign an entire existing website in one pass — design system, layout, every page, accessibility, SEO, conversion, plus a security and French/EU legal check — optionally in a named theme (minimal, luxe, brutal, glass, editorial, or any style you describe), or from a MotionSites reference design (`/redesign motionsite <context>`). Use when the user runs /redesign or explicitly asks to redesign, restyle or overhaul a whole site. Also use when the user sends TikTok links about web design or security to learn new rules from (see regles/regles-sites-web.md, "Ajouter de nouveaux TikToks"). Not for a single small UI tweak.
+argument-hint: "[minimal|luxe|brutal|glass|editorial|motionsite <context>|<any style>] [page or route] [--no-unslop]"
 ---
 
 # /redesign
@@ -13,11 +13,24 @@ Rebuild the look and quality of the whole site the user is working in, safely, o
 ## 0. Parse the arguments
 
 - `--no-unslop` anywhere turns off the unslop pass (step 8). Remove it before reading the rest.
+- First word `motionsite` or `motionsites` → **MotionSites mode** (section below). The words after it are the context: what the business is, who it is for, the mood. If they name a page or route, that is the scope.
 - First word = **theme**. If `themes/<word>.md` exists in this skill folder, use it.
 - No theme → **polish mode**: keep the site's brand (colors, logo, fonts, tone) and raise everything else to the rules.
 - Unknown word or quoted phrase (e.g. `/redesign cyberpunk`, `/redesign "warm bakery"`) → **custom theme**: write one in your head following `themes/_template.md` (tokens with AA contrast, Google Fonts pairing, components, motion), show the token block to the user in a few lines, then continue.
 - Any remaining words = **scope** (a page, route or folder). Default scope: the whole site.
 - List the available themes if the user asks or the theme name looks like a typo.
+
+## MotionSites mode
+
+The look comes from one MotionSites reference design instead of a theme file. Everything else in this skill still runs: branch, audit, every page, security, legal, SEO, unslop, verify, report.
+
+1. Needs the `motionsites-web-builder` skill (`motionsites-web-builder:motionsites-web-builder`). Not available: say so and ask whether to install it (`claude plugin marketplace add Motionsites-AI/claude-skill`, then `claude plugin install motionsites-web-builder@motionsites`: a download) or to go on as a custom theme built from the context.
+2. In step 3, read its `SKILL.md`, `examples/INDEX.md` and `references/craft.md`. Follow its steps 1 to 3 only, with the context and what step 2 found on the site: settle the brief, pick ONE reference design (from the full library if the MotionSites MCP is connected), make it the site's own. Tell the user which design and why, with its source link, in the step 3 plan.
+3. The chosen design is the theme. Turn its palette, type pairing, radii, surfaces, motion and signature idea into a token block in the `themes/_template.md` format, show it in a few lines, then build it in step 4. The home page gets the design's hero and signature; the other pages reuse its tokens and components, one clear idea per section.
+4. Content stays the site's own: its logo, real copy and real facts. Never reuse the example's brand names or text. Media, in order: the site's own, then a generated one (ask first), then the MotionSites media shelf (exact URLs from `media/MEDIA.md`, copied into the project rather than hotlinked: a download, so ask). Nothing fits: a type- and motion-led hero, no fake image boxes.
+5. Its own output (a single `index.html`) and its screenshot loop do not apply: work in the project, on the branch, and check in step 9 with the D31 review grid of `regles/regles-sites-web.md`.
+6. Unslop treats the reference like a chosen theme (its style bans give way to the design's look). Branch name: `redesign/motionsite-<YYYY-MM-DD>`.
+7. Its credit line goes once in the step 10 report, never in the site's code or files.
 
 ## 1. Safety first (do not skip)
 
