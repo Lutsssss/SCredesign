@@ -1261,6 +1261,32 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Ajouts (pas dans la capture) : les objectifs chiffrés des Signaux Web essentiels, la limite de 200 Ko de JS pour un site vitrine, la migration de base en deux temps.
 - Limites : les points de la capture ne sont que des titres. Ce qui est écrit dans T8 et T9 vient de mes connaissances, pas de la source. Le seuil de 200 Ko est un repère, pas une norme.
 
+## 77. Ta boutique vibe-codée, 14 failles (post X de @g_beyrouti)
+
+- Source : post X de Gregory Beyrouti (@g_beyrouti), 15/12/2026, https://x.com/g_beyrouti/status/2132839161149149418 (42 K vues).
+- Format : « et si je… » suivi de 14 attaques concrètes sur une boutique, puis « moi, je ne ferai rien de tout ça. quelqu'un d'autre, si. » et un prompt d'audit à coller dans Claude Code.
+- Déjà couvert : /admin (S16), facture d'un autre client (S16), clé dans le code (S11), prix et quantité négative (S20), fausse confirmation de paiement (S20), codes promo (S19, S25), rôle admin à l'inscription (S19), essais de mots de passe (S19, S37), chatbot manipulé (S17), script dans un champ (S22), `.env` (S17).
+- Nouveau :
+  - Frais de port pris dans la requête → S20.
+  - Prompt d'audit pour une boutique → W6, réécrit avec mes mots et regroupé avec les points de S20.
+- Dans les réponses : « Sinon ya /security-review » (déjà dans W6).
+
+## 78. 20 signes que je peux hacker ton SaaS (@paulemile.ia)
+
+- Source : @paulemile.ia, 44 s, https://vm.tiktok.com/ZGd4cAsgS/ (8,7 K vues, 320 likes).
+- Format : liste dite d'une traite, sans pause, sur un fond de code.
+- Déjà couvert : RLS Supabase (S16), clé `service_role` dans le front (S11), secrets en `NEXT_PUBLIC_` (S15), `.env` commité (S15), webhook sans signature (S20), CORS `*` (S17), jeton dans le `localStorage` (S32), connexion vérifiée seulement côté client (S16), routes API sans validation (S14), select sans pagination et sans index (T7), limite de requêtes sur les routes IA (S15, S37).
+- Nouveau → T10 : requêtes dans une boucle (N+1), migrations, types jamais régénérés et `any`, `"use client"` partout, fichier de 800 lignes, `catch` + `console.log`, temps réel sans désabonnement, `TODO` laissés par l'IA.
+- Mots mal transcrits corrigés : « SuperBase » = Supabase, « ServiceRoll » = service_role, « en ex public » = en `NEXT_PUBLIC_`, « le point 1-1 de comité » = le `.env` commité, « WebBoost Type » = webhook Stripe, « Corse en étoile » = CORS `*`, « routes à pays » = routes API, « n plus sain » = N+1, « NE partout jamais regeneré » = `any` partout, types jamais régénérés, « litoudou de lia » = les TODO de l'IA.
+- Limites : la vidéo nomme les problèmes sans les expliquer. Les corrections de T10 viennent de mes connaissances.
+
+## 79. « Hey Claude, sécurise mon site » (@yatesvids)
+
+- Source : @yatesvids, 40 s, https://vm.tiktok.com/ZGd4vNydB/ (35 K vues, 1,7 K likes).
+- Format : un seul long prompt dit face caméra, qui finit sur « and most importantly, make no mistakes » (la blague : demander à l'IA de ne pas se tromper ne suffit pas).
+- Tout est déjà couvert : clé côté serveur et rotation (S11, S15), noms de paquets vérifiés (S26), droits de la base et données des autres (S16), pages admin et 2FA (S16, S31), limite de requêtes (S37), validation (S14), SQL et XSS (S17, S22), uploads (S30), chiffrement (S34), messages d'erreur (S18), alertes (S4, S36), audit (W6).
+- Rien d'ajouté. Ce que le format apprend : un prompt de sécurité ne remplace pas la vérification (W6 : corriger, puis relancer l'audit).
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
