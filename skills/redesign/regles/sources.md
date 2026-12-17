@@ -1301,7 +1301,7 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
 - Limites :
   - C'est un produit d'appel (lien vers l'offre payante dans chaque livraison, une fois).
   - Le dépôt dit `100dvh` pour la hauteur sur mobile. Le skill garde `100svh` (design-principles.md), qui ne fait pas sauter la page au défilement.
-  - Le skill n'est pas installé : demander avant de l'installer (W5).
+  - Installé le 17/12/2026 à la demande de l'utilisateur, après vérification : aucun hook, aucun serveur MCP. Son script `shoot.py` ne fait que lancer Chrome sans fenêtre pour les captures.
 
 ---
 
