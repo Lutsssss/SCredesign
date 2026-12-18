@@ -1303,6 +1303,14 @@ Lien avec la vidéo 3 : Umami sans cookies règle une partie du problème RGPD/b
   - Le dépôt dit `100dvh` pour la hauteur sur mobile. Le skill garde `100svh` (design-principles.md), qui ne fait pas sauter la page au défilement.
   - Installé le 17/12/2026 à la demande de l'utilisateur, après vérification : aucun hook, aucun serveur MCP. Son script `shoot.py` ne fait que lancer Chrome sans fenêtre pour les captures.
 
+## 81. 10 micro-interactions qui retiennent sur un site (@charles.unemployed)
+
+- Source : @charles.unemployed, 50 s, https://vm.tiktok.com/ZGd4T9oc9/ (10,7 K vues, 737 likes). Description : « Which of these would make you stay on a site longer? ». Inspirations créditées : Blacklead Studio, Alex Chen, Matheus Brandão, Inam, Jamik, Sabo Sugi, Hvade, Nelka Caceres-Rivera, TITARVL, The Start.
+- Format : un effet toutes les 5 secondes, son nom en titre et une phrase sur ce qu'il fait. Même format que la source 64.
+- Nouveau → D16 : les 10 noms d'effets (video text mask, 3D scroll character, image stack intro, elastic text, particle dispersion, hover index, 3D object trail, x-ray hover, rolodex carousel, pixel storm).
+- Ajouts (pas dans la vidéo) : réservés aux portfolios et sites créatifs, un seul par site comme les autres effets « wow » de D16, chargés après le reste et remplacés par une image fixe sur téléphone. Le hover index est mis en premier : c'est le seul qui aide aussi à naviguer.
+- Mots mal transcrits corrigés : « Image sack intro » = image stack intro, « Hover over a surface » = hover over a service (ou un projet), « Roll a dex carousel » = rolodex carousel, « Your project finds out in 3D » = vos projets se déploient en 3D.
+
 ---
 
 ## Format : pourquoi ces TikToks marchent
